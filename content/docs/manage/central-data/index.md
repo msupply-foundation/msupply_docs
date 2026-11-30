@@ -1,6 +1,6 @@
 +++
 title = "Import and Export"
-description = "Move central data in and out of the central server as Excel workbooks"
+description = "Import and export central data in and out of the central server as Excel workbooks"
 date = 2026-11-25
 updated = 2026-11-25
 draft = false
@@ -13,15 +13,15 @@ toc = true
 top = false
 +++
 
-Import and export lets you move central data, such as items, stores, names, users and master lists, in and out of the central server as Excel workbooks. You can set up a new system, or bring data in from somewhere else, without typing every record by hand.
+On the central server you can import and export central data - such as items, stores, names, users and master lists - as Excel workbooks. You can set up a new system, or bring data in from somewhere else, without typing every record by hand.
 
 The usual way to use it is:
 
-1. **Export** the tables you want to change.
-2. **Edit** the workbook in Excel: change rows, add new ones or mark rows for deletion.
+1. **Export** the tables you want to change
+2. **Edit** the workbook in Excel: change rows, add new ones or mark rows for deletion
 3. **Import** the workbook. Open mSupply shows you what it would change, and changes nothing until you confirm.
 
-Changes you import sync to remote sites the same way as changes made in the app.
+Changes you import sync to remote sites the same way as other changes made in the app.
 
 <div class="note">
 Import and export is available only on a <a href="/docs/getting-started/central-server/">standalone Open mSupply Central Server</a>, one with no legacy mSupply central server behind it. On a central server that shares its data with legacy mSupply, the page isn't shown, because legacy mSupply would overwrite the changes.
@@ -32,7 +32,7 @@ Import and export is available only on a <a href="/docs/getting-started/central-
 To open `Manage` > `Import and export`, you need:
 
 - `Permissions` > `Admin` > **Access server administration**, and
-- `Open mSupply Central Server` > **Can modify central data**.
+- `Open mSupply Central Server` > **Can modify central data**
 
 Both are given on the central server.
 
@@ -50,8 +50,8 @@ Choose `Manage` > `Import and export` in the navigation panel.
 
 The page has two tabs:
 
-- **Import**, which opens first, for checking and importing a workbook.
-- **Export**, for downloading tables as a workbook.
+- **Import**: which opens first, for checking and importing a workbook
+- **Export**: for downloading tables as a workbook
 
 What you've done on one tab is kept while you look at the other, so you can switch between them without losing your file or your filters.
 
@@ -63,12 +63,12 @@ Open the **Export** tab.
 
 The tab lists every table you can export, in the order they import.
 
-1. Tick each table you want in the workbook.
+1. Tick each table you want in the workbook
 2. If you only want some of a table's records, narrow it:
    - **Search** keeps the records that contain the text you type. The placeholder in the box says what it searches, such as the code or name.
    - **Status** keeps all records, only active ones, or only inactive ones. Tables with no active or inactive state show a dash.
-3. The **Rows** column shows how many records each table will export, such as `120 of 4,300`.
-4. Click **Download _n_ tables**.
+3. The **Rows** column shows how many records each table will export, such as `120 of 4,300`
+4. Click **Download _n_ tables**
 
 You get one Excel file with one sheet per table.
 
@@ -102,13 +102,13 @@ Text columns are formatted as Text in Excel, so a code such as <code>007</code> 
 
 ### Cell values
 
-| Column type            | What to enter                                                                                                                             |
-| :--------------------- | :---------------------------------------------------------------------------------------------------------------------------------------- |
-| **True or false**      | `TRUE` or `FALSE` (any letter case), or `1` or `0`                                                                                         |
-| **Whole number**       | A whole number. `3.0` is read as 3; `3.5` is an error                                                                                      |
-| **Number**             | Any number, such as `-18.5`                                                                                                                |
-| **Choice**             | One of the values listed for that column, in any letter case. If a new record leaves a required choice blank, or a choice is mistyped, the problem lists the values it takes |
-| **Blank cell**         | When changing a record: keeps the current value of a required column, and clears an optional one. When adding a record: required columns can't be blank |
+| Column type       | What to enter                                                                                                                                                                |
+| :---------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **True or false** | `TRUE` or `FALSE` (any letter case), or `1` or `0`                                                                                                                           |
+| **Whole number**  | A whole number. `3.0` is read as 3; `3.5` is an error                                                                                                                        |
+| **Number**        | Any number, such as `-18.5`                                                                                                                                                  |
+| **Choice**        | One of the values listed for that column, in any letter case. If a new record leaves a required choice blank, or a choice is mistyped, the problem lists the values it takes |
+| **Blank cell**    | When changing a record: keeps the current value of a required column, and clears an optional one. When adding a record: required columns can't be blank                      |
 
 ### How a row finds its record
 
@@ -202,33 +202,33 @@ Open mSupply keeps your uploaded file for an hour. After that, choose the file a
 
 Some problems stop the whole file before any row is checked:
 
-| Message                                                    | What to do                                                                                                                                                  |
-| :--------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Choose an Excel (.xlsx) file**                           | Save the file as an Excel workbook (`.xlsx`). Older `.xls` files and `.csv` files can't be imported                                                         |
-| **The file has _n_ rows. An import can have up to 100,000.** | Split the file into smaller files and import them one at a time, in table order                                                                            |
-| **The sheets cover _n_ cells…**                            | Something is typed far below or to the right of your data, such as a stray space. Delete the empty rows and columns after your data, then choose the file again |
-| **The file couldn't be read as an Excel workbook**         | The file is damaged or isn't really an Excel file. Open it in Excel and save it again                                                                      |
+| Message                                                      | What to do                                                                                                                                                      |
+| :----------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Choose an Excel (.xlsx) file**                             | Save the file as an Excel workbook (`.xlsx`). Older `.xls` files and `.csv` files can't be imported                                                             |
+| **The file has _n_ rows. An import can have up to 100,000.** | Split the file into smaller files and import them one at a time, in table order                                                                                 |
+| **The sheets cover _n_ cells…**                              | Something is typed far below or to the right of your data, such as a stray space. Delete the empty rows and columns after your data, then choose the file again |
+| **The file couldn't be read as an Excel workbook**           | The file is damaged or isn't really an Excel file. Open it in Excel and save it again                                                                           |
 
 ## Tables and columns
 
 This section lists each table's columns. Tables import in this order:
 
-| Order | Sheet                   | What it holds                                           | Removed by        |
-| :---- | :---------------------- | :------------------------------------------------------ | :---------------- |
-| 1     | `unit`                  | Units, such as tablet or bottle                         | `is_active`       |
-| 2     | `location_type`         | Location types, with their temperature range            | `delete` column   |
-| 3     | `currency`              | Currencies and their exchange rates                     | `is_active`       |
+| Order | Sheet                   | What it holds                                                | Removed by      |
+| :---- | :---------------------- | :----------------------------------------------------------- | :-------------- |
+| 1     | `unit`                  | Units, such as tablet or bottle                              | `is_active`     |
+| 2     | `location_type`         | Location types, with their temperature range                 | `delete` column |
+| 3     | `currency`              | Currencies and their exchange rates                          | `is_active`     |
 | 4     | `name`                  | Facilities, suppliers, donors and other names (not patients) | `delete` column |
-| 5     | `store`                 | Stores                                                  | `is_disabled`     |
-| 6     | `user`                  | Users                                                   | `delete` column   |
-| 7     | `item`                  | Items                                                   | `is_active`       |
-| 8     | `master_list`           | Master lists                                            | `is_active`       |
-| 9     | `master_list_line`      | Items on master lists, with their prices                | `delete` column   |
-| 10    | `master_list_name_join` | Which names have which master lists                     | `delete` column   |
-| 11    | `name_store_join`       | Which names each store can see                          | `delete` column   |
-| 12    | `item_store_join`       | An item's price, margin and default location in a store | `delete` column   |
-| 13    | `user_store_join`       | Which stores each user can log in to                    | `delete` column   |
-| 14    | `user_permission`       | Users' permissions in each store                        | `delete` column   |
+| 5     | `store`                 | Stores                                                       | `is_disabled`   |
+| 6     | `user`                  | Users                                                        | `delete` column |
+| 7     | `item`                  | Items                                                        | `is_active`     |
+| 8     | `master_list`           | Master lists                                                 | `is_active`     |
+| 9     | `master_list_line`      | Items on master lists, with their prices                     | `delete` column |
+| 10    | `master_list_name_join` | Which names have which master lists                          | `delete` column |
+| 11    | `name_store_join`       | Which names each store can see                               | `delete` column |
+| 12    | `item_store_join`       | An item's price, margin and default location in a store      | `delete` column |
+| 13    | `user_store_join`       | Which stores each user can log in to                         | `delete` column |
+| 14    | `user_permission`       | Users' permissions in each store                             | `delete` column |
 
 In the tables below, **Required** means the column must have a value when a row adds a new record. "Or" means either column of a pair will do. Every table also has an `id` column, which is never required.
 
@@ -236,24 +236,24 @@ In the tables below, **Required** means the column must have a value when a row 
 
 Found by `name`, in any letter case.
 
-| Column        | Required | Notes                                     |
-| :------------ | :------- | :---------------------------------------- |
-| `name`        | Yes      | Two active units can't share a name       |
-| `description` |          |                                           |
-| `index`       | Yes      | The sort order, a whole number            |
-| `is_active`   | Yes      | `FALSE` removes the unit from use         |
+| Column        | Required | Notes                               |
+| :------------ | :------- | :---------------------------------- |
+| `name`        | Yes      | Two active units can't share a name |
+| `description` |          |                                     |
+| `index`       | Yes      | The sort order, a whole number      |
+| `is_active`   | Yes      | `FALSE` removes the unit from use   |
 
 ### Location types
 
 Found by `code`.
 
-| Column            | Required | Notes                                                        |
-| :---------------- | :------- | :----------------------------------------------------------- |
-| `code`            | Yes      | Must be unique                                               |
-| `name`            | Yes      | Two location types can share a name                          |
-| `min_temperature` | Yes      | The lowest storage temperature, in °C                        |
+| Column            | Required | Notes                                                              |
+| :---------------- | :------- | :----------------------------------------------------------------- |
+| `code`            | Yes      | Must be unique                                                     |
+| `name`            | Yes      | Two location types can share a name                                |
+| `min_temperature` | Yes      | The lowest storage temperature, in °C                              |
 | `max_temperature` | Yes      | The highest storage temperature, in °C. Can't be below the minimum |
-| `delete`          |          | `DELETE` deletes the location type, if nothing uses it       |
+| `delete`          |          | `DELETE` deletes the location type, if nothing uses it             |
 
 <div class="note">
 Location types now have a code. Each existing location type has been given its name as its code. Where two had the same name, the second gets <code>_2</code>, the third <code>_3</code>, and so on.
@@ -263,13 +263,13 @@ Location types now have a code. Each existing location type has been given its n
 
 Found by `code`.
 
-| Column             | Required | Notes                                                                                |
-| :----------------- | :------- | :----------------------------------------------------------------------------------- |
-| `code`             | Yes      | The ISO currency code, such as `USD`                                                 |
-| `rate`             | Yes      | The exchange rate against the home currency, above 0. The home currency's rate is 1  |
-| `is_home_currency` | Yes      | `TRUE` for the home currency                                                         |
-| `is_active`        | Yes      | `FALSE` removes the currency from use                                                |
-| `date_updated`     |          | Export only. The day the currency last changed                                       |
+| Column             | Required | Notes                                                                               |
+| :----------------- | :------- | :---------------------------------------------------------------------------------- |
+| `code`             | Yes      | The ISO currency code, such as `USD`                                                |
+| `rate`             | Yes      | The exchange rate against the home currency, above 0. The home currency's rate is 1 |
+| `is_home_currency` | Yes      | `TRUE` for the home currency                                                        |
+| `is_active`        | Yes      | `FALSE` removes the currency from use                                               |
+| `date_updated`     |          | Export only. The day the currency last changed                                      |
 
 There must be exactly one home currency. You can move the home currency from one currency to another in the same file, in any row order. You can't change the home currency once any shipment or purchase order has been valued in it.
 
@@ -277,20 +277,20 @@ There must be exactly one home currency. You can move the home currency from one
 
 Facilities, suppliers, donors, manufacturers and every other kind of name except patients. Found by `code` and `type` together, as different types of name can share a code.
 
-| Column                                          | Required | Notes                                                                       |
-| :---------------------------------------------- | :------- | :-------------------------------------------------------------------------- |
-| `code`                                          | Yes      | Two names of the same type can't share a code                               |
-| `type`                                          | Yes      | `FACILITY`, `STORE`, `OTHERS`, `BUILD`, `INVAD` or `REPACK`. Can't be changed |
-| `name`                                          | Yes      |                                                                             |
-| `is_customer`, `is_supplier`                    | Yes      | True or false                                                               |
-| `is_manufacturer`, `is_donor`, `on_hold`        | Yes      | True or false                                                               |
-| `supplying_store_code` or `supplying_store_id`  |          | The store that supplies this name                                           |
-| `currency_code` or `currency_id`                |          | The name's currency                                                         |
-| `margin`, `freight_factor`                      |          | Numbers                                                                     |
-| `phone`, `email`, `website`, `address1`, `address2`, `country`, `charge_code`, `comment`, `hsh_code`, `hsh_name` | | Text |
-| `custom_data`                                   |          | JSON                                                                        |
-| `delete`                                        |          | `DELETE` deletes the name, if no record shows it                            |
-| `created_datetime`, `deleted_datetime`          |          | Export only                                                                 |
+| Column                                                                                                           | Required | Notes                                                                         |
+| :--------------------------------------------------------------------------------------------------------------- | :------- | :---------------------------------------------------------------------------- |
+| `code`                                                                                                           | Yes      | Two names of the same type can't share a code                                 |
+| `type`                                                                                                           | Yes      | `FACILITY`, `STORE`, `OTHERS`, `BUILD`, `INVAD` or `REPACK`. Can't be changed |
+| `name`                                                                                                           | Yes      |                                                                               |
+| `is_customer`, `is_supplier`                                                                                     | Yes      | True or false                                                                 |
+| `is_manufacturer`, `is_donor`, `on_hold`                                                                         | Yes      | True or false                                                                 |
+| `supplying_store_code` or `supplying_store_id`                                                                   |          | The store that supplies this name                                             |
+| `currency_code` or `currency_id`                                                                                 |          | The name's currency                                                           |
+| `margin`, `freight_factor`                                                                                       |          | Numbers                                                                       |
+| `phone`, `email`, `website`, `address1`, `address2`, `country`, `charge_code`, `comment`, `hsh_code`, `hsh_name` |          | Text                                                                          |
+| `custom_data`                                                                                                    |          | JSON                                                                          |
+| `delete`                                                                                                         |          | `DELETE` deletes the name, if no record shows it                              |
+| `created_datetime`, `deleted_datetime`                                                                           |          | Export only                                                                   |
 
 - You can't delete a name that appears on a store, shipment, requisition, purchase order, stock line, asset or vaccination. The import names the first record it finds using it.
 - A deleted name is still exported, with `DELETE` in its `delete` column. Clear the `DELETE` to restore it.
@@ -299,15 +299,15 @@ Facilities, suppliers, donors, manufacturers and every other kind of name except
 
 Found by `code`.
 
-| Column                    | Required        | Notes                                                                   |
-| :------------------------ | :-------------- | :---------------------------------------------------------------------- |
-| `code`                    | Yes             | Must be unique                                                          |
-| `site_id`                 | Yes             | The site the store is on, a whole number. The site must already exist   |
-| `store_mode`              | Yes             | `STORE` or `DISPENSARY`                                                 |
-| `is_disabled`             | Yes             | `TRUE` removes the store from use                                       |
-| `name_code` or `name_id`  | Yes             | The store's own name, which must be a `STORE` name no other store has   |
-| `name_type`               |                 | The type of that name                                                   |
-| `created_date`, `name_name` |               | Export only                                                             |
+| Column                      | Required | Notes                                                                 |
+| :-------------------------- | :------- | :-------------------------------------------------------------------- |
+| `code`                      | Yes      | Must be unique                                                        |
+| `site_id`                   | Yes      | The site the store is on, a whole number. The site must already exist |
+| `store_mode`                | Yes      | `STORE` or `DISPENSARY`                                               |
+| `is_disabled`               | Yes      | `TRUE` removes the store from use                                     |
+| `name_code` or `name_id`    | Yes      | The store's own name, which must be a `STORE` name no other store has |
+| `name_type`                 |          | The type of that name                                                 |
+| `created_date`, `name_name` |          | Export only                                                           |
 
 A store's name can be added by the `name` sheet in the same file. A store's logo isn't exported or imported.
 
@@ -319,14 +319,14 @@ Users can log in only to the stores on the server's own site. If you move one of
 
 Found by `username`, in any letter case.
 
-| Column                                                  | Required | Notes                                                                                                 |
-| :------------------------------------------------------ | :------- | :---------------------------------------------------------------------------------------------------- |
-| `username`                                              | Yes      | Must be unique, in any letter case                                                                    |
-| `password`                                              | Yes      | Always exported blank. Leave it blank to keep the user's password, or type a new one to change it     |
-| `language`                                              | Yes      | `ENGLISH`, `FRENCH`, `SPANISH`, `PORTUGUESE`, `RUSSIAN`, `LAOS`, `KHMER` or `TETUM`                    |
-| `email`, `first_name`, `last_name`, `phone_number`, `job_title` |  |                                                                                                       |
-| `is_active`                                             |          | `FALSE` stops the user logging in. A new user is active                                               |
-| `delete`                                                |          | `DELETE` deletes the user. They can no longer log in                                                   |
+| Column                                                          | Required | Notes                                                                                             |
+| :-------------------------------------------------------------- | :------- | :------------------------------------------------------------------------------------------------ |
+| `username`                                                      | Yes      | Must be unique, in any letter case                                                                |
+| `password`                                                      | Yes      | Always exported blank. Leave it blank to keep the user's password, or type a new one to change it |
+| `language`                                                      | Yes      | `ENGLISH`, `FRENCH`, `SPANISH`, `PORTUGUESE`, `RUSSIAN`, `LAOS`, `KHMER` or `TETUM`               |
+| `email`, `first_name`, `last_name`, `phone_number`, `job_title` |          |                                                                                                   |
+| `is_active`                                                     |          | `FALSE` stops the user logging in. A new user is active                                           |
+| `delete`                                                        |          | `DELETE` deletes the user. They can no longer log in                                              |
 
 - A user who is deleted, made inactive or given a new password is logged out straight away.
 - You can't delete yourself or make yourself inactive. You can change your own password.
@@ -337,87 +337,87 @@ Found by `username`, in any letter case.
 
 Found by `code`.
 
-| Column                                                          | Required          | Notes                                                    |
-| :-------------------------------------------------------------- | :---------------- | :------------------------------------------------------- |
-| `code`                                                          | Yes               | Must be unique                                           |
-| `name`                                                          | Yes               |                                                          |
-| `unit_name` or `unit_id`                                        |                   | The item's unit                                          |
-| `strength`                                                      |                   | Such as `500mg`                                          |
-| `ven_category`                                                  |                   | `V`, `E`, `N` or `NOT_ASSIGNED`. Blank is `NOT_ASSIGNED` |
-| `default_pack_size`                                             | Yes               | Above 0                                                  |
-| `type`                                                          | Yes               | `STOCK`, `SERVICE` or `NON_STOCK`                        |
-| `is_active`                                                     | Yes               | `FALSE` removes the item from use                        |
-| `is_vaccine`                                                    |                   | A new item isn't a vaccine unless you say so             |
-| `vaccine_doses`                                                 | For a vaccine     | Doses per vial, a whole number                           |
-| `restricted_location_type_code` or `restricted_location_type_id`|                   | The only location type the item may be stored in         |
-| `volume_per_pack`                                               |                   | The volume of one pack, in cm³                           |
-| `universal_code`                                                |                   | The item's universal product code                        |
+| Column                                                           | Required      | Notes                                                    |
+| :--------------------------------------------------------------- | :------------ | :------------------------------------------------------- |
+| `code`                                                           | Yes           | Must be unique                                           |
+| `name`                                                           | Yes           |                                                          |
+| `unit_name` or `unit_id`                                         |               | The item's unit                                          |
+| `strength`                                                       |               | Such as `500mg`                                          |
+| `ven_category`                                                   |               | `V`, `E`, `N` or `NOT_ASSIGNED`. Blank is `NOT_ASSIGNED` |
+| `default_pack_size`                                              | Yes           | Above 0                                                  |
+| `type`                                                           | Yes           | `STOCK`, `SERVICE` or `NON_STOCK`                        |
+| `is_active`                                                      | Yes           | `FALSE` removes the item from use                        |
+| `is_vaccine`                                                     |               | A new item isn't a vaccine unless you say so             |
+| `vaccine_doses`                                                  | For a vaccine | Doses per vial, a whole number                           |
+| `restricted_location_type_code` or `restricted_location_type_id` |               | The only location type the item may be stored in         |
+| `volume_per_pack`                                                |               | The volume of one pack, in cm³                           |
+| `universal_code`                                                 |               | The item's universal product code                        |
 
 ### Master lists
 
 Found by `name`.
 
-| Column                  | Required | Notes                                                                   |
-| :---------------------- | :------- | :---------------------------------------------------------------------- |
-| `name`                  | Yes      | Two active master lists can't share a name                              |
-| `code`                  |          | Must be unique when given                                               |
-| `description`           |          |                                                                         |
-| `is_active`             | Yes      | `FALSE` removes the master list from use                                |
+| Column                  | Required | Notes                                                                  |
+| :---------------------- | :------- | :--------------------------------------------------------------------- |
+| `name`                  | Yes      | Two active master lists can't share a name                             |
+| `code`                  |          | Must be unique when given                                              |
+| `description`           |          |                                                                        |
+| `is_active`             | Yes      | `FALSE` removes the master list from use                               |
 | `is_default_price_list` | Yes      | At most one master list can be the default price list                  |
-| `discount_percentage`   |          | The discount the list gives on its items, from 0 to 100. Blank is none  |
+| `discount_percentage`   |          | The discount the list gives on its items, from 0 to 100. Blank is none |
 
 ### Master list lines
 
 Each row puts an item on a master list. Found by the master list and item together.
 
-| Column                                    | Required | Notes                                         |
-| :---------------------------------------- | :------- | :-------------------------------------------- |
-| `master_list_name` or `master_list_id`    | Yes      |                                               |
-| `item_code` or `item_id`                  | Yes      |                                               |
-| `price_per_unit`                          |          | The item's price on the list, 0 or more       |
-| `delete`                                  |          | `DELETE` takes the item off the master list   |
-| `item_name`                               |          | Export only                                   |
+| Column                                 | Required | Notes                                       |
+| :------------------------------------- | :------- | :------------------------------------------ |
+| `master_list_name` or `master_list_id` | Yes      |                                             |
+| `item_code` or `item_id`               | Yes      |                                             |
+| `price_per_unit`                       |          | The item's price on the list, 0 or more     |
+| `delete`                               |          | `DELETE` takes the item off the master list |
+| `item_name`                            |          | Export only                                 |
 
 ### Names on master lists
 
 Each row gives a master list to a name, such as a facility. Found by the master list and name together.
 
-| Column                                  | Required | Notes                                         |
-| :-------------------------------------- | :------- | :-------------------------------------------- |
-| `master_list_name` or `master_list_id`  | Yes      |                                               |
-| `name_code` or `name_id`                | Yes      |                                               |
-| `name_type`                             |          | The type of that name                         |
-| `delete`                                |          | `DELETE` takes the master list off the name   |
-| `name_name`                             |          | Export only                                   |
+| Column                                 | Required | Notes                                       |
+| :------------------------------------- | :------- | :------------------------------------------ |
+| `master_list_name` or `master_list_id` | Yes      |                                             |
+| `name_code` or `name_id`               | Yes      |                                             |
+| `name_type`                            |          | The type of that name                       |
+| `delete`                               |          | `DELETE` takes the master list off the name |
+| `name_name`                            |          | Export only                                 |
 
 ### Names in stores
 
 Each row lets a store see a name, as a customer, a supplier, or neither. Found by the store and name together.
 
-| Column                    | Required | Notes                                             |
-| :------------------------ | :------- | :------------------------------------------------ |
-| `store_code` or `store_id`| Yes      |                                                   |
-| `name_code` or `name_id`  | Yes      |                                                   |
-| `name_type`               |          | The type of that name                             |
-| `name_is_customer`        | Yes      | Whether the store can supply the name             |
-| `name_is_supplier`        | Yes      | Whether the name can supply the store             |
-| `delete`                  |          | `DELETE` stops the store seeing the name          |
-| `store_name`, `name_name` |          | Export only                                       |
+| Column                     | Required | Notes                                    |
+| :------------------------- | :------- | :--------------------------------------- |
+| `store_code` or `store_id` | Yes      |                                          |
+| `name_code` or `name_id`   | Yes      |                                          |
+| `name_type`                |          | The type of that name                    |
+| `name_is_customer`         | Yes      | Whether the store can supply the name    |
+| `name_is_supplier`         | Yes      | Whether the name can supply the store    |
+| `delete`                   |          | `DELETE` stops the store seeing the name |
+| `store_name`, `name_name`  |          | Export only                              |
 
 ### Items in stores
 
 Each row holds an item's settings in one store. Found by the item and store together.
 
-| Column                                           | Required | Notes                                                                 |
-| :----------------------------------------------- | :------- | :-------------------------------------------------------------------- |
-| `item_code` or `item_id`                         | Yes      |                                                                       |
-| `store_code` or `store_id`                       | Yes      |                                                                       |
-| `default_sell_price_per_pack`                    | Yes      | 0 or more                                                             |
-| `ignore_for_orders`                              | Yes      | `TRUE` leaves the item out of the store's orders                      |
-| `margin`                                         | Yes      | The store's margin on the item                                        |
-| `default_location_code` or `default_location_id` |          | The item's default location, which must be one of the store's own locations |
-| `delete`                                         |          | `DELETE` removes the item's settings in the store                     |
-| `item_name`, `store_name`, `default_location_name` |        | Export only                                                           |
+| Column                                             | Required | Notes                                                                       |
+| :------------------------------------------------- | :------- | :-------------------------------------------------------------------------- |
+| `item_code` or `item_id`                           | Yes      |                                                                             |
+| `store_code` or `store_id`                         | Yes      |                                                                             |
+| `default_sell_price_per_pack`                      | Yes      | 0 or more                                                                   |
+| `ignore_for_orders`                                | Yes      | `TRUE` leaves the item out of the store's orders                            |
+| `margin`                                           | Yes      | The store's margin on the item                                              |
+| `default_location_code` or `default_location_id`   |          | The item's default location, which must be one of the store's own locations |
+| `delete`                                           |          | `DELETE` removes the item's settings in the store                           |
+| `item_name`, `store_name`, `default_location_name` |          | Export only                                                                 |
 
 Locations aren't imported, so a default location must already exist in the store.
 
@@ -425,13 +425,13 @@ Locations aren't imported, so a default location must already exist in the store
 
 Each row lets a user log in to a store. Found by the user and store together.
 
-| Column                     | Required | Notes                                                       |
-| :------------------------- | :------- | :---------------------------------------------------------- |
-| `username` or `user_id`    | Yes      |                                                             |
-| `store_code` or `store_id` | Yes      |                                                             |
+| Column                     | Required | Notes                                                                                     |
+| :------------------------- | :------- | :---------------------------------------------------------------------------------------- |
+| `username` or `user_id`    | Yes      |                                                                                           |
+| `store_code` or `store_id` | Yes      |                                                                                           |
 | `is_default`               | Yes      | Whether the user logs in to this store by default. A user can have only one default store |
-| `delete`                   |          | `DELETE` stops the user logging in to the store             |
-| `store_name`               |          | Export only                                                 |
+| `delete`                   |          | `DELETE` stops the user logging in to the store                                           |
+| `store_name`               |          | Export only                                                                               |
 
 - Adding a row also gives the user store access there, so they can log in.
 - A `DELETE` row also takes away the user's store access there. If the same file gives them store access to that store on the `user_permission` sheet, the import stops with an error. Mark both rows `DELETE` to take the store away.
@@ -441,14 +441,14 @@ Each row lets a user log in to a store. Found by the user and store together.
 
 Each row gives a user a permission in a store, sometimes within a program.
 
-| Column                       | Required | Notes                                                              |
-| :--------------------------- | :------- | :----------------------------------------------------------------- |
-| `username` or `user_id`      | Yes      |                                                                    |
-| `store_code` or `store_id`   | Yes      | Every permission is in a store, server admin included              |
-| `permission`                 | Yes      | As an export writes it, such as `STORE_ACCESS` or `SERVER_ADMIN`   |
-| `context_name` or `context_id` |        | The program the permission is for. Blank for none                  |
-| `delete`                     |          | `DELETE` takes the permission away                                 |
-| `store_name`                 |          | Export only                                                        |
+| Column                         | Required | Notes                                                            |
+| :----------------------------- | :------- | :--------------------------------------------------------------- |
+| `username` or `user_id`        | Yes      |                                                                  |
+| `store_code` or `store_id`     | Yes      | Every permission is in a store, server admin included            |
+| `permission`                   | Yes      | As an export writes it, such as `STORE_ACCESS` or `SERVER_ADMIN` |
+| `context_name` or `context_id` |          | The program the permission is for. Blank for none                |
+| `delete`                       |          | `DELETE` takes the permission away                               |
+| `store_name`                   |          | Export only                                                      |
 
 A permission row is never updated: to change one, mark the old row `DELETE` and add a new row.
 
