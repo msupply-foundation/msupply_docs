@@ -41,6 +41,8 @@ From here, follow the steps in the mSupply Cold Chain application documentation 
 
 <div class="warning">When importing Fridge-tags on a tablet, Android 12 or later is required</div>
 
+<div class="note">Importing Fridge-tag data needs the <code>Edit sensor location</code> permission in the store you're importing into (see the <a href="/docs/settings/permissions/">Permissions</a> page). A user who can only view sensors can still click the import button, but after they choose a file the import is refused with the message <code>You don't have permission to import fridge tag data in this store</code>.</div>
+
 If you are using Berlinger Fridge-tags, you can import the data directly into Open mSupply. To do this, insert the USB of the Fridge-tag into your computer.
 Then click the `Import Fridge-tag` button:
 
@@ -56,7 +58,7 @@ You should then see a success message on the bottom left of the screen:
 
 ![Import fridge tag: success](images/import_fridge_tag_2_success.png)
 
-If the sensor has not already been added to your system you'll be asked if you'd like to add it now:
+If the sensor has not already been added to the store you're importing into, you'll be asked if you'd like to add it now:
 
 ![Import fridge tag: new sensor](images/import_fridge_tag_3_new_sensor.png)
 
@@ -69,6 +71,8 @@ and finally, confirm the changes:
 ![Import fridge tag: confirm](images/import_fridge_tag_5_confirm.png)
 
 <div class="note">You may need to wait for the text file to be generated after connecting the Fridge-tag to your computer.</div>
+
+<div class="note">Fridge-tag data is matched to sensors by serial number, only within the store you're importing into. If a sensor with the same serial number has been added in another store, a new sensor is added in this store and the data is imported there, not to the other store's sensor.</div>
 
 ##### Compatible Berlinger devices
 
