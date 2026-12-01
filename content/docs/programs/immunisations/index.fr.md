@@ -13,7 +13,7 @@ toc = true
 top = false
 +++
 
-Remarque : Les programmes vaccins ne sont visibles que sur le [Serveur Central Open mSupply](/docs/getting_started/central-server).
+Remarque : Les programmes vaccins ne sont visibles que sur le [Serveur Central Open mSupply](/docs/getting-started/central-server).
 
 Choisir `Programmes` > `Vaccins` dans le panneau de navigation.
 
@@ -134,10 +134,10 @@ Once you are happy with your changes, you can use the `Save` button in the botto
 
 ## Autorisations et restrictions
 
-Les programmes de vaccination ne sont visibles que sur le [Serveur Central Open mSupply](/docs/getting_started/central-server) et nécessite la préférence du dépot [`mobile: Uses vaccine module`](https://docs.msupply.org.nz/cold_chain_equipment:mobile?s[]=vaccine#enable_the_vaccine_module_for_the_mobile_store).
+Les programmes de vaccination ne sont visibles que sur le [Serveur Central Open mSupply](/docs/getting-started/central-server) et nécessite la préférence du dépot [`mobile: Uses vaccine module`](https://docs.msupply.org.nz/cold_chain_equipment:mobile?s[]=vaccine#enable_the_vaccine_module_for_the_mobile_store).
 
 ![mSupply Store Preference Vaccine Module](images/vaccine_module.png)
 
-Pour créer, modifier ou supprimer des programmes de vaccination ou des cours de vaccination, vous devez disposer de l’autorisation `Peut modifier les données centrale` activée dans l’onglet [Autorisations omSupply](https://docs.msupply.org.nz/admin:managing_users?s[]=permission#omsupply_permissions_tab) de votre dépot central.
+Pour créer, modifier ou supprimer des programmes de vaccination ou des cours de vaccination, vous devez disposer de l’autorisation `Peut modifier les données centrale` activée dans l’onglet [Autorisations omSupply](https://docs.msupply.org.nz/admin:managing_users?s[]=permission#open_msupply_permissions_tab) de votre dépot central.
 
 ![Can Modify Central Data Permission](images/can_modify_central.png)

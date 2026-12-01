@@ -51,26 +51,24 @@ O registo de transações de stock é uma atividade essencial do Open mSupply. A
 
 ### Requisitos Mobile / tablet
 
-Pode utilizar um browser num tablet para se ligar a um servidor Open mSupply, e o único requisito aqui é um tablet suficientemente rápido com um browser como o Chrome ou o Firefox.
-
-Para uma solução autónoma e offline, também está disponível uma aplicação móvel para dispositivos Android.
+Para uma solução autónoma e offline, está também disponível uma aplicação móvel para dispositivos Android. Esta é a abordagem recomendada. Embora seja possível utilizar um browser num tablet para se ligar a um servidor Open mSupply, isso não é suportado. Um browser não permite utilizar a funcionalidade de descoberta do servidor nem a câmara para ler códigos de barras, entre outras limitações.
 
 Especificações recomendadas:
 Em suma, o Open mSupply mobile corre em tablets Android (não em telemóveis, pois há muitos dados para serem bem utilizados em ecrãs pequenos).
-A aplicação requer pelo menos Android 10
+A aplicação requer pelo menos Android 9
 
 |                    | Mínimo            | Recomendado       |
 | :----------------- | :---------------- | :---------------- |
 | Tamanho do Display | 9.8 inches        | 10.1 inches       |
 | Resolução          | 768 x 1024 pixels | 800 x 1200 pixels |
-| Versão Android     | 10                | 14                |
+| Versão Android     | 9                 | 14                |
 | Processor          | 64 bit            | 64 bit            |
 | Memória RAM        | 2 Gb              | 4 Gb              |
 | Armazenamento      | 32 Gb             | 64 Gb             |
 
 <div class="note">Se importar etiquetas de frigorífico, é necessário ter, pelo menos, o Android 12</div>
 
-Para fornecer suporte, o dispositivo também deve ser compatível com o software MDM (Mobile Device Management) e suportar os serviços da Google. Contacte a [mSupply Foundation](https://msupply.foundation/#contact) para mais detalhes.
+Para fornecer suporte, o dispositivo também deve ser compatível com o software MDM (Mobile Device Management) e suportar os serviços da Google. Contacte a [mSupply Foundation](https://msupply.foundation/contact) para mais detalhes.
 
 Contacte-nos para testes e/ou aconselhamento antes de fazer uma grande compra de hardware.
 
@@ -126,6 +124,20 @@ Em primeiro lugar, este é um bom momento para mencionar o nosso sistema de sinc
 - Necessita de uma ligação à Internet para utilizar o Open mSupply neste modo.
 - latência elevada (por exemplo, uma ligação por satélite ou sobrecarregada) resultará num desempenho mais lento
 
+## Requisitos de software
+
+### Compatibilidade de browsers
+
+O Open mSupply é uma aplicação web, pelo que é necessário um browser em cada máquina cliente. O Open mSupply suporta apenas browsers baseados em Chromium:
+
+- **Chrome, Edge, Opera, Samsung Internet** ou qualquer outro browser baseado em Chromium, versão **132 ou mais recente** (lançada em janeiro de 2025)
+
+Se abrir o Open mSupply num browser Chromium mais antigo, é apresentado um aviso ao carregar a página e a aplicação pode não funcionar corretamente. Atualize o browser para continuar.
+
+**O Firefox e o Safari não são oficialmente suportados.** O Open mSupply assenta nas normas web atuais, pelo que uma versão recente de qualquer browser moderno funcionará muito provavelmente, mas apenas testamos em browsers baseados em Chromium e só podemos garantir correções para problemas que ocorram nesses browsers. O Internet Explorer não é suportado. No Android, utilize a aplicação móvel Open mSupply em vez de um browser (consulte [Requisitos Mobile / tablet](#requisitos-mobile-tablet)).
+
+<div class="note">As versões do Open mSupply anteriores à 3.2 utilizavam a interface de utilizador anterior, que também podia ser aberta em versões recentes do Firefox e do Safari. O Chrome ou o Edge continuam a ser recomendados também para essas versões.</div>
+
 ## Sistema de backup
 
 Depois de começar a utilizar o Open mSupply, é importante que tenha um método de fazer cópias de segurança dos seus dados. Numa instalação padrão, o Open mSupply armazena todos os seus dados num ficheiro que rapidamente se torna grande. Precisa, portanto, de ter um dispositivo de armazenamento amovível de alta capacidade. Recomendamos vivamente a utilização de um disco rígido externo com Firewire (IEEE 1394) ou USB2 para facilitar o armazenamento externo de cópias de segurança.
@@ -152,7 +164,7 @@ Existe uma versão mínima para o PostgreSQL da versão 12.
 
 Atualmente, é necessária a instalação do mSupply ao executar o Open mSupply. Este é utilizado para gerir vários aspetos centralizados do sistema.
 
-A partir da versão 2.0.00, o servidor central Open mSupply também é necessário para uma sincronização bem-sucedida. Consulte [Open mSupply central server](/docs/getting_started/central-server/) e [Open mSupply central server site configuration in mSupply](https://docs.msupply.org.nz/synchronisation:sync_sites#open_msupply_central_server_settings) para obter mais detalhes.
+A partir da versão 2.0.00, o servidor central Open mSupply também é necessário para uma sincronização bem-sucedida. Consulte [Open mSupply central server](/docs/getting-started/central-server/) e [Open mSupply central server site configuration in mSupply](https://docs.msupply.org.nz/synchronisation:sync_sites#open_msupply_central_server_settings) para obter mais detalhes.
 
 Receberá a seguinte mensagem de erro se o servidor central do Open mSupply não estiver configurado:
 

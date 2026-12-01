@@ -4,7 +4,7 @@ description = "Configuration des préférences globales"
 date = 2025-05-21
 updated = 2025-05-21
 draft = false
-weight = 2
+weight = 3
 sort_by = "weight"
 template = "docs/page.html"
 
@@ -13,7 +13,7 @@ toc = true
 top = false
 +++
 
-La liste des préférences globales est disponible uniquement sur le [Serveur Central Open mSupply](/docs/getting_started/central-server). Ce sont des préférences qui s'appliquent à tous les sites Open mSupply.
+La liste des préférences globales est disponible uniquement sur le [Serveur Central Open mSupply](/docs/getting-started/central-server). Ce sont des préférences qui s'appliquent à tous les sites Open mSupply.
 
 ## Consulter les préférences globales
 
@@ -50,10 +50,10 @@ Le calcul de base est : **(Consommation / Mois de référence) \* Jours de réf�
 
 Vous pouvez ajuster le fonctionnement du calcul à l'aide des préférences suivantes :
 
-| Nom de la préférence                               | Description                                                                                                                                                                                                                                                                                                                                                                  |
-| :------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nom de la préférence                                      | Description                                                                                                                                                                                                                                                                                                                                                                                                              |
+| :-------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Ajuster pour le nombre de jours en rupture de stock :** | Exclure les jours de la période de référence où l'article était en rupture de stock toute la journée. Les jours de référence sont ajustés pour exclure les jours en rupture si cette préférence est activée. Remarque : les jours sont comptés en rupture de stock lorsque l'article a déjà été en stock (c'est-à-dire pas un nouvel article), et avait un solde nul à la fin de la journée et de la journée précédente. |
-| **Jours dans un mois :**                           | Le nombre de jours par mois utilisé dans le calcul de la CMM. Si aucune valeur n'est fournie, la valeur par défaut est utilisée (jours moyens par mois = 30,4375).                                                                                                                                                                                                           |
+| **Jours dans un mois :**                                  | Le nombre de jours par mois utilisé dans le calcul de la CMM. Si aucune valeur n'est fournie, la valeur par défaut est utilisée (jours moyens par mois = 30,4375).                                                                                                                                                                                                                                                       |
 
 Les [mois de référence](https://docs.msupply.org.nz/other_stuff:virtual_stores#preferences_tab) sont configurables par dépôt dans mSupply avec la préférence `Période de référence de la consommation mensuelle`. Le paramètre par défaut est 3 mois.
 
@@ -71,7 +71,29 @@ La préférence `Traductions personnalisées` vous permet de remplacer des terme
 Utilisez cette fonctionnalité avec précaution. Elle peut créer de la confusion si les termes ne correspondent pas à notre documentation ou s'ils ne sont pas cohérents dans l'application.
 </div>
 
-Vous pouvez rechercher par tout texte visible dans l'application, ou si vous connaissez la clé de traduction, vous pouvez également rechercher par celle-ci :
+#### Les traductions sont propres à chaque langue
+
+À partir de la v2.20, les traductions personnalisées sont enregistrées **séparément pour chaque langue**. Remplacer un terme dans une langue (par exemple l'anglais) n'affecte plus le même terme dans une autre langue (comme le français ou l'espagnol) : vous pouvez ainsi adapter la terminologie langue par langue.
+
+L'éditeur de traductions personnalisées modifie toujours **la langue actuellement active dans l'application**. À l'ouverture de l'éditeur, une bannière indique la langue que vous modifiez, par exemple : _« Editing custom translations for: English. Switch language using the selector at the bottom of the screen to edit another language. »_
+
+Pour modifier les traductions d'une autre langue :
+
+1. Fermez l'éditeur de traductions personnalisées.
+2. Changez la langue de l'application à l'aide du sélecteur de langue en bas de l'écran.
+3. Rouvrez l'éditeur — il modifiera désormais la langue nouvellement sélectionnée.
+
+<div class="warning">Si vous changez la langue de l'application alors que l'éditeur est encore ouvert, un avertissement s'affiche et l'enregistrement est désactivé, afin que vous ne puissiez pas écraser par erreur les traductions de la mauvaise langue. Fermez puis rouvrez l'éditeur pour continuer à modifier la nouvelle langue.</div>
+
+#### Trouver une traduction
+
+Utilisez le champ de recherche pour trouver la traduction à remplacer. Vous pouvez rechercher par :
+
+- tout texte visible dans l'application (le texte **par défaut**),
+- la clé de traduction, si vous la connaissez, ou
+- le texte **personnalisé** que vous avez déjà saisi pour une substitution existante.
+
+La recherche par votre propre contenu personnalisé (nouveauté de la v2.20) facilite grandement la recherche et la maintenance des substitutions que vous avez déjà configurées. La recherche est insensible à la casse et correspond à toute partie du texte.
 
 ![recherche de traductions personnalisées](images/custom_translation_search.png)
 
@@ -126,13 +148,13 @@ Si vous ne remplissez pas ces conditions, vous pouvez tout de même personnalise
 
 Lorsque vous enregistrez une valeur par défaut globale, les paramètres suivants sont capturés pour ce tableau :
 
-| Paramètre             | Description                                              |
-| --------------------- | -------------------------------------------------------- |
-| Visibilité des colonnes | Quelles colonnes sont affichées ou masquées            |
-| Ordre des colonnes    | La séquence dans laquelle les colonnes apparaissent      |
-| Taille des colonnes   | La largeur de chaque colonne                             |
-| Épinglage des colonnes| Quelles colonnes sont épinglées à gauche ou à droite     |
-| Densité des lignes    | La hauteur des lignes — compacte, confortable ou spacieuse |
+| Paramètre               | Description                                                |
+| ----------------------- | ---------------------------------------------------------- |
+| Visibilité des colonnes | Quelles colonnes sont affichées ou masquées                |
+| Ordre des colonnes      | La séquence dans laquelle les colonnes apparaissent        |
+| Taille des colonnes     | La largeur de chaque colonne                               |
+| Épinglage des colonnes  | Quelles colonnes sont épinglées à gauche ou à droite       |
+| Densité des lignes      | La hauteur des lignes — compacte, confortable ou spacieuse |
 
 Chaque tableau dans Open mSupply a sa propre valeur par défaut globale indépendante. Enregistrer une valeur par défaut sur le tableau _Articles_ n'affecte pas le tableau _Expéditions sortantes_ ni aucun autre tableau.
 

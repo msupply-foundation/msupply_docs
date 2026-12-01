@@ -4,7 +4,7 @@ description = "Gestionar todos los almacenes"
 date = 2022-05-17T16:20:00+00:00
 updated = 2022-05-17T16:20:00+00:00
 draft = false
-weight = 2
+weight = 1
 sort_by = "weight"
 template = "docs/page.html"
 
@@ -13,13 +13,11 @@ toc = true
 top = false
 +++
 
-La lista de instalaciones está disponible únicamente en el [Servidor Central de Open mSupply](/docs/getting_started/central-server). Aquí puedes ver todos los almacenes y gestionar sus propiedades.
+La lista de instalaciones está disponible únicamente en el [Servidor Central de Open mSupply](/docs/getting-started/central-server). Aquí puedes ver todos los almacenes y gestionar sus propiedades.
 
 ## Ver las Instalaciones
 
 Selecciona `Administrar` > `Almacenes` en el panel de navegación.
-
-![goto: facilities](images/goto_facilities.png)
 
 Se te presentará una lista de los almacenes en tu sistema
 
@@ -41,15 +39,15 @@ Puedes identificar si un cliente también usa Open mSupply en su almacén si tie
 
 La lista puede mostrar un número fijo de almacenes por página. En la esquina inferior izquierda, puedes ver cuántos almacenes se están mostrando actualmente en tu pantalla.
 
-![Pagination: showing](images/list_showing.png)
+![Pagination: showing](/docs/images/list_showing.png)
 
 Si tienes más almacenes de los que el límite actual permite, puedes navegar entre páginas haciendo clic en el número de página o utilizando las flechas izquierda y derecha (esquina inferior derecha).
 
-![Pagination: navigating](images/list_pagenumbers.png)
+![Pagination: navigating](/docs/images/list_pagenumbers.png)
 
 También puedes seleccionar un número diferente de filas para mostrar por página usando la opción en la esquina inferior derecha de la página.
 
-![Rows per page](images/rows-per-page-select.png)
+![Rows per page](/docs/images/rows-per-page-select.png)
 
 ### Buscar almacenes
 
@@ -95,8 +93,8 @@ Haz clic en `Cancelar` en cualquier momento para revertir tus cambios y cerrar l
 
 ## Permisos y restricciones
 
-Los almacenes solo son visibles en el [Servidor Central de Open mSupply](/docs/getting_started/central-server).
+Los almacenes solo son visibles en el [Servidor Central de Open mSupply](/docs/getting-started/central-server).
 
-Para editar almacenes de forma centralizada, necesitas el permiso Puedes `modificar datos centrales` habilitado en la [Pestaña de permisos de omSupply](https://docs.msupply.org.nz/admin:managing_users?s[]=permission#omsupply_permissions_tab) en tu almacén central.
+Para editar almacenes de forma centralizada, necesitas el permiso Puedes `modificar datos centrales` habilitado en la [Pestaña de permisos de omSupply](https://docs.msupply.org.nz/admin:managing_users?s[]=permission#open_msupply_permissions_tab) en tu almacén central.
 
 ![Can Modify Central Data Permission](images/can_modify_central.png)

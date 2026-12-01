@@ -25,23 +25,26 @@ A detailed list of your inventory appears:
 
 ![Stock: list](images/stock_viewstock.png)
 
-| Column            | Description                                                                                                                                                                                    |
-| :---------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Code**          | Code assigned to this item in mSupply                                                                                                                                                          |
-| **Name**          | This is the name by which mSupply will refer to the item                                                                                                                                       |
-| **Batch**         | Batch number of the stock line                                                                                                                                                                 |
-| **Expiry**        | Expiry date of the batch. Note that the date shows in a red font if there is less than four months from now until the expiry date.                                                             |
-| **VVM Status\***  | <p style="margin-bottom: 0">Indicates the vaccine's viability.</p> <small>\*Enabled via the [Manage VVM status for stock](/docs/manage/facilities/#store-preferences) store preference</small> |
-| **Location**      | Where the item is being stored in your facility                                                                                                                                                |
-| **Unit**          | The unit of measure for the item                                                                                                                                                               |
-| **Pack Size**     | The pack size of the item                                                                                                                                                                      |
-| **Pack Qty**      | Total quantity of stock in your store, in packs                                                                                                                                                |
-| **SOH**           | Total quantity of stock in your store, in units                                                                                                                                                |
-| **Available SOH** | Available stock on hand (not allocated for distribution), in units                                                                                                                             |
-| **Pack cost**     | Cost price per pack                                                                                                                                                                            |
-| **Total**         | Total value of SOH (`Pack qty x Pack cost`)                                                                                                                                                    |
-| **Manufacturer**  | The manufacturer of this stock item. Automatically set when an item variant is selected, or can be manually entered                                                                            |
-| **Supplier**      | Shows the source of this stock item                                                                                                                                                            |
+| Column               | Description                                                                                                                                                                                    |
+| :------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Code**             | Code assigned to this item in mSupply                                                                                                                                                          |
+| **Name**             | This is the name by which mSupply will refer to the item                                                                                                                                       |
+| **Master lists**     | Displays the name of all master lists which this item belongs to                                                                                                                               |
+| **Batch**            | Batch number of the stock line                                                                                                                                                                 |
+| **Expiry**           | Expiry date of the batch. Note that the date shows in a red font if there is less than four months from now until the expiry date.                                                             |
+| **Manufacture date** | The manufacture date of the batch                                                                                                                                                              |
+| **VVM Status\***     | <p style="margin-bottom: 0">Indicates the vaccine's viability.</p> <small>\*Enabled via the [Manage VVM status for stock](/docs/manage/facilities/#store-preferences) store preference</small> |
+| **Location**         | Where the item is being stored in your facility                                                                                                                                                |
+| **Unit**             | The unit of measure for the item                                                                                                                                                               |
+| **Pack Size**        | The pack size of the item                                                                                                                                                                      |
+| **Pack Qty**         | Total quantity of stock in your store, in packs                                                                                                                                                |
+| **SOH**              | Total quantity of stock in your store, in units                                                                                                                                                |
+| **Available stock**  | Available stock on hand (not allocated for distribution), in units                                                                                                                             |
+| **Pack cost price**  | Cost price per pack                                                                                                                                                                            |
+| **Total**            | Total value of SOH (`Pack qty x Pack cost`)                                                                                                                                                    |
+| **Manufacturer**     | The manufacturer of this stock item. Automatically set when an item variant is selected, or can be manually entered                                                                            |
+| **Supplier**         | Shows the source of this stock item                                                                                                                                                            |
+| **Campaign**         | The [campaign](/docs/manage/campaigns/) this stock is allocated to, if any                                                                                                                     |
 
 ### Looking for a specific item
 
@@ -49,13 +52,27 @@ There are a number of available filters, to help you find the stock you are look
 
 ![Stock: filter](images/stock_filter.png)
 
+If you use [campaigns](/docs/manage/campaigns/), you can also filter the list by `Campaign` to show only the stock allocated to a particular campaign, and sort the list by campaign using the `Campaign` column header.
+
+### Group by item
+
+To reduce the number of rows displayed in the table you can click the `Group by item button` which is located at the top right of the table:
+
+![Stock: filter](images/stock_group_by_item.png)
+
+Doing so will group stock lines by the item, such as _Artemether/Lumefantrine 20/120mg Tablet_ in this example:
+
+![Stock: filter](images/stock_grouped_by_item.png)
+
 ### Exporting Stock
 
-The list of Stock can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page) to download the file:
+The list of Stock can be exported to a comma separated file (csv) or an Excel file. Simply click the export button (on the right, at the top of the page) to download the file:
 
 ![Export button](images/export.png)
 
 The export function will download all stock lines, not just the current page, if you have more than 20 of them.
+
+The exported data includes the `Campaign` column, so you can report on stock by campaign in your spreadsheet. Exports also include the **store name and code** — in the data itself, in the download filename, and in the Excel sheet name — so it is clear which store the data came from when you are working with exports from several stores.
 
 ### Non standard items
 

@@ -50,26 +50,24 @@ L'enregistrement des transactions de stocks est une activité centrale d'Open mS
 
 ### Exigences matérielles pour mobile / tablette
 
-Il est possible d'utiliser un navigateur web sur une tablette pour se connecter à un serveur Open mSupply et la seule configuration requise dans ce cas est une tablette suffisamment rapide ayant un navigateur tel que chrome ou firefox.
-
-Pour la solution autonome, hors ligne, une application mobile et aussi disponible pour les appareils android.
+Pour une solution autonome, hors ligne, une application mobile est également disponible pour les appareils Android. C'est l'approche recommandée. Il est possible d'utiliser un navigateur sur une tablette pour se connecter à un serveur Open mSupply, mais cela n'est pas pris en charge. Un navigateur ne permet pas d'utiliser la fonction de découverte du serveur ni la caméra pour scanner les codes-barres, entre autres limitations.
 
 Spécifications recommandées:
 En bref, Open mSupply mobile fonctionne sur tablette Android (pas sur les téléphones car les écrans de téléphone sont trop petits pour une utilisation efficace avec une grande quantité de données).
-L'application nécessite au moins Android 10.
+L'application nécessite au moins Android 9.
 
 |                 | Minimum           | Recommandé        |
 | :-------------- | :---------------- | :---------------- |
 | Taille d'écran  | 9.8 inches        | 10.1 inches       |
 | Résolution      | 768 x 1024 pixels | 800 x 1200 pixels |
-| Version Android | 10                | 14                |
+| Version Android | 9                 | 14                |
 | Processeur      | 64 bit            | 64 bit            |
 | RAM             | 2 Gb              | 4 Gb              |
 | Stockage        | 32 Gb             | 64 Gb             |
 
 <div class="note">Si vous importez Fridge-tags, vous aurez besoin d'au moins Android 12</div>
 
-Pour que nous puissions fournir une assistance, l'appareil doit également être compatible avec le logiciel de gestion des appareils mobiles (MDM) et prendre en charge les services Google. Veuillez contacter [la Fondation mSupply](https://msupply.foundation/#contact) pour plus de détails.
+Pour que nous puissions fournir une assistance, l'appareil doit également être compatible avec le logiciel de gestion des appareils mobiles (MDM) et prendre en charge les services Google. Veuillez contacter [la Fondation mSupply](https://msupply.foundation/contact) pour plus de détails.
 
 Recommandation avant achat: N'hésitez pas à nous contacter pour des tests et/ou des conseils avant de faire un achat important de matériel.
 
@@ -125,6 +123,20 @@ Avant de parler de bande passante et de latence, il convient de mentionner notre
 - Vous avez besoin d'une connexion internet pour utiliser Open mSupply dans ce mode.
 - Une latence élevée (par exemple, satellite ou connexion surchargée) se traduira par des performances plus lentes
 
+## Configuration logicielle requise
+
+### Compatibilité des navigateurs
+
+Open mSupply est une application web : un navigateur web est donc nécessaire sur chaque poste client. Open mSupply ne prend en charge que les navigateurs basés sur Chromium :
+
+- **Chrome, Edge, Opera, Samsung Internet** ou tout autre navigateur basé sur Chromium, version **132 ou plus récente** (publiée en janvier 2025)
+
+Si vous ouvrez Open mSupply dans un navigateur Chromium plus ancien, un avertissement s'affiche au chargement de la page et l'application risque de ne pas fonctionner correctement. Mettez le navigateur à jour pour continuer.
+
+**Firefox et Safari ne sont pas officiellement pris en charge.** Open mSupply repose sur les standards web actuels : une version récente de tout navigateur moderne fonctionnera donc très probablement, mais nous ne testons que sur les navigateurs basés sur Chromium et ne pouvons garantir des corrections que pour les problèmes qui s'y produisent. Internet Explorer n'est pas pris en charge. Sur Android, utilisez l'application mobile Open mSupply plutôt qu'un navigateur (voir [Exigences matérielles pour mobile / tablette](#exigences-materielles-pour-mobile-tablette)).
+
+<div class="note">Les versions d'Open mSupply antérieures à la 3.2 utilisaient l'ancienne interface utilisateur, qui pouvait aussi être ouverte dans des versions récentes de Firefox et Safari. Chrome ou Edge reste recommandé pour ces versions également.</div>
+
 ## Système de sauvegarde
 
 Une fois que vous commencez à utiliser Open mSupply, il est important d'avoir une méthode de sauvegarde de vos données. Dans une installation par défaut, Open mSupply stocke toutes ses données dans un fichier qui devient rapidement volumineux. Vous devez donc disposer d'un périphérique de stockage amovible de grande capacité. Nous recommandons vivement l'utilisation d'un disque dur externe via FireWire (IEEE 1394) ou USB2 pour faciliter le stockage hors site des sauvegardes.
@@ -150,7 +162,7 @@ La version minimum de PostgreSQL est la version 12.
 
 Une installation de mSupply est actuellement requise pour exécuter Open mSupply (elle permet de gérer un certain nombre d'aspects centralisés du système).
 
-A partir de v2.0.00, le serveur central Open mSupply est aussi requis pour une synchronisation réussie. Voir en anglais [Open mSupply central server](/docs/getting_started/central-server/) et [Open mSupply central server site configuration in mSupply](https://docs.msupply.org.nz/synchronisation:sync_sites#open_msupply_central_server_settings) pour plus de détails.
+A partir de v2.0.00, le serveur central Open mSupply est aussi requis pour une synchronisation réussie. Voir en anglais [Open mSupply central server](/docs/getting-started/central-server/) et [Open mSupply central server site configuration in mSupply](https://docs.msupply.org.nz/synchronisation:sync_sites#open_msupply_central_server_settings) pour plus de détails.
 
 Vous obtiendrez le message suivant si le serveur central n'est pas configuré :
 
