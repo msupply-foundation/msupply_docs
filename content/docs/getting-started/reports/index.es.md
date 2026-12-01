@@ -4,7 +4,7 @@ description = "Reportes ce Open mSupply."
 date = 2022-03-19T18:20:00+00:00
 updated = 2022-03-19T18:20:00+00:00
 draft = false
-weight = 31
+weight = 50
 sort_by = "weight"
 template = "docs/page.html"
 
@@ -41,7 +41,7 @@ Para el reporte `Estado de Inventario` puedes filtrar según los siguientes crit
 - `Nombre del Artículo`
 - `Código del Artículo`
 
-Si ingresas valores para el código y el nombre, los elementos que se mostrarán deben coincidir con **ambos** criterios. Por ejemplo, si pones un código de `01` y un nombre de `am`,  solo aparecerán los artículos que tengan un código que contenga `01` y un nombre que contenga `am`.
+Si ingresas valores para el código y el nombre, los elementos que se mostrarán deben coincidir con **ambos** criterios. Por ejemplo, si pones un código de `01` y un nombre de `am`, solo aparecerán los artículos que tengan un código que contenga `01` y un nombre que contenga `am`.
 
 El formulario también muestra las preferencias en las que se basa el reporte
 
@@ -57,7 +57,7 @@ Para imprimir un reporte, haz clic en el botón `Imprimir` que está en la esqui
 
 ![print button](images/print_button.png)
 
-Se abrirá una ventana de vista previa de impresión que te mostrará lo que se va a imprimir y te permitirá elegir la impresora. Para imprimir, puedes hacer clic en el botón de imprimir o usar las teclas `control`+`P` (si usas Windows) o  `cmd`+`P` (si usas Mac).
+Se abrirá una ventana de vista previa de impresión que te mostrará lo que se va a imprimir y te permitirá elegir la impresora. Para imprimir, puedes hacer clic en el botón de imprimir o usar las teclas `control`+`P` (si usas Windows) o `cmd`+`P` (si usas Mac).
 
 ### Exportar un reporte
 

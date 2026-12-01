@@ -4,7 +4,7 @@ description = "Rapports Open mSupply."
 date = 2022-03-19T18:20:00+00:00
 updated = 2022-03-19T18:20:00+00:00
 draft = false
-weight = 31
+weight = 50
 sort_by = "weight"
 template = "docs/page.html"
 
