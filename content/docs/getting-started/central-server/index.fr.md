@@ -4,7 +4,7 @@ description = "Fonctionnalitées du serveur central Open mSupply"
 date = 2022-06-10T11:38:00+00:00
 updated = 2022-06-10T11:38:00+00:00
 draft = false
-weight = 20
+weight = 30
 sort_by = "weight"
 template = "docs/page.html"
 

@@ -4,7 +4,7 @@ description = "Introductory tutorial for Open mSupply."
 date = 2022-03-19
 updated = 2022-03-19
 draft = false
-weight = 40
+weight = 20
 sort_by = "weight"
 template = "docs/page.html"
 

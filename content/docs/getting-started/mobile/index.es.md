@@ -4,7 +4,7 @@ description = "Open mSupply Introduction."
 date = 2023-02-24T18:20:00+00:00
 updated = 2023-02-24T18:20:00+00:00
 draft = false
-weight = 10
+weight = 40
 sort_by = "weight"
 template = "docs/page.html"
 
@@ -30,7 +30,7 @@ Simplemente haz clic en el botón de la opción que prefieras. ¡No te preocupes
 
 Después de seleccionar el modo cliente, verás una lista de servidores disponibles. Estos son los servidores en tu red local.
 
-Es posible que veas`[ No configurado ]`  junto a algunos de los servidores, lo que indica que el servidor aún no ha sido configurado para sincronizarse con un servidor central.
+Es posible que veas`[ No configurado ]` junto a algunos de los servidores, lo que indica que el servidor aún no ha sido configurado para sincronizarse con un servidor central.
 
 ![Mobile server selection](images/mobile_server_selection.png)
 
@@ -43,4 +43,3 @@ Haz clic en el nombre del servidor para seleccionarlo. Si deseas cambiar de serv
 En el modo servidor, configurarás el servidor para que se ejecute en el dispositivo móvil y se sincronice con un servidor central. La pantalla de inicialización es la misma que para las versiones de escritorio y web, con la adición de los detalles del servidor en la parte inferior derecha.
 
 ![Mobile initialisation](images/mobile_initialisation.png)
-
