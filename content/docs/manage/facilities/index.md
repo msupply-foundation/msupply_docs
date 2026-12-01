@@ -4,7 +4,7 @@ description = "Manage all stores"
 date = 2022-05-17T16:20:00+00:00
 updated = 2022-05-17T16:20:00+00:00
 draft = false
-weight = 2
+weight = 1
 sort_by = "weight"
 template = "docs/page.html"
 
@@ -74,6 +74,10 @@ Toggle the preferences on or off as required, and close when you are finished.
             <td>When this preference is enabled, an Indicative Price column is displayed on internal orders (in the requesting store) and on the corresponding requisitions (in the supplying store).</td>
         </tr>
         <tr>
+            <td>Enable blind stock take</td>
+            <td>Hides the display of the snapshot quantity in stocktakes if enabled</td>
+        </tr>
+        <tr>
             <td>Order in packs</td>
             <td>Defaults the Internal Order/Requisition representation to packs instead of units</td>
         </tr>
@@ -124,13 +128,20 @@ Toggle the preferences on or off as required, and close when you are finished.
                 change the destination of the supplier's Outbound Shipment</td>
         </tr>
         <tr>
+            <td>Allow changing target months of stock on internal orders</td>
+            <td>On unless turned off. When it is off for a store that has a <code>Supply interval</code> store property,
+                the <code>Target MOS</code> on general internal orders is fixed to the store's supply interval plus
+                stock safety buffer and cannot be changed on the order. See <a
+                    href="/docs/replenishment/internal-orders/#defining-target-mos-maximum-mos">Internal Orders</a>.</td>
+        </tr>
+        <tr>
             <td>Inbound shipment (external) lines must be authorised</td>
             <td>When this preference is enabled, lines on inbound shipments from external suppliers (i.e. suppliers who are not also Open mSupply stores) cannot be confirmed and added to your stock until they have been authorised by a user with the appropriate permission.</td>
         </tr>
         <tr>
             <td>Number of months to check for consumption when calculating out of stock products</td>
             <td>Sets how many past months are checked for item usage. If an item was used but is now out of stock, it
-                will be flagged as out of stock on the Dashboard.</td>
+                will be flagged as out of stock on the homepage.</td>
         </tr>
         <tr>
             <td>Number of months threshold to show low stock alerts for products</td>
@@ -144,12 +155,12 @@ Toggle the preferences on or off as required, and close when you are finished.
             <td colspan="2" class="parent">Batches expiring in between days</td>
         </tr>
         <tr>
-            <td class="child">◦ First threshold for expiring items (days)</td>
+            <td class="child">First threshold for expiring items (days)</td>
             <td>Days before expiry to start flagging as "expiring soon." Used in the <code>Expiring Stock</code> widget.
                 Note that the widget isn't displayed if both of these threshold settings are unconfigured.</td>
         </tr>
         <tr>
-            <td class="child">◦ Second threshold for expiring items (days)</td>
+            <td class="child">Second threshold for expiring items (days)</td>
             <td>Days before expiry to stop flagging as "expiring soon." Used in Expiring Stock widget.</td>
         </tr>
         <tr>
