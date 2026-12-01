@@ -2,7 +2,7 @@
 title = "Import and Export"
 description = "Import and export central data in and out of the central server as Excel workbooks"
 date = 2026-11-25
-updated = 2026-11-25
+updated = 2026-12-01
 draft = false
 weight = 7
 sort_by = "weight"
@@ -263,15 +263,17 @@ Location types now have a code. Each existing location type has been given its n
 
 Found by `code`.
 
-| Column             | Required | Notes                                                                               |
-| :----------------- | :------- | :---------------------------------------------------------------------------------- |
-| `code`             | Yes      | The ISO currency code, such as `USD`                                                |
-| `rate`             | Yes      | The exchange rate against the home currency, above 0. The home currency's rate is 1 |
-| `is_home_currency` | Yes      | `TRUE` for the home currency                                                        |
-| `is_active`        | Yes      | `FALSE` removes the currency from use                                               |
-| `date_updated`     |          | Export only. The day the currency last changed                                      |
+| Column             | Required | Notes                                                                                                                                    |
+| :----------------- | :------- | :--------------------------------------------------------------------------------------------------------------------------------------- |
+| `code`             | Yes      | The ISO currency code: three letters, such as `USD`. A new currency with any other code is refused, because amounts can't be shown in it |
+| `rate`             | Yes      | The exchange rate against the home currency, above 0. The home currency's rate is 1                                                      |
+| `is_home_currency` | Yes      | `TRUE` for the home currency                                                                                                             |
+| `is_active`        | Yes      | `FALSE` removes the currency from use                                                                                                    |
+| `date_updated`     |          | Export only. The day the currency last changed                                                                                           |
 
 There must be exactly one home currency. You can move the home currency from one currency to another in the same file, in any row order. You can't change the home currency once any shipment or purchase order has been valued in it.
+
+A new standalone central server already has a home currency: the one chosen when it was set up, or USD. To use a different home currency, add it with `is_home_currency` set to `TRUE`, and set the existing one's `is_home_currency` to `FALSE` in the same file. Do this before any shipment or purchase order is valued in the existing one.
 
 ### Names
 
