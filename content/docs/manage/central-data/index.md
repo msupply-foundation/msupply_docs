@@ -119,6 +119,8 @@ A row finds the record it changes in one of two ways:
 
 If a row has both an id and a lookup key, they must belong to the same record. If you copy a row and change only its code, the import stops with an error rather than changing the wrong record's code. The exceptions are **units** and **master lists**: change the name on a row that keeps its id, and the import renames the record.
 
+A row with a new id can't take a lookup key another record already has. If you copy a row and change only its id, the import stops with an error saying the code (or username) is already used, and by which record, such as `code CL9 is already used by New Clinic A (id …)`. If an earlier row of the same sheet added or changed that record, the error names that row instead: `code CL9 is already used by New Clinic A on row 3`. For a deleted user's username, it says the username is used by a deleted user. On a sheet whose lookup key is several columns, such as an item in a store, the error says the record already exists.
+
 Codes and ids match exactly, letter case included: `cold` doesn't find a location type coded `COLD`. Unit names and usernames match in any letter case.
 
 ### Referring to other records
@@ -149,9 +151,9 @@ Some records can't be deleted while something else uses them. For example, you c
 Open the **Import** tab.
 
 1. Drag your `.xlsx` file onto the upload area, or click **Browse files** and choose it.
-2. Open mSupply checks every row and shows a preview. **Nothing is changed yet.**
+2. Open mSupply checks every row and shows a preview. **Nothing is changed yet.** A large file can take several minutes to check; the upload area says the file is being checked until the preview appears.
 3. Read the preview (see below).
-4. If there are no problems, click **Import _n_ changes** at the bottom of the page.
+4. If there are no problems, click **Import _n_ changes** at the bottom of the page. A large file can take several minutes to import; the bar at the bottom of the page says the file is importing until it's done.
 
 A file can be up to **50 MB** and have up to **100,000 rows** across all its sheets.
 
@@ -178,7 +180,7 @@ If the file matches what's already saved, the preview says there's nothing to im
 
 Rows that wouldn't change anything aren't written, so they don't sync to remote sites. Importing a whole export again only touches the rows you edited.
 
-After the import, a message confirms how many records were added, updated and deleted. To import another file, click **Choose another file**.
+After the import, a message names the file and confirms how many records were added, updated and deleted. To import another file, click **Choose another file**.
 
 ### Fixing problems
 
@@ -188,11 +190,11 @@ If any row has a problem, **nothing in the file is imported**, and the **Import*
 
 The easiest way to fix them:
 
-1. Click **Download with errors**. You get a copy of your file with an `error` column added to each sheet. Each row with a problem has its problems written in that column.
+1. Click **Download with errors**. You get a copy of your file with an `error` column added to each sheet. Each row with a problem has its problems written in that column. Problems that aren't on a row of their own, such as a misspelt heading or a sheet whose name isn't a table, are listed on an `errors` sheet at the front of the file, with the sheet, row and column of each.
 2. Open the file in Excel and fix each row.
 3. Back on the Import tab, click **Choose another file** and choose the fixed file.
 
-You don't need to delete the `error` column: the import ignores it.
+You don't need to delete the `error` column or the `errors` sheet: the import ignores both.
 
 <div class="note">
 Open mSupply keeps your uploaded file for an hour. After that, choose the file again before you import it or download its errors.
