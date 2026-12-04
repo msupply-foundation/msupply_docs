@@ -251,13 +251,13 @@ In this section, you can see or edit a transport reference number (eg. a booking
 
 The status sequence is located at the bottom left corner of the Outbound Shipment screen.
 
-Passed statuses are highlighted in blue, next statuses appear in grey.
+The current status is highlighted in orange, passed statuses appear in black and next statuses in grey.
 
 ![status sequence 2](images/os_statussequence2.png)
 
 ![status sequence 3](images/os_statussequence3.png)
 
-There are 6 status for the Outbound Shipment, these are listed below alongside the comparable status in mSupply
+There are 7 statuses for the Outbound Shipment, these are listed below alongside the comparable status in mSupply
 
 | Status        | Description                                                                                                     | mSupply | Editable |
 | :------------ | --------------------------------------------------------------------------------------------------------------- | :-----: | :------: |
@@ -265,14 +265,19 @@ There are 6 status for the Outbound Shipment, these are listed below alongside t
 | **Allocated** | Allocation is confirmed. Goods are no longer available for other shipments but are still part of your inventory |   sg    |    ✓     |
 | **Picked**    | Shipment is picked and is now ready to ship. Goods are no longer part of your inventory                         |   cn    |    ✓     |
 | **Shipped**   | Shipment has been shipped.                                                                                      |   fn    |          |
-| **Delivered** | Your customer has received the shipment. Goods are now part of their inventory                                  |   fn    |          |
+| **Delivered** | Your customer has confirmed that the shipment was delivered                                                     |   fn    |          |
+| **Received**  | Your customer has received the shipment. Goods are now part of their inventory                                  |   fn    |          |
 | **Verified**  | Your customer has verified the quantity of the shipment.                                                        |   fn    |          |
+
+<div class="note">
+Delivered, Received and Verified only apply when your customer is another store using Open mSupply. They are set automatically as your customer processes the matching Inbound Shipment; you can't choose them yourself.
+</div>
 
 <div class="note">
 Statuses will default to the previously available status if you have limited the available statuses in your store preferences. 
 </div>
 
-If you hover over the status sequence, a shipment history window appears. You can see the date when a shipment was updated from one status to another.
+If you hover over the status sequence, a `Status history` window appears. You can see the date when a shipment was updated from one status to another.
 
 <div class="imagetitle">
 This shipment has been created, allocated and picked on 29/03/2022
@@ -288,11 +293,11 @@ Checking the `Hold` checkbox prevents the Outbound Shipment from being updated t
 
 ![Outbound checkbox](../../../images/holdcheckbox.png)
 
-### Cancel and Confirm button
+### Returning to the list and the Confirm button
 
-#### Cancel Button
+#### Returning to the list
 
-Tap on the `Close` button to quit the Outbound Shipment view and return to the Outbound Shipments list.
+There is no `Close` button. To return to the Outbound Shipments list, tap on `Outbound Shipments` in the breadcrumb at the top left of the screen, or in the navigation menu.
 
 #### Confirm Button
 
@@ -352,13 +357,11 @@ Once the item is selected, you can see the following information:
 
 ![add item headers](images/additem_headers.png)
 
-#### Issue [Quantity] of units in packs of [Pack Size]
+#### Issue [Quantity] [Units]
 
 In the `Issue` field, you can enter the quantity that you want to issue to your customer.
 
-By default, you are invited to issue a quantity of **units**. However, you have the possibility to issue a quantity of packs instead by changing the value in the second dropdown (`Pack Size`).
-
-Default value is `Any` when you are issuing units.
+By default, you are invited to issue a quantity of **units**: the `Units` dropdown next to the `Issue` field shows the item's unit (e.g. `Tab`). You can issue a quantity of packs instead by choosing a pack size in that dropdown (e.g. `Packs of 12`).
 
 ![Outbound Issue quantity](images/os_issuequantityinunits.png)
 
@@ -446,14 +449,14 @@ This warning tells you that because of the available pack sizes, the system has 
 
 ![pack sizes warning!](images/os_warning_no_quantity.png)
 
-If you add an item, forget to enter a quantity to issue, and click `OK` you will see this warning message. It is informing you that there is no issue quantity; from here you can click `OK` again to confirm that you intended to enter `0`, in which case the window will close and a placeholder row will be added to the shipment. You can edit the row later and add a quantity. If you forget to add a quantity however, and confirm the shipment as allocated, this row will be removed!
+If you add an item, forget to enter a quantity to issue, and click `Save` you will see this warning message next to the buttons. It is informing you that there is no issue quantity; from here you can click `Save` again to confirm that you intended to enter `0`, in which case the window will close and a placeholder row will be added to the shipment. You can edit the row later and add a quantity. If you forget to add a quantity however, and confirm the shipment as allocated, this row will be removed!
 
 ### Issue a quantity of packs
 
 You can decide to issue a quantity of **packs**. To do this, you can change the value in the dropdown.
 
 <div class="imagetitle">
-Let's imagine that your customer only wants pack size of 12 units. You can change the dropdown value from `Units` to `12`. 
+Let's imagine that your customer only wants pack size of 12 units. You can change the `Units` dropdown from the item's unit (e.g. `Sachet`) to `Packs of 12`. 
 </div>
 
 ![Alt Text](images/os_additem_switchtopack_1.png)
@@ -480,11 +483,11 @@ When a pack size is selected, stock lines which have a different pack size from 
 
 ### Manual Allocation
 
-Regardless of if you chose to issue a quantity of units or packs, you can always manually change the quantity at the batch number level directly before pressing on OK.
+Regardless of if you chose to issue a quantity of units or packs, you can always manually change the quantity at the batch number level directly before pressing on `Save`.
 
 You simply have to enter or edit the quantity in the `Packs Issued` column.
 
-The values in the **Total quantity** row will be automatically updated with the new quantity.
+The totals at the bottom of the window are automatically updated with the new quantity.
 
 <div class="note">
  <b></b> When allocating quantities at the batch number level, the quantity you enter is always a quantity of packs. 
@@ -509,7 +512,7 @@ Since there is no stock available for <i>050457 Amoxicillin Dry Powder for Suspe
 
 ![Alt Text](images/os_additem_placeholder.png)
 
-When you look at an Outbound Shipment, you can see if a shipment line has not been allocated or has been partially allocated when it is highlighted in blue.
+When you look at an Outbound Shipment, you can see if a shipment line has not been allocated or has been partially allocated when it is highlighted (a tinted row with a coloured bar on its left edge, and `Unallocated` in the `Batch` column).
 
 ![Alt Text](images/os_placeholderlines.png)
 
@@ -517,9 +520,9 @@ When you look at an Outbound Shipment, you can see if a shipment line has not be
 
 When you are happy with the quantity, you can either press on:
 
-- the `OK` button. You are redirected to the Outbound Shipment view and your item has been added to the list
+- the `Save` button. You are redirected to the Outbound Shipment view and your item has been added to the list
 
-- the `OK & Next` button to add another item right away
+- the `Save & next` button to add another item right away
 - the `Cancel` button if you do not want to add the item to the Outbound Shipment any more
 
 ## Adding lines to an Outbound Shipment using a Master List
@@ -533,8 +536,7 @@ Note that the lists shown are those which are visible to the customer of the shi
 
 ![Add Item button](../../../images/add-item-master-lists.png)
 
-Click `OK` on the prompt:
-![Add Item button](../../../images/add-item-master-list-prompt.png)
+Select the list and click `Save`. There is no confirmation prompt: the lines are added straight away.
 
 You will then have unallocated (placeholder) lines added to your shipment, which will then look like this:
 
@@ -647,8 +649,9 @@ Once shipping has been confirmed:
 
 If your customer is also using mSupply, you will be able to see when they'll receive your shipments:
 
-- status will become `DELIVERED` when goods are received: your customer confirmed that they received your goods
-- status will become `VERIFIED` when shipment has been verified by your customer. Goods are now a part of their inventory.
+- status will become `DELIVERED` when your customer confirms that the shipment has been delivered
+- status will become `RECEIVED` when your customer has received the goods. Goods are now a part of their inventory.
+- status will become `VERIFIED` when shipment has been verified by your customer.
 
 ## Process return of stock from an Outbound Shipment
 
@@ -696,18 +699,7 @@ When you are happy with the quantities and reasons, you can press on:
 
 ## Viewing an Outbound Shipment
 
-When viewing a specific shipment, you can view the batches on that shipment grouped by item or with each batch listed separately.
-To change the view mode, click the `Group by item` switch.
-
-![Group by Item button](../../../images/table_group_by_item_button.png)
-
-When grouped by item, you can expand the item to see individual batches, or use the expand in the table header to expand all grouped rows. If you click on an item you will also see all selected batches, as shown in this example:
-
-![Group by Item](images/os_group_by_item.png)
-
-This is how the expanded view looks:
-
-![Group by Item](images/os_group_by_item_expanded.png)
+Each batch on the shipment is listed as its own line. (The `Group by item` switch from earlier versions is not available.)
 
 If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 

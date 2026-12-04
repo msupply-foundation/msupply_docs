@@ -56,22 +56,23 @@ on OpenmSupply :
 
 ### Issuing stock out using the barcode
 
-To begin, open the Outbound Shipment. If the status is `New`, `Allocated` or `Picked` you can start the scanner using the `Scan` button:
+To begin, open the Outbound Shipment. If the status is `New`, `Allocated` or `Picked` you can scan items:
+
+- **With a hardware scanner** (USB or an integrated Honeywell scanner), there is nothing to start: the scanner is always listening while the shipment is open, and a `Scanner ready` status shows at the top of the screen.
+- **With the Android camera**, tap on the `Scan` button each time you want to scan a barcode.
 
 ![Scan button](images/os_scan_button.png)
 
-<div class="tip">You can also press the 'control (ctrl)' and 's' keys at the same time to start scanning</div>
-
 ### Adding items
 
-Once the scanner is started you can scan items. Each time a barcode is detected by the scanner the `Add Item` window is shown. If the scanned barcode matches an item in your database then this item is automatically selected. When no match is made, the usual drop down selection is shown allowing you to select an item.
+Each time a barcode is detected by the scanner the `Add Item` window is shown. If the scanned barcode matches an item in your database then this item is automatically selected. When no match is made, the usual drop down selection is shown allowing you to select an item.
 
 In addition, if the scanned barcode provides batch information and a match exists in your database, then all other batch lines are disabled, and the matching line is focused.
 
 ![Adding items by scanning](images/add-item-by-barcode.png)
 
-After entering a quantity of the item, click `Ok` as usual.
+After entering a quantity of the item, click `Save` as usual.
 
 In the case when the scanned barcode did not match any of the items in your database, this barcode is saved against the item selected in the `Add item` window. This means that the next time this particular item is scanned, it will correctly match an item.
 
-When using the desktop application, the scanner will continue accepting barcodes until you click the `Scan` button a second time. You can continue to scan items and enter their quantity until all items are added.
+A hardware scanner keeps accepting barcodes for as long as the shipment is open, so you can continue to scan items and enter their quantity until all items are added.
