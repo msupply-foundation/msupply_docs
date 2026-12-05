@@ -23,11 +23,11 @@ You can scan using a USB scanner (desktop app), the camera on an Android tablet,
 
 ## Scanning stock into an inbound shipment
 
-To begin, open the inbound shipment. As long as the shipment is not yet `Verified`, you can start the scanner using the `Scan` button in the top right of the screen.
+To begin, open the inbound shipment. As long as the shipment can still be edited, a connected hardware scanner (a USB scanner or a Honeywell device) is listening all the time, and `Scanner ready` is shown at the end of the header fields: just scan a product. There is nothing to start or stop.
 
-<div class="tip">You can also press the 'control (ctrl)' and 's' keys at the same time to start scanning.</div>
+On an Android tablet, use the `Scan` button in the top right of the screen to scan with the camera. Each press scans one barcode.
 
-On a phone or other small screen the `Scan` button is the main way to add items - line-by-line editing is not available.
+On a phone or other small screen the `Scan` button is the main way to add items: line-by-line editing is not available.
 
 ### Scanning a product
 
