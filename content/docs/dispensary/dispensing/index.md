@@ -63,7 +63,7 @@ From this screen you can:
 
 ### Searching for a prescription
 
-Prescriptions can be filtered by Status, Reference, Invoice Number, Dispensing Date, and Patient Name
+Prescriptions can be filtered by Status, Reference, Invoice Number, Dispensing Date, and Patient Name. The patient name and dispensing date filters are always shown above the list; the others are added with the `Add filter` button.
 
 ![Prescription filter panel with options to filter by Status, Reference, Invoice Number, Dispensing Date, and Patient Name](images/prescription_filters.png)
 
@@ -83,7 +83,7 @@ You can delete a prescription from the Prescription list.
 
 1. Select the prescription that you want to delete by checking the box on the left end of the list. You can select more than one prescription to be deleted. You can even select them all using the master checkbox in the list headers.
 2. The `Actions` footer will display at the bottom of the screen when a prescription is selected. It will display the number of prescriptions selected and the actions which can be taken. Click `Delete`.
-3. A notification confirms how many prescriptions were deleted (bottom left corner).
+3. Accept the confirmation. The deleted records disappear from the list.
 
 <div class="note">
 You can only delete Prescriptions with a status <code>NEW</code> or <code>PICKED</code>. Verified prescriptions can be cancelled, but not deleted. Prescriptions which were generated from a <a href="/docs/dispensary/prescriptions/">prescription</a> cannot be deleted at all - see <a href="#dispensing-a-prescription-request">Dispensing a Prescription Request</a>.
@@ -100,38 +100,34 @@ You can only delete Prescriptions with a status <code>NEW</code> or <code>PICKED
 
 ![New dispensing record button in the top right corner of the dispensing list](images/click_new_prescription.png)
 
-3. The `Create dispensing record` window opens, in which you can select a patient and other details for the prescription
+3. The `Create dispensing record` window opens, in which you search for the patient
 
 ![Create dispensing record window with patient search field and optional prescription details](images/prescription_new_prescription_name.png)
 
 #### Select a Patient
 
-In the `Create dispensing record` window, you will be presented with a form to search for available patients. The patients list will load when you start typing - once you see the correct patient on your screen you can select it (you do not need the enter the full name or code)
+In the `Create dispensing record` window, search for the patient using any of the `First name`, `Last name`, `Date of birth` or `Patient ID` fields. Matching patients are listed as you type - you do not need to enter the full name or code. Click on the patient to choose them: the dispensing record is created straight away.
 
-If no match is found, a `New patient` button will appear. Click this to open a section where you can enter the patient's details.  
-![New patient button appearing when no matching patient is found in the search](images/prescription_new_prescription_no_match.png)
+To look for patients who were created at another store, click `Search other stores`.
 
-Enter the patient's first name and last name to enable the `Search` button. This will show any matching patients even if they were created on a different mSupply site.
+If no match is found, click `Create a new one` (or the `New patient` button at the top of the window) to enter the patient's details.  
+![Create a new one link and New patient button appearing when no matching patient is found in the search](images/prescription_new_prescription_no_match.png)
 
-![Create new patient form with first name and last name fields and a Search button](images/prescription_new_prescription_create_patient.png)
+The new patient form is filled in with the names you searched for, and checks whether a patient with that name already exists. Enter the remaining details, then click `Save & dispense` to add the patient and create the dispensing record.
 
-Click on a patient to select them for the prescription, or choose `Create new patient` to proceed and enter the remaining details for a new patient. Once complete, select Save to add the patient and continue creating the prescription.
+![New patient form prefilled from the search, with a duplicate check and a Save & dispense button](images/prescription_new_prescription_create_patient.png)
 
 <div class="tip">
-If you have found a matching patient, but it's not the correct one, click the <b>New Patient</b> option which shows at the bottom of the list
+If you have found a matching patient, but it's not the correct one, click the <b>New patient</b> button at the top of the window
 </div>
 
 ### Patient
 
-If you’ve selected the wrong patient, you can change the patient by typing in the `Patient` field to search and select the correct one from the dropdown list. If no match is found, you can also create a new patient from here.
-
-If you have selected the wrong patient, you can change the patient name in the `Patient` field by typing some characters to search and then selecting from the dropdown list:
+If you’ve selected the wrong patient, click in the `Patient` field. The patient search window opens, showing which patient you are changing from: search for the correct patient and click on them. If no match is found, you can also create a new patient from here.
 
 ![Step 1: Typing in the Patient field to search for a different patient](images/prescription_change_patient_step_1.png)
 ![Step 2: Dropdown list of matching patients to select from](images/prescription_change_patient_step_2.png)
 ![Step 3: Prescription updated with the newly selected patient name](images/prescription_change_patient_step_3.png)
-
-You may need to type more of the patient's name or code if you have more than 100 patients for the patient's name to show on the dropdown list.
 
 ### Edit the Patient Details
 
@@ -144,11 +140,11 @@ Insurance details can be viewed in the Insurance tab if you have setup [Insuranc
 
 #### Clinician
 
-This is an optional field for the clinician who prescribed the medicine. You can search for an existing clinician by code or name. If no match is found, click `Create clinician` to add a new one.
+This is an optional field, in the header of the dispensing record, for the clinician who prescribed the medicine. You can search for an existing clinician by code or name. If no match is found, click `Create clinician` to add a new one.
 
 ![Clinician search field showing results and a Create clinician option when no match is found](images/clinicians_search_new_prescription.png)
 
-Enter the clinician's details, then click `Create` to save the clinician and add them to the prescription.
+Enter the clinician's details, then click `Save` to save the clinician and add them to the prescription.
 
 ![New clinician creation form with fields for clinician details and a Create button](images/clinicians_create_from_new_prescription.png)
 
@@ -166,14 +162,12 @@ Support for Editing clinicians will be available in future versions of Open mSup
 
 #### Set other Prescription Fields
 
-The following fields are optional - if none of these are useful for you, simply click `Create` to create the prescription after selecting the patient.
+Choosing a patient creates the dispensing record straight away. The following fields are optional; they are in the header of the dispensing record, and you can fill them in afterwards:
 
 - **Date**: The dispensing date. This defaults to the current date, but can be changed to a past date if you're entering a backdated prescription.
 - **Reference**: This is a free text field that can be used to store a reference number or other information about the prescription.
 - **Clinician**: The clinician who prescribed the medicine.
 - **Program**: The program that this prescription is associated with. If selected, only items from this program will be available to add to the prescription.
-
-After selecting a patient, and filling in any other relevant details, press the `Create` button.
 
 <div class="imagetitle">
 If everything went well, you should see the name of your patient in the top left corner and the status should be <code>NEW</code> 
@@ -232,7 +226,7 @@ In the **Actions** section, you can:
 
 The status tracking is located at the bottom left corner of the Prescription screen.
 
-Passed statuses are highlighted in blue, next statuses appear in grey.
+The current status is highlighted in orange, passed statuses appear in black and next statuses in grey.
 
 ![Prescription status bar showing New and Picked statuses highlighted in blue as passed](images/prescription_statussequence1.png)
 
@@ -246,7 +240,7 @@ There are 3 status for a Prescription:
 | **Picked**   | Prescription is picked and is now ready to give to the patient. Goods are still part of your inventory and prescription can still be edited. |
 | **Verified** | The patient has received their medicine.                                                                                                     |
 
-If you hover over the status tracking, a prescription history window appears. You can see the date when a prescription was updated from one status to another.
+If you hover over the status tracking, a `Status history` window appears. You can see the date when a prescription was updated from one status to another.
 
 <div class="imagetitle">
 This prescription has been created, picked and verified on 18/08/2023
@@ -254,11 +248,11 @@ This prescription has been created, picked and verified on 18/08/2023
 
 ![Prescription history popup showing dates when status changed from New to Picked to Verified](images/prescription_statussequence_hover.png)
 
-### Close and Confirm button
+### Returning to the list and the Confirm button
 
-#### Close Button
+#### Returning to the list
 
-Tap on the `Close` button to quit the dispensing record and return to the Dispensing list.
+There is no `Close` button. To return to the Dispensing list, tap on `Dispensing` in the breadcrumb at the top left of the screen, or in the navigation menu.
 
 #### Confirm Button
 
@@ -277,9 +271,7 @@ Tap on the `Add Item` button (top right corner) of the prescription window or pr
 
 ![Add Item button in the top right corner of the prescription view](images/prescription_add_item_button.png)
 
-Once an item has been added to the prescription, you can also use the `New Item` button in the left hand panel to add an additional item.
-
-![New Item button in the left hand panel for adding another item to the prescription](images/prescription_new_item_button.png)
+The `Add Item` window adds one item at a time. To add another item, tap on `Add Item` again once you have saved the first one.
 
 ### Select an Item
 
@@ -368,7 +360,7 @@ This warning tells you that because of the available pack sizes, the quantity yo
 
 ![Warning message indicating some stock is on hold or expired and cannot be auto-allocated](images/prescription_warning_on-hold.png)
 
-This warning tells you that some of your stock is on hold and/or expired cannot be auto allocated.
+This warning tells you that some of your stock is expired and has not been auto allocated. Stock that is on hold is not shown at all when dispensing.
 
 #### Issuing in doses
 
@@ -389,7 +381,7 @@ The following quantity columns will be displayed instead when issuing a vaccine 
 ### Manual Allocation
 
 Regardless if how the system automatically allocates stock, you can always manually change the quantity at the batch number level directly.
-This method also allows you to select expired batches, but not on hold batches.
+This method also allows you to select expired batches. Batches that are on hold are not listed.
 
 To select or adjust the selected batches, enter or edit the quantity in the `Units Issued` column.
 
@@ -410,6 +402,8 @@ There are 3 ways to enter directions
 
 2. You can enter a set or abbreviated directions in the text box which will be expanded to the full directions field
    [(See mSupply Docs for abbreviation configuration)](https://docs.msupply.org.nz/dispensing:abbreviations)
+
+When the abbreviation is expanded, the abbreviation box is cleared and the full text is shown in the directions box. Click outside the box (or press `Tab`) to expand it: pressing `Enter` saves the line.
 
 ![Abbreviated directions typed in the text box being automatically expanded to full direction text](images/prescriptions_abbr_expansion.png)
 
@@ -448,8 +442,7 @@ To edit a prescription line, tap on it. You will be presented with the `Edit Ite
 2. Select the line(s) you want to delete by checking the box(es) on the left hand side of the list
 3. The `Actions` footer will display at the bottom of the screen when a prescription line is selected. It will display the number of prescription lines selected and the actions which can be taken.
 4. Click `Delete`
-5. Accept the confirmation
-6. A success notification will be shown on the bottom left of the screen
+5. Accept the confirmation. The deleted lines disappear from the list.
 
 <div class="imagetitle">
 In the below example, we are deleting <i>item 088882 - Ibuprofen 200mg tablets</i>
@@ -457,7 +450,6 @@ In the below example, we are deleting <i>item 088882 - Ibuprofen 200mg tablets</
 
 ![Step 1: Selecting a prescription line by checking its checkbox to mark it for deletion](images/prescription_delete_lines_step_1.png)
 ![Step 2: Actions footer appearing at the bottom with the number of lines selected and Delete option](images/prescription_delete_lines_step_2.png)
-![Step 3: Success notification confirming the prescription line was deleted](images/prescription_delete_lines_step_3.png)
 
 <div class="tip">
 You can delete multiple lines at once. Be sure to review what is selected before performing the Delete action. 
@@ -546,7 +538,7 @@ See the [Directions](#directions) section for more information.
 
 ### Printing All
 
-When viewing the overall prescription, you'll see that lines that have directions will have a comment bubble icon. Once all the directions are entered on all the lines, this is a good time to print all your labels! Press the `Print Labels` button at the top of the page, or use the keyboard shortcut `Alt` + `L`.
+When viewing the overall prescription, you'll see that lines that have directions will have a comment bubble icon. Once all the directions are entered on all the lines, this is a good time to print all your labels! Press the `Print all labels` button at the top of the page, or use the keyboard shortcut `Alt` + `L`.
 
 ![Prescription detail view showing Print Labels button and comment bubble icons on lines that have directions](images/prescription_page.png)
 
@@ -554,7 +546,7 @@ Note: If you have multiple batches of the same item, only 1 label will be printe
 
 ### Printing Selected Rows
 
-You can select individual rows in the prescription to print labels for by ticking the column on the left, then pressing `Print Labels` in the action bar at the bottom of the screen.
+You can select individual rows in the prescription to print labels for by ticking the column on the left, then pressing `Print selected labels` in the action bar at the bottom of the screen.
 
 ![Action bar at the bottom of the prescription showing Print Labels button after selecting individual rows](images/prescription_print_label_row.png)
 
@@ -586,7 +578,7 @@ The prescription detail view shows each item in the prescription, along with the
 
 If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 
-Click on the `Show / hide columns` button which is at the top right of the table. This gives a list of the columns available - you can check the columns you want to see. The options chosen are stored for the current browser, so next time you view a Prescription, you will see the selected columns only. If you have chosen which columns to show, then the button is shown in blue to remind you that there are more columns available.
+Click on the columns button which is above the table, on the right. This gives a list of the columns available - click the eye icon next to a column to show or hide it. You can also move and pin columns from this list. The options chosen are stored for the current browser, so next time you view a Prescription, you will see the selected columns only. If you have hidden some columns, the button is highlighted to remind you that there are more columns available.
 
 ![Step 1: Show/hide columns button at the top right of the prescription detail table](images/prescription_columns_step_1.png)
 ![Step 2: Column visibility checklist showing which columns can be shown or hidden](images/prescription_columns_step_2.png)
@@ -598,7 +590,7 @@ If some columns are hidden, you can click `Show all` to show all of the columns 
 
 If a prescription has already been verified it can't be deleted, but it can be cancelled.
 
-This is done in the Side panel actions section.
+This is done with the `Cancel dispensing record` button in the side panel.
 ![Cancel button in the side panel Actions section for cancelling a verified prescription](images/prescriptions_cancel_button.png)
 
 Once a prescription is cancelled, it will still show in the list of prescriptions, but with a status of `CANCELLED`.
@@ -611,11 +603,11 @@ Once a prescription is cancelled, it will still show in the list of prescription
 
    ![Confirm Verified button used to verify a prescription and trigger the payment modal](images/prescription_confirm_verified.png)
 
-2. If there is a non-zero sell price for the items in the prescription, A new window will appear for you to enter the payment details for the patient's prescription.
+2. If [insurance providers](/docs/dispensary/patients/#insurance) are set up and there is a non-zero sell price for the items in the prescription, a new window will appear for you to enter the payment details for the patient's prescription.
 
    ![Payment modal showing fields for entering payment method and amount for a prescription](images/prescription_payment_modal.png)
 
-3. Click the `Save` button once everything is done.
+3. Click the `OK` button once everything is done.
 
 4. Clicking the `Cancel` button will stop the saving process.
 
@@ -635,7 +627,7 @@ If there are available insurances policies for your patients, you can indicate t
 
    ![Payment modal showing the discount amount and insurance-covered amount populated after selecting an insurance policy](images/insurance_covered.png)
 
-4. Click the `Save` button once everything is done.
+4. Click the `OK` button once everything is done.
 
 ## Shortcuts
 
