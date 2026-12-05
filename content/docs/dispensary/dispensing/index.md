@@ -83,7 +83,7 @@ You can delete a prescription from the Prescription list.
 
 1. Select the prescription that you want to delete by checking the box on the left end of the list. You can select more than one prescription to be deleted. You can even select them all using the master checkbox in the list headers.
 2. The `Actions` footer will display at the bottom of the screen when a prescription is selected. It will display the number of prescriptions selected and the actions which can be taken. Click `Delete`.
-3. A notification confirms how many prescriptions were deleted (bottom left corner).
+3. Accept the confirmation. The deleted records disappear from the list.
 
 <div class="note">
 You can only delete Prescriptions with a status <code>NEW</code> or <code>PICKED</code>. Verified prescriptions can be cancelled, but not deleted. Prescriptions which were generated from a <a href="/docs/dispensary/prescriptions/">prescription</a> cannot be deleted at all - see <a href="#dispensing-a-prescription-request">Dispensing a Prescription Request</a>.
@@ -442,8 +442,7 @@ To edit a prescription line, tap on it. You will be presented with the `Edit Ite
 2. Select the line(s) you want to delete by checking the box(es) on the left hand side of the list
 3. The `Actions` footer will display at the bottom of the screen when a prescription line is selected. It will display the number of prescription lines selected and the actions which can be taken.
 4. Click `Delete`
-5. Accept the confirmation
-6. A success notification will be shown on the bottom left of the screen
+5. Accept the confirmation. The deleted lines disappear from the list.
 
 <div class="imagetitle">
 In the below example, we are deleting <i>item 088882 - Ibuprofen 200mg tablets</i>
@@ -451,7 +450,6 @@ In the below example, we are deleting <i>item 088882 - Ibuprofen 200mg tablets</
 
 ![Step 1: Selecting a prescription line by checking its checkbox to mark it for deletion](images/prescription_delete_lines_step_1.png)
 ![Step 2: Actions footer appearing at the bottom with the number of lines selected and Delete option](images/prescription_delete_lines_step_2.png)
-![Step 3: Success notification confirming the prescription line was deleted](images/prescription_delete_lines_step_3.png)
 
 <div class="tip">
 You can delete multiple lines at once. Be sure to review what is selected before performing the Delete action. 
@@ -609,7 +607,7 @@ Once a prescription is cancelled, it will still show in the list of prescription
 
    ![Payment modal showing fields for entering payment method and amount for a prescription](images/prescription_payment_modal.png)
 
-3. Click the `Save` button once everything is done.
+3. Click the `OK` button once everything is done.
 
 4. Clicking the `Cancel` button will stop the saving process.
 
@@ -629,7 +627,7 @@ If there are available insurances policies for your patients, you can indicate t
 
    ![Payment modal showing the discount amount and insurance-covered amount populated after selecting an insurance policy](images/insurance_covered.png)
 
-4. Click the `Save` button once everything is done.
+4. Click the `OK` button once everything is done.
 
 ## Shortcuts
 
