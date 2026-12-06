@@ -29,22 +29,23 @@ Choose `Cold chain` > `Monitoring` in the navigation panel.
 
 ![goto monitoring](images/goto_monitoring.png)
 
-This page contains three tabs, displaying different views of temperature monitoring data. The tab which will be displayed by default is the `Chart` tab.
+This page contains three tabs, shown in the page header, displaying different views of temperature monitoring data. The tab which will be displayed by default is the `Chart` tab.
 
 ### Chart
 
 ![Chart view](images/chart_view.png)
 
-The chart tab displays a chart plot for all configured sensors. You can filter the data displayed by:
+The chart tab, `Temperature by sensor`, displays a chart plot for all configured sensors. You can filter the data displayed by:
 
 - Sensor name
 - Location
-- Date/Time Range
+- Date/time range
 - Breach type
+- Unacknowledged
 
-To add a filter to the page, choose the required filter from the drop down.
+The `Date/time range` and `Unacknowledged` filters are shown by default. To add another filter, click `Add filter` and choose it from the list. To remove all filters, click `Clear all`.
 
-<div class="note">By default, data from the last 24 hours is shown. Use the <code>From date/time</code> and <code>To date/time</code> fields to look at a longer period of time.
+<div class="note">By default, data from the last 24 hours is shown. Use the <code>Date/time range</code> filter to look at a longer period of time.
 </br></br>
 The filters also retain their values when you switch between the tabs.
 </br></br>
@@ -57,9 +58,9 @@ If the sensor has recorded a breach - an icon will be shown on the chart. Clicki
 
 ![Chart Breach](images/chart_breach.png)
 
-To close the popup, click the red x in the top right corner.
+To close the popup, click the x in the top right corner.
 
-Also shown on the chart are red (top) and blue (bottom) shaded areas. These show the standard temperature breach threshold values of 8°C and 2°C.
+Also shown on the chart are orange (top) and blue (bottom) shaded areas. These show the standard temperature breach threshold values of 8°C and 2°C.
 
 <div class="note">If you have used different threshold values in your configuration, you may see breaches outside of the standard range.</div>
 
@@ -74,15 +75,14 @@ The `Breaches` tab displays a list of all recorded breaches.
 
 ![Breaches](images/breaches_list.png)
 
-The list of breaches is divided into 10 columns:
+The list of breaches is divided into 9 columns:
 
 | Column           | Description                                                                                                                    |
 | :--------------- | :----------------------------------------------------------------------------------------------------------------------------- |
-|                  | An icon showing an alert if this breach is unacknowledged                                                                      |
+|                  | A warning icon if this breach is unacknowledged, or a speech bubble with the comment once it has been acknowledged             |
 | **Status**       | The breach status can be `Acknowledged` or `Unacknowledged`                                                                    |
 | **Sensor name**  | Name of the Sensor                                                                                                             |
 | **Location**     | Current location linked to the sensor                                                                                          |
-| **CCE**          | Name of the cold chain equipment item which the sensor is associated with                                                      |
 | **Breach start** | Date and time at which the breach started                                                                                      |
 | **Breach end**   | Date and time at which the breach ended, if applicable                                                                         |
 | **Duration**     | The duration of the breach, if it has ended. If the breach has not ended then `Ongoing` is shown                               |
@@ -93,13 +93,13 @@ You can filter the data displayed by:
 
 - Sensor name
 - Location
-- Date/Time Range
-- Type
+- Date/time range
+- Breach type
 - Unacknowledged
 
-To add a filter to the page, choose the required filter from the drop down. To remove any applied filters, click the `Remove all filters` option.
+To add a filter to the page, click `Add filter` and choose it from the list. To remove any applied filters, click `Clear all`.
 
-<div class="note">By default, the `Unacknowledged` filter is shown on the breach list view page.
+<div class="note">By default, the `Date/time range` and `Unacknowledged` filters are shown on the breach list view page.
 </div>
 
 ![Filter](images/breach_filter.png)
@@ -111,11 +111,11 @@ To add a filter to the page, choose the required filter from the drop down. To r
 #### Acknowledging breaches
 
 From this list, you can choose to acknowledge a breach which then will stop the breach showing as a notification at the top of the page.
-If a breach has been unacknowledged you will see a red alert icon on the left of the row, like this:
+If a breach has been unacknowledged you will see a warning icon on the left of the row. Hovering over it shows the hint `Press to acknowledge this breach`:
 
 ![Breach acknowledge button](images/breach_acknowledge_button.png)
 
-Clicking the icon will show a window, in this you can enter a comment to acknowledge the breach:
+Clicking the icon will show the `Acknowledge breach` window, in which you can enter a comment to acknowledge the breach:
 
 ![Breach acknowledge dialog](images/breach_acknowledge.png)
 
@@ -123,7 +123,7 @@ If a breach is ongoing, i.e. it has not ended yet, then you are unable to acknow
 
 ![Breach acknowledge ongoing](images/breach_acknowledge_ongoing.png)
 
-Once a breach is acknowledged, the red alert icon is no longer shown for that breach row. Instead, a speech bubble icon is shown. Hovering over this (on the desktop / web version) or pressing it for a second (on tablets) will show the comment:
+Once a breach is acknowledged, the warning icon is no longer shown for that breach row. Instead, a speech bubble icon is shown. Hovering over this (on the desktop / web version) or pressing it for a second (on tablets) will show the comment:
 
 ![Breach comment](images/breach_comment.png)
 
@@ -133,14 +133,13 @@ The `Log` tab shows a list of all temperature logs.
 
 ![Logs](images/log_list.png)
 
-The list of temperature logs is divided into 6 columns:
+The list of temperature logs is divided into 5 columns:
 
 | Column          | Description                                                                                                                                                                            |
 | :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Date time**   | Date and time of the most recent activity for this sensor                                                                                                                              |
 | **Sensor name** | Name of the Sensor                                                                                                                                                                     |
 | **Location**    | Current location linked to the sensor                                                                                                                                                  |
-| **CCE**         | Name of the cold chain equipment item which the sensor is associated with                                                                                                              |
 | **Temperature** | The most recent temperature reported by the sensor                                                                                                                                     |
 | **Breach type** | If the sensor has had a breach, this shows the type of the most recent breach. This is a combination of Hot or Cold (shown by the icon and text colour) and Consecutive or Cumulative. |
 
@@ -148,35 +147,36 @@ You can filter the data displayed by:
 
 - Sensor name
 - Location
-- Date/Time Range
+- Date/time range
 - Breach type
+- Unacknowledged
 
-To add a filter to the page, choose the required filter from the drop down.
+To add a filter to the page, click `Add filter` and choose it from the list.
 
 ![Filter](images/log_filter.png)
 
-1. The list can display a fixed number of logs per page. On the bottom left corner, you can see how many logs are currently displayed on your screen.
+1. The list can display a fixed number of logs per page. The total number of logs is shown as `N rows` at the top right of the list.
 
-2. If you have more logs than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+2. If you have more logs than the current limit, you can navigate to the other pages by tapping on the page number or using the right or left arrows at the bottom of the page.
 
-3. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+3. You can also select a different number of rows to show per page from the table settings (the gear icon).
 
 ### Importing Fridge-tags
 
 If you are using Berlinger Fridge-tags, you can import the data directly into Open mSupply. To do this, insert the USB of the Fridge-tag into your computer.
-Then click the `Import Fridge-tag` button:
+Then click the `Import fridge sensor` button:
 
 ![Import fridge tag button](images/import_fridge_tag_button.png)
 
-This will open a file browsing window, allowing you to select the `.txt` file of the Fridge-tag data. Simply click on the file and wait for the import to complete.
+This will open a file browsing window, allowing you to select the `.txt` or `.csv` file of the Fridge-tag data. Simply click on the file and wait for the import to complete.
 
 <div class="note">Currently supported devices are Fridge-tags and Q-Tags from Berlinger.</div>
 
-If the process was successful you will see a notification in the bottom left of the screen:
+If the process was successful you will see a message below the filters, for example `Success! 120 logs and 2 breaches imported.` If the import fails, the message gives the reason:
 
 ![Import fridge tag success](images/import_fridge_tag_success.png)
 
-and if there was a new sensor added, you'll be prompted to add the sensor details:
+and if there was a new sensor added, the `New sensor added` window asks whether you would like to assign a location to it now. Click `OK` to open the sensor's details on the `Sensors` page:
 
 ![Import fridge tag new sensor](images/import_fridge_tag_sensor_added.png)
 
