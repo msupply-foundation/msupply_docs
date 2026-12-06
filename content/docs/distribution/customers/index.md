@@ -36,6 +36,6 @@ If you don't find the customer you are looking for, contact your administrator.
 
 ## Viewing Customer Details
 
-Tap on one of your customers to see their details.
+Tap on one of your customers to see their details. The details, such as the address, charge code, supply level and whether the customer is on hold, are read-only. Click `OK` to close the window.
 
 ![Name Detailed View](images/cust_detailedview.png)
