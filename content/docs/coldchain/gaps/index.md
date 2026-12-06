@@ -93,11 +93,11 @@ The volume required to store each type of vaccine can be recorded in the [Item C
 
 Volumes for primary, secondary and tertiary packaging can be recorded so that the appropriate packaging level for each facility is used when calculating their storage volume requirements.
 
-![Item variant detail for BCG vaccine showing packaging levels with volume per unit in litres](images/item_variant_volume.png)
+![Item variant detail for DPT vaccine showing packaging levels with volume per unit in litres](images/item_variant_volume.png)
 
 Additionally the Item Catalogue captures which diluents are bundled with vaccines and this data is also used to calculate the total storage volume requirements for vaccines.
 
-![Item variant detail for BCG vaccine showing bundle configuration with packaging levels and diluent](images/item_variant_bundled_item.png)
+![Item variant detail for Measles Rubella vaccine showing packaging levels and the diluent it is bundled with](images/item_variant_bundled_item.png)
 
 <div class="note">Open mSupply comes with the <a target="_blank" href=https://extranet.who.int/prequal/vaccines/prequalified-vaccines>list of WHO PQS prequalified vaccines</a>, including their respective packaging volumes and diluent bundling ratios, built into the system by default. </div>
 
