@@ -48,7 +48,7 @@ The `CCE functioning capacity` is the percentage of the `CCE installed capacity`
 
 To determine an accurate `CCE functioning capacity` it is necessary to obtain recent data about the functional status of each CCE in the country.
 
-![Equipment list with Functional Status filter showing options: Functioning, Functioning but needs attention, Not Functioning](images/cce_functional_status.png)
+![Equipment list with the Functional status filter showing options such as Functioning, Functioning but needs attention and Not Functioning](images/cce_functional_status.png)
 This data can be obtained in two ways:
 
 1. Manually - each facility user submits a [functional status report](/docs/coldchain/equipment/#update-status) for each of their CCE
