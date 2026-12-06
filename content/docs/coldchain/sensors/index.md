@@ -42,25 +42,25 @@ From here, follow the steps in the mSupply Cold Chain application documentation 
 <div class="warning">When importing Fridge-tags on a tablet, Android 12 or later is required</div>
 
 If you are using Berlinger Fridge-tags, you can import the data directly into Open mSupply. To do this, insert the USB of the Fridge-tag into your computer.
-Then click the `Import Fridge-tag` button:
+Then click the `Import fridge sensor` button on the `Monitoring` page:
 
 ![Import fridge tag](images/import_fridge_tag.png)
 
-This will open a file browsing window, allowing you to select the `.txt` file of the Fridge-tag data. Simply click on the file and wait for the import to complete.
+This will open a file browsing window, allowing you to select the `.txt` or `.csv` file of the Fridge-tag data. Simply click on the file and wait for the import to complete.
 
 Here's how the process looks (this is the mac desktop version):
 
 ![Import fridge tag: select file](images/import_fridge_tag_1_select.png)
 
-You should then see a success message on the bottom left of the screen:
+You should then see a success message below the filters:
 
 ![Import fridge tag: success](images/import_fridge_tag_2_success.png)
 
-If the sensor has not already been added to your system you'll be asked if you'd like to add it now:
+If the sensor has not already been added to your system, the `New sensor added` window asks whether you'd like to assign it a location now:
 
 ![Import fridge tag: new sensor](images/import_fridge_tag_3_new_sensor.png)
 
-From this window, select a location for the sensor, click `OK`
+Click `OK` to open the sensor's `Sensor details` window. Select a location for the sensor and click `OK`
 
 ![Import fridge tag: sensor detail](images/import_fridge_tag_4_sensor_detail.png)
 
@@ -103,29 +103,32 @@ From this screen you can view a list of Sensors and edit a Sensor.
 
 ![Sensor list](images/sensor_list.png)
 
-1. The list of Sensors is divided into 9 columns:
+1. The list of Sensors is divided into 10 columns:
 
 | Column            | Description                                                                           |
 | :---------------- | :------------------------------------------------------------------------------------ |
 | **Name**          | Name of the Sensor                                                                    |
+| **Status**        | Whether the sensor is `Active` or `Inactive`                                          |
 | **CCE**           | Asset number of the cold chain equipment item which the sensor is associated with     |
 | **Location**      | Current stock storage `Location` of the sensor                                        |
-| **Serial Number** | A unique identifier for the sensor                                                    |
-| **Battery Level** | Most recent battery reading, in percentage                                            |
+| **Serial number** | A unique identifier for the sensor                                                    |
+| **Battery level** | Most recent battery reading, in percentage                                            |
 | **Last reading**  | The most recent temperature reported by the sensor                                    |
 | **Date time**     | Date and time of the most recent activity for this sensor                             |
-| **Sensor type**   | The manufacturer of the sensor, currently support options are `mSupply` & `Berlinger` |
+| **Sensor type**   | The type of sensor, for example `mSupply` or `Berlinger`                              |
 | **Breach type**   | If the sensor has had a breach, this shows the type of the most recent breach         |
 
-1. The list can display a fixed number of sensors per page. On the bottom left corner, you can see how many sensors are currently displayed on your screen.
+By default only active sensors are shown. Turn off the `Active only` switch in the toolbar to see inactive sensors too. You can filter the list by `Serial number` and `Location`, and by `Sensor type` from `Add filter`.
 
-2. If you have more sensors than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+1. The list can display a fixed number of sensors per page. The total number of sensors is shown as `N rows` at the top right of the list.
 
-3. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+2. If you have more sensors than the current limit, you can navigate to the other pages by tapping on the page number or using the right or left arrows at the bottom of the page.
+
+3. You can also select a different number of rows to show per page from the table settings (the gear icon).
 
 ### Editing a sensor
 
-Clicking on a row in the list will show you the details of that sensor
+Clicking on a row in the list will open the `Sensor details` window for that sensor
 
 ![Sensor details](images/sensor_details.png)
 
@@ -133,6 +136,9 @@ On this screen you can
 
 - Edit the name of the sensor
 - Link the sensor to a stock storage `Location`
+- Mark the sensor as active or inactive with the `Active` switch
+
+Click `OK` to save your changes, then confirm them.
 
 <div class="note">The names of mSupply temperature sensors must be edited in the mSupply Cold Chain application</div>
 

@@ -29,7 +29,7 @@ To view the mapping dates for an asset:
 
 1. Go to `Cold chain` > `Equipment` in the navigation panel.
 2. Click on the cold room or freezer room asset you want to view.
-3. The detail view will display the mapping dates in the asset properties section.
+3. Open the `Details` tab. The mapping dates are in the `Asset properties` section.
 
 ![Cold chain equipment detail view showing Initial mapping date and Most recent mapping date](images/cm_mapping_dates.png)
 
@@ -46,15 +46,15 @@ When a temperature mapping exercise has been completed on a cold room or freezer
 
 1. Go to `Cold chain` > `Equipment` in the navigation panel.
 2. Locate the cold room or freezer room asset and click on it to open the detail view.
-3. Click the **Temperature mapping** button.
+3. Click the arrow on the **Update status** button and choose **Temperature mapping**.
 
-![Equipment detail view with the Temperature Mapping button highlighted](images/cm_temperature_mapping_button.png)
+![Equipment detail view with the Temperature mapping option highlighted in the Update status menu](images/cm_temperature_mapping_button.png)
 
-The **Temperature Mapping** dialogue will open.
+The **Temperature mapping** window will open.
 
-![Temperature Mapping dialogue showing Date and Observations fields](images/cm_mapping_dialog.png)
+![Temperature mapping window showing Date and Observations fields](images/cm_mapping_dialog.png)
 
-4. In the **Date** field, enter the date on which the temperature mapping was performed.
+4. In the **Date** field, enter the date on which the temperature mapping was performed. It defaults to today.
 
 <div class="note">
 Only past dates or today can be selected. Future dates cannot be recorded.
@@ -66,7 +66,7 @@ Only past dates or today can be selected. Future dates cannot be recorded.
 
 After saving:
 
-- A new mapping log entry is created for the asset with the type **Temperature Mapping**.
+- A new mapping log entry is created for the asset with the type **Temperature mapping**.
 - The **Initial mapping date** and **Most recent mapping date** on the asset are automatically updated if the new date is earlier than the current initial date or later than the current most recent date.
 
 ## Mapping History
@@ -75,23 +75,23 @@ All temperature mapping records for an asset are stored as asset log entries. To
 
 1. Open the cold room or freezer room asset detail view.
 2. Navigate to the **Status history** tab.
-3. Filter by log type **Temperature Mapping** to see only mapping records.
+3. Set the **Event** filter to **Temperature mapping** to see only mapping records.
 
-![Status history tab filtered to show Temperature Mapping entries](images/cm_mapping_history.png)
+![Status history tab filtered to show Temperature mapping entries](images/cm_mapping_history.png)
 
-Each log entry displays:
+Each entry is shown as a card, titled with the date the mapping was performed and marked **Temperature mapping**. It shows:
 
-| Column           | Description                                       |
+| Field            | Description                                       |
 | :--------------- | :------------------------------------------------ |
-| **Date**         | The date the mapping was performed                |
+| **User**         | The user who recorded the mapping in Open mSupply |
+| **Reason**       | The reason, if one was given                      |
 | **Observations** | The notes entered when the mapping was recorded   |
-| **Recorded by**  | The user who recorded the mapping in Open mSupply |
 
 ## Importing Mapping Dates
 
 If you have historical mapping records that pre-date your use of Open mSupply, you can import initial and most recent mapping dates as part of a bulk [cold chain equipment import](/docs/coldchain/equipment/equipment/#import).
 
-When mapping dates are included in an import file, Open mSupply automatically creates corresponding mapping log entries in the background so that the dates are treated as part of the asset's mapping history. This ensures that the **Initial mapping date** and **Most recent mapping date** fields remain accurate even when data is loaded via import rather than through the **Record Mapping** button.
+When mapping dates are included in an import file, Open mSupply automatically creates corresponding mapping log entries in the background so that the dates are treated as part of the asset's mapping history. This ensures that the **Initial mapping date** and **Most recent mapping date** fields remain accurate even when data is loaded via import rather than through the **Temperature mapping** window.
 
 <div class="tip">
 For guidance on the import file format and required columns, see <a href="/docs/coldchain/equipment/equipment/#import">Importing Cold Chain Equipment</a>.
