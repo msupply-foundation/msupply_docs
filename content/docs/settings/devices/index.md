@@ -37,6 +37,8 @@ The label printing functionality is in an experimental state currently. There is
 
 ![Label Printing](images/devices_label_printing.png)
 
+<div class="note">Each time the label printer settings are saved, the change is recorded in the activity log, with the user who saved them and the settings before and after. Only users with the <code>Access server administration</code> permission can see these entries.</div>
+
 #### Printing via Network
 
 <div class="note">Printing via network requires either that your Open mSupply instance is running in <strong>server mode</strong> or that the network printer, the Open mSupply server and client are all on a local network.</div>
