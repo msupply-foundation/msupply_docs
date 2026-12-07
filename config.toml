@@ -104,7 +104,7 @@ section = "docs/v2"
 badge = ""
 
 [[extra.docs_versions]]
-label = "v3.2"
+label = "v3.5"
 section = "docs"
 badge = "latest"
 # notice = "You are reading the documentation for Open mSupply <strong>v3.3</strong>, which is still in development and may change before release. Other versions:"
