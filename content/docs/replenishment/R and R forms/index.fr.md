@@ -131,7 +131,7 @@ En bas du panneau `Détails`, il y a une section `Actions` avec les boutons `Sup
 
 ![Actions R&R](images-fr/actions.png)
 
-Vous pouvez supprimer un formulaire R&R tant qu'il est encore en statut `Brouillon`. Cette action supprimera le Formulaire R&R et toutes les données associées.
+Vous pouvez supprimer un formulaire R&R tant qu'il est encore au statut `Créé`. Cette action supprimera le Formulaire R&R et toutes les données associées.
 
 ### Mode Plein Écran
 

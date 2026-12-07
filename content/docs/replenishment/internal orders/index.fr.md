@@ -79,11 +79,31 @@ Dans l'exemple ci-dessous, nous avons défini notre seuil de réapprovisionnemen
 
 ### Définir le MDS cible (MDS maximum)
 
-La définition du MDS cible (Mois de Stock) est essentielle au calcul de la **Quantité suggérée** :
+Le _MDS cible_ (Mois De Stock, anciennement connu sous le nom de _MDS maximum_) est le niveau de stock que vous souhaitez avoir **une fois cette commande arrivée**, exprimé en mois de consommation moyenne. mSupply l'utilise pour calculer la **Quantité suggérée** de chaque article de la commande :
 
-- Il est communément admis que le _MDS cible_ doit être défini à 3 fois le cycle de commande
-- Le _MDS cible_ par défaut est `3,0`, basé sur un cycle de commande mensuel
-- Par exemple, si le cycle de commande est tous les deux mois, le _MDS cible_ devrait être défini à 3 x 2 = `6,0`
+- La **quantité cible** d'un article est `MDS cible x CMM`
+- La **quantité suggérée** est la différence entre cette cible et votre stock en dépôt actuel (voir la section <a href="#quantite-suggeree">Quantité suggérée</a> pour toutes les règles)
+
+Par exemple, avec un _MDS cible_ de `3` et une CMM de 200 unités, la quantité cible est de 600 unités. Si vous avez 250 unités en stock, mSupply suggère d'en commander 350.
+
+#### D'où vient la valeur par défaut
+
+Lorsque vous créez une nouvelle commande interne, mSupply définit le _MDS cible_ à partir de deux propriétés de votre dépôt :
+
+<code>MDS cible = Intervalle d'approvisionnement + Tampon de sécurité du stock</code>
+
+- **Intervalle d'approvisionnement (mois entre les livraisons)** : la fréquence à laquelle votre dépôt reçoit du stock. Votre stock doit durer jusqu'à l'arrivée de la livraison suivante.
+- **Tampon de sécurité du stock (mois)** : une couverture supplémentaire en cas de livraison en retard ou de demande plus forte que d'habitude.
+
+Par exemple, un dépôt qui reçoit une livraison tous les 2 mois et garde un tampon de sécurité de 1 mois obtient un _MDS cible_ par défaut de `3`.
+
+Si aucun intervalle d'approvisionnement n'est défini pour votre dépôt, le _MDS cible_ par défaut est de `1` mois.
+
+Ces deux propriétés se règlent sur le serveur central Open mSupply, dans `Gérer` > `Dépôts`. Voir <a href="/fr/docs/manage/facilities/#proprietes-du-depot">Propriétés du dépôt</a> pour savoir comment les modifier, et <a href="/fr/docs/manage/stock-thresholds/#seuils-de-prevision-basee-sur-la-population">Seuils de stock</a> pour en savoir plus sur leur signification.
+
+#### Modifier la valeur sur une commande
+
+Vous pouvez modifier le _MDS cible_ d'une commande donnée, avant ou après avoir ajouté des articles. Le modifier recalcule la quantité suggérée de chaque article déjà présent dans la commande.
 
 <div class="imagetitle">
 Dans l'exemple ci-dessous, nous définissons notre MDS cible à 3 mois.
@@ -91,7 +111,13 @@ Dans l'exemple ci-dessous, nous définissons notre MDS cible à 3 mois.
 
 ![MDS maximum](images-fr/intord_maxmos.png)
 
-Cela peut être fait avant ou après avoir ajouté des articles à votre commande.
+Le _MDS cible_ ne peut pas être inférieur au _Seuil de réapprovisionnement MDS_. Les deux paramètres fonctionnent ensemble : le seuil détermine **si** un article doit être commandé, et la cible détermine **combien** en commander.
+
+Sur les commandes de programme, le _MDS cible_ est défini par le type de commande du programme et ne peut pas être modifié sur la commande.
+
+<div class="note">
+Un dépôt peut verrouiller le <em>MDS cible</em> afin que toutes les commandes internes générales utilisent la valeur calculée à partir de son intervalle d'approvisionnement et de son tampon de sécurité. Ce comportement est contrôlé par la préférence du dépôt <code>Autoriser la modification de la couverture cible (mois) sur les commandes internes</code>, qui est activée sauf si elle a été désactivée. Lorsqu'elle est désactivée pour un dépôt qui a un intervalle d'approvisionnement, le <em>MDS cible</em> des commandes internes générales ne peut pas être modifié. Voir <a href="/fr/docs/manage/facilities/#preferences-du-depot">Préférences du dépôt</a>.
+</div>
 
 ### Ajouter un article individuel
 
@@ -210,7 +236,7 @@ Lorsque vous ajoutez des articles (avec ou sans liste maîtresse), l'article est
 | **Demandée**                    | Définie à zéro par défaut. C'est la quantité d'unités que vous commandez à votre fournisseur.                                                                                          |
 | **Campagne**                    | L'activité concernée par la ligne, si une activité a été choisie dans l'éditeur de ligne                                                                                               |
 
-<div class="note">Les prévisions basées sur la population pour les vaccins sont disponibles en tant que fonctionnalité intégrée. Pour l'activer, activez <a href="/docs/manage/facilities/#available-preferences">Utiliser les prévisions basées sur la population</a>. Lorsqu'elle est activée, vous pouvez choisir <code>Population</code> comme méthode de prévision d'une ligne dans l'éditeur de ligne, et son stock cible est calculé en fonction de la population desservie par ce dépôt.</div>
+<div class="note">Les prévisions basées sur la population pour les vaccins sont disponibles en tant que fonctionnalité intégrée. Pour l'activer, activez <a href="/docs/manage/facilities/#available-preferences">Utiliser les prévisions basées sur la population</a>. Vous pouvez ensuite configurer les chiffres de population, le tampon de sécurité, l'intervalle de prévision, les groupes démographiques cibles et les schémas vaccinaux. Lorsqu'elle est activée, vous pouvez choisir <code>Population</code> comme méthode de prévision d'une ligne dans l'éditeur de ligne, et son stock cible est calculé en fonction de la population desservie par ce dépôt. Les taux de perte et de couverture peuvent aussi être configurés par dépôt dans les schémas vaccinaux, ce qui permet aux calculs de prévision d'utiliser des taux propres au dépôt plutôt que les valeurs globales par défaut.</div>
 
 #### Quantité suggérée
 
@@ -225,6 +251,41 @@ Si aucune de ces conditions n'est vraie, la quantité suggérée est donnée par
 `(MDS cible - MDS) * CMM`
 
 puis arrondie au nombre entier supérieur.
+
+### Articles auxiliaires
+
+Si des articles de votre commande ont des fournitures auxiliaires configurées (voir [Articles auxiliaires](/fr/docs/catalogue/items/#articles-auxiliaires)), une bannière de notification apparaît en haut de la commande :
+
+![Bannière des articles auxiliaires](images-fr/intord_ancillary_banner.png)
+
+Elle vous indique que des fournitures associées manquent dans votre commande, ou que les quantités des fournitures déjà présentes dans votre commande doivent être mises à jour.
+
+Il y a deux cas de figure :
+
+- **Des articles doivent être ajoutés** : une ou plusieurs lignes de fournitures auxiliaires sont totalement absentes de la commande.
+- **Des quantités doivent être mises à jour** : les lignes de fournitures auxiliaires figurent déjà dans la commande, mais leurs quantités ne sont plus à jour (par exemple parce que vous avez modifié la quantité demandée d'un article principal après l'ajout des articles auxiliaires).
+
+**Voir ce qui va changer**
+
+Cliquez sur `Détails` dans la bannière pour voir exactement quels articles seront ajoutés ou mis à jour, et avec quelles quantités.
+
+![Détails des articles auxiliaires](images-fr/intord_ancillary_details.png)
+
+**Ajouter les articles auxiliaires manquants**
+
+Cliquez sur `Ajouter` dans la bannière pour ajouter à la commande toutes les lignes de fournitures auxiliaires manquantes. Le système calcule automatiquement les quantités nécessaires à partir du ratio configuré pour chaque article.
+
+Après l'ajout, si des quantités doivent encore être mises à jour (parce que la quantité demandée de l'article principal a changé entre-temps), la bannière réapparaît pour indiquer qu'une mise à jour est nécessaire.
+
+**Mettre à jour les quantités des articles auxiliaires**
+
+Si vous avez déjà ajouté des articles auxiliaires puis modifié la quantité demandée d'un article principal, la bannière réapparaît avec un bouton `Mise à jour`. Cliquez sur ce bouton pour recalculer et actualiser les quantités des lignes auxiliaires.
+
+<div class="tip">
+Les lignes d'articles auxiliaires de la liste de la commande affichent une icône d'information (<img src="images-fr/link.png" alt="icône d'information"/>) après leur nom. Survolez-la pour afficher l'article principal qui a entraîné l'ajout de cet article auxiliaire, par exemple <code>Auxiilaire de: DPT Vaccine</code>.
+</div>
+
+![Infobulle indiquant l'article principal](images-fr/intord_ancillary_item_link_detail.png)
 
 ### Imprimer une Commande Interne
 
@@ -262,6 +323,8 @@ Pour ce faire :
 - Dans le dépôt demandeur, activez la préférence `Inclure les réquisitions de ce dépôt dans le processus d'autorisation à distance du fournisseur`
 - Dans le dépôt fournisseur, activez la préférence `Utiliser l'autorisation à distance pour les réquisitions de réponse`
 
+Pour plus de détails sur la configuration des préférences du dépôt, consultez la [documentation mSupply](https://docs.msupply.org.nz/other_stuff:virtual_stores#preferences_tab) sur le sujet.
+
 Lorsque cette configuration est en place, le dépôt demandeur verra une colonne supplémentaire `Statut de l'autorisation` dans la liste des Commandes Internes, indiquant le statut d'approbation (par exemple `N/A`, `En attente` ou `Approuvé`) :
 
 ![Commande Interne : colonnes de statut d'approbation](images-fr/internal_order_list_with_approval.png)
@@ -286,12 +349,16 @@ Pour définir la permission, modifiez l'utilisateur dans mSupply et passez à l'
 
 ![Détail de la Commande Interne avec commentaire d'approbation](images/mSupply_intord_permission.png)
 
-Sans cette option cochée, l'utilisateur ne pourra pas mettre à jour le statut de la Commande Interne en `Envoyée`.
+Sans cette option cochée, l'utilisateur ne pourra pas mettre à jour le statut de la Commande Interne en `Envoyée` et la commande ne peut pas être traitée.
 
 Lors du changement de statut en `Envoyée`, les détails de l'utilisateur sont ajoutés au champ commentaire, visible lors de la consultation de la Commande Interne, dans la section `Informations supplémentaires` du panneau latéral (cliquez sur `Plus` pour l'ouvrir) :
 
 ![Détail de la Commande Interne avec commentaire d'approbation](images/intord_approval_comment.png)
 
+Ce texte est également affiché à l'approbateur dans l'application web d'autorisation à distance, si elle est utilisée.
+
 Le texte supplémentaire est de la forme :
 
 `Approuvé par [nom complet de l'utilisateur]. E-mail : [adresse e-mail de l'utilisateur] et Numéro de téléphone : [numéro de téléphone de l'utilisateur].`
+
+Ces informations proviennent de l'utilisateur, tel qu'il est configuré dans mSupply. Consultez la section [Gestion des utilisateurs](https://docs.msupply.org.nz/admin:managing_users#details_tab) pour savoir comment procéder.
