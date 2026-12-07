@@ -33,26 +33,29 @@ Dans la liste des _Livraisons Entrantes_, vous pouvez distinguer les _Livraisons
 Pour créer une Livraison Entrante Externe, vous avez besoin d'une Commande d'Achat existant au statut `Envoyé`.
 
 1. Allez dans `Réapprovisionnement` > `Livraison Entrante`
-2. Cliquez sur la flèche déroulante à côté du bouton `Nouvelle Livraison`
-3. Sélectionnez `Nouvelle Livraison Externe`
+2. Cliquez sur la flèche déroulante à côté du bouton `Nouvelle livraison`
+3. Sélectionnez `Nouvelle livraison externe`
 
-![Bouton Nouvelle Expédition Externe](images/eis_new_external_button.png)
+![Bouton Nouvelle Expédition Externe](images-fr/eis_new_external_button.png)
 
 ### Sélectionner une Commande d'Achat
 
-Une fenêtre apparaîtra affichant toutes les Commande d'Achat au statut `Envoyé`. La liste affiche :
+Une fenêtre `Associer une commande d'achat envoyée` apparaîtra affichant toutes les Commandes d'Achat au statut `Envoyé`. Vous pouvez affiner la liste avec les filtres `Fournisseur`, `Numéro de commande d'achat` et `Date d'envoi`. La liste affiche :
 
-| Colonne         | Description                              |
-| :-------------- | :--------------------------------------- |
-| **Fournisseur** | Nom du fournisseur                       |
-| **Numéro**      | Numéro de la Commande d'Achat            |
-| **Réf.**        | Votre référence pour la Commande d'Achat |
-| **Commentaire** | Tout commentaire sur la Commande d'Achat |
+| Colonne                        | Description                                                                 |
+| :----------------------------- | :-------------------------------------------------------------------------- |
+| **Fournisseur**                | Nom du fournisseur                                                          |
+| **Numéro de commande d'achat** | Numéro de la Commande d'Achat                                               |
+| **Envoyé**                     | Date d'envoi de la Commande d'Achat                                         |
+| **Référence**                  | Votre référence pour la Commande d'Achat                                    |
+| Icône de commentaire           | Affichée si la Commande d'Achat a un commentaire ; survolez-la pour le lire |
 
-Sélectionnez une Commande d'Achat dans la liste. Vous aurez alors deux options :
+Cliquez sur une Commande d'Achat dans la liste pour la sélectionner. Vous avez alors deux options :
 
-- **Ajouter avec toutes les lignes** : crée la Livraison Entrante Externe et la remplit automatiquement avec toutes les lignes de la Commande d'Achat. C'est l'option recommandée dans la plupart des cas.
-- **Ajouter sans lignes** : crée une Livraison Entrante Externe vide liée à la Commande d'Achat. Vous pouvez ensuite ajouter des lignes manuellement.
+- **Ajouter avec toutes les lignes de la commande d'achat** : crée la Livraison Entrante Externe et la remplit automatiquement avec toutes les lignes de la Commande d'Achat. C'est l'option recommandée dans la plupart des cas.
+- **Lier sans les lignes** : crée une Livraison Entrante Externe vide liée à la Commande d'Achat. Vous pouvez ensuite ajouter des lignes manuellement.
+
+Le fournisseur de la livraison est repris de la Commande d'Achat.
 
 Une fois créée, la livraison s'ouvrira dans la vue détaillée avec le nom du fournisseur affiché dans le coin supérieur gauche et un statut `Nouveau`.
 
@@ -62,80 +65,96 @@ Vous avez besoin de la permission <code>Ajouter/modifier des marchandises reçue
 
 ## Vue Détaillée de la Livraison Entrante Externe
 
-La vue détaillée d'une Livraison Entrante Externe comporte plusieurs onglets supplémentaires par rapport à une Livraison Entrante manuelle :
+La vue détaillée d'une Livraison Entrante Externe comporte trois onglets supplémentaires par rapport à une Livraison Entrante manuelle (`Financier`, `Coûts` et `Statut livraison`). Les onglets sont :
 
 - **Détails** : la vue principale des lignes de la livraison
 - **Financier** : informations de tarification ligne par ligne
-- **Devise** : gestion des devises étrangères et des frais supplémentaires
-- **Livraison** : suivi des livraisons par rapport à la Commande d'Achat
+- **Coûts** : taux de change, frais et totaux des coûts
+- **Statut livraison** : suivi des livraisons par rapport à la Commande d'Achat
+- **Frais de service** : autres frais sur la livraison, comme le transport (également présent sur les Livraisons Entrantes manuelles)
 - **Documents** : téléchargement et gestion des documents liés
-- **Journal d'activité** : historique des modifications
+- **Champs personnalisés** : les éventuels champs personnalisés configurés pour les livraisons
+- **Journal** : historique des modifications
 
 ### Onglet Détails
 
-L'onglet Détails affiche les lignes de la livraison. Pour les Livraisons Entrantes Externes, les lignes sont groupées par **numéro de ligne BC** plutôt que par code article. Cela permet de voir facilement à quelle ligne de la Commande d'Achat correspond chaque ligne de la livraison.
+L'onglet Détails affiche les lignes de la livraison. Une colonne **Numéro de ligne de commande** indique à quelle ligne de la Commande d'Achat correspond chaque ligne de la livraison.
 
 Les colonnes affichées incluent :
 
-| Colonne                       | Description                                                       |
-| :---------------------------- | :---------------------------------------------------------------- |
-| **Ligne BC**                  | Le numéro de ligne de la Commande d'Achat liée                    |
-| **Code**                      | Code de l'article                                                 |
-| **Nom**                       | Nom de l'article                                                  |
-| **Lot**                       | Numéro de lot                                                     |
-| **Expiration**                | Date d'expiration du lot                                          |
-| **Taille de conditionnement** | Nombre d'unités par conditionnement                               |
-| **Conditionnements**          | Nombre de conditionnements reçus                                  |
-| **Qté unitaire**              | Total d'unités reçues                                             |
-| **Statut autor.**             | Statut d'autorisation de la ligne (si l'autorisation est activée) |
+| Colonne                          | Description                                                       |
+| :------------------------------- | :---------------------------------------------------------------- |
+| **Code**                         | Code de l'article                                                 |
+| **Nom**                          | Nom de l'article                                                  |
+| **Numéro de ligne de commande**  | Le numéro de ligne de la Commande d'Achat liée                    |
+| **Lot**                          | Numéro de lot                                                     |
+| **Date d'expiration**            | Date d'expiration du lot                                          |
+| **Emplacement**                  | Emplacement de stockage                                           |
+| **Unité**                        | Unité de mesure                                                   |
+| **Unités / Cond. reçu**          | Nombre d'unités par conditionnement                               |
+| **Cond. Reçus**                  | Nombre de conditionnements reçus                                  |
+| **Cond. expédiés**               | Nombre de conditionnements envoyés par le fournisseur             |
+| **Ecart**                        | Différence entre les conditionnements expédiés et reçus           |
+| **Statut de l'autorisation**     | Statut d'autorisation de la ligne (si l'autorisation est activée) |
+| **Coût total**                   | Valeur totale de la ligne                                         |
+
+D'autres colonnes, comme le statut VVM, les doses, le donateur et le fabricant, apparaissent selon les préférences de votre dépôt.
 
 <div class="tip">
-Vous pouvez modifier le groupement et afficher/masquer des colonnes en utilisant les options en haut à droite du tableau.
+Vous pouvez afficher/masquer des colonnes en utilisant les options de colonnes en haut à droite du tableau.
 </div>
 
 ### Onglet Financier
 
 L'onglet Financier fournit une vue détaillée de la tarification pour chaque ligne. Cet onglet est uniquement disponible pour les Livraisons Entrantes Externes.
 
-Les colonnes incluent :
+Les lignes sont triées par numéro de ligne de commande. Les en-têtes de colonnes indiquent la devise entre parenthèses, par exemple `Prix / cond. dans BC (AUD)`. Les colonnes incluent :
 
-| Colonne                       | Description                                                          |
-| :---------------------------- | :------------------------------------------------------------------- |
-| **Nom de l'article**          | Nom de l'article                                                     |
-| **Ligne BC**                  | Numéro de ligne de la Commande d'Achat                               |
-| **Qté conditionnements**      | Nombre de conditionnements                                           |
-| **Taille de conditionnement** | Unités par conditionnement                                           |
-| **Unité**                     | Unité de mesure                                                      |
-| **Prix BC**                   | Prix par conditionnement de la Commande d'Achat                      |
-| **Prix de coût local**        | Prix de coût en devise locale (affiché si devise étrangère utilisée) |
-| **Prix de vente**             | Prix de vente par conditionnement                                    |
-| **Total ligne**               | Valeur totale de la ligne                                            |
-| **Total ajusté**              | Total après ajustements                                              |
+| Colonne                                   | Description                                                                           |
+| :---------------------------------------- | :------------------------------------------------------------------------------------ |
+| **Nom**                                   | Nom de l'article                                                                      |
+| **Numéro de ligne de commande**           | Numéro de ligne de la Commande d'Achat                                                |
+| **Cond. Reçus**                           | Nombre de conditionnements                                                            |
+| **Unités / Cond. reçu**                   | Unités par conditionnement                                                            |
+| **Unité**                                 | Unité de mesure                                                                       |
+| **Prix commande d'achat avant remise**    | Prix par conditionnement sur la Commande d'Achat, avant toute remise (devise du BC)   |
+| **Remise**                                | Pourcentage de remise sur la ligne de la Commande d'Achat                             |
+| **Prix / cond. dans BC**                  | Prix par conditionnement après remise (devise du BC)                                  |
+| **Coût / Cond.**                          | Prix de coût en devise locale (affiché si le BC est en devise étrangère)              |
+| **Prix / Cond.**                          | Prix de vente par conditionnement en devise locale                                    |
+| **Coût d'achat total (devise du BC)**     | Valeur totale de la ligne (affichée si le BC est en devise étrangère)                 |
+| **Coût d'achat total (devise locale)**    | Valeur totale de la ligne en devise locale                                            |
 
-### Onglet Devise
+Les colonnes de total de ligne affichent un total pour la livraison en bas du tableau.
 
-L'onglet Devise vous permet de gérer les paramètres de devise étrangère et les frais supplémentaires pour l'expédition.
+### Onglet Coûts
 
-| Champ                     | Description                                                                 |
-| :------------------------ | :-------------------------------------------------------------------------- |
-| **Devise BC**             | La devise de la Commande d'Achat liée (lecture seule)                       |
-| **Taux de change**        | Taux de change entre la devise BC et la devise locale                       |
-| **Frais (devise BC)**     | Frais supplémentaires (ex. transport) dans la devise de la Commande d'Achat |
-| **Frais (devise locale)** | Frais supplémentaires dans votre devise locale                              |
+L'onglet Coûts vous permet de gérer le taux de change et les frais supplémentaires pour l'expédition.
 
-L'onglet affiche également un récapitulatif avec les valeurs totales et le pourcentage d'ajustement de coût appliqué aux lignes.
+| Champ                                       | Description                                                                                                                 |
+| :------------------------------------------ | :-------------------------------------------------------------------------------------------------------------------------- |
+| **Monnaie BC**                              | La devise de la Commande d'Achat liée (lecture seule)                                                                       |
+| **Taux de change**                          | Le nombre d'unités de devise locale pour une unité de devise du BC. Par exemple, un taux de 1,6 signifie 1 USD = 1,6 NZD |
+| **Charges en monnaie du PO (A)**            | Frais supplémentaires (ex. transport) dans la devise de la Commande d'Achat                                                 |
+| **Charges (A) convertis en monnaie locale** | Les frais (A) dans votre devise locale (lecture seule)                                                                      |
+| **Charges (B) en monnaie locale**           | Frais supplémentaires dans votre devise locale                                                                              |
+
+La section `Totaux` affiche la valeur totale des marchandises dans la devise du BC et en devise locale, le total des frais (A+B) et le pourcentage d'`Ajustement des coûts` appliqué aux lignes.
 
 <div class="note">
-Le taux de change peut être modifié si la devise BC diffère de votre devise locale.
+Le taux de change ne peut être modifié que si la devise BC diffère de votre devise locale (sinon il vaut 1), et uniquement tant que la livraison est <code>Nouvelle</code>, <code>Livrée</code> ou <code>Reçue</code>. Les modifications sont enregistrées lorsque vous quittez le champ.
 </div>
 
-### Onglet Livraison
+### Onglet Statut livraison
 
-L'onglet Livraison fournit un aperçu de la quantité livrée de chaque article de la Commande d'Achat, par cette livraison et les livraisons précédentes. Cela permet de suivre les quantités restantes.
+L'onglet Statut livraison fournit un aperçu de la quantité livrée de chaque article de la Commande d'Achat, par cette livraison et les livraisons précédentes. Cela permet de suivre les quantités restantes.
+
+Toutes les quantités sont exprimées en unités.
 
 | Colonne                    | Description                                       |
 | :------------------------- | :------------------------------------------------ |
-| **Nom de l'article**       | Nom de l'article                                  |
+| **Code**                   | Code de l'article                                 |
+| **Nom**                    | Nom de l'article                                  |
 | **Livraisons précédentes** | Quantité livrée dans les livraisons précédentes   |
 | **Cette livraison**        | Quantité sur cette livraison                      |
 | **En transit**             | Quantité actuellement en transit                  |
@@ -143,17 +162,12 @@ L'onglet Livraison fournit un aperçu de la quantité livrée de chaque article 
 | **Quantité BC**            | Quantité totale commandée sur la Commande d'Achat |
 
 <div class="tip">
-Les valeurs affichées dans l'onglet Livraison changent selon le statut de la livraison. Par exemple, une fois la livraison marquée comme Livrée, les quantités passent de « En transit » à « Cette livraison ».
+Les valeurs affichées dans l'onglet Statut livraison changent selon le statut de la livraison. Par exemple, une fois la livraison marquée comme Livrée, les quantités passent de « En transit » à « Cette livraison ».
 </div>
 
 ### Panneau d'informations
 
-Comme pour les Livraisons Entrantes manuelles, vous pouvez ouvrir le panneau d'informations en cliquant sur le bouton `Plus` dans le coin supérieur droit. Il donne accès à :
-
-- **Informations supplémentaires** : créateur, couleur, commentaire
-- **Documents liés** : liens vers la Commande d'Achat associée et d'autres transactions liées
-- **Détails de la facture** : totaux des coûts et frais de service
-- **Détails de transport** : numéros de réservation ou de suivi
+Comme pour les Livraisons Entrantes manuelles, vous pouvez ouvrir le panneau d'informations en cliquant sur le bouton `Plus` dans le coin supérieur droit. Voir [le panneau d'informations](/docs/replenishment/inbound-shipments/inbound-shipments/#consulter-ou-modifier-le-panneau-d-informations) sur la page Livraisons Entrantes. La section `Documents annexes` contient un lien vers la Commande d'Achat associée.
 
 ## Séquence de statuts de l'Expédition Entrante Externe
 
@@ -171,7 +185,7 @@ Vous pouvez sauter des statuts si nécessaire. Par exemple, vous pouvez passer d
 
 ### Transitions de statut
 
-Le bouton `Confirmer` en bas à droite de l'écran vous permet d'avancer la livraison vers le statut suivant. Utilisez la flèche déroulante pour passer à un statut ultérieur.
+Le bouton à menu `Confirmer` en bas à droite de l'écran vous permet d'avancer la livraison vers le statut suivant. Utilisez la flèche déroulante pour passer à un statut ultérieur.
 
 | Confirmer...           | Statut actuel | Statut suivant |
 | :--------------------- | :------------ | :------------- |
@@ -196,11 +210,15 @@ Si vous avez sélectionné **Ajouter avec toutes les lignes** lors de la créati
 
 ### Ajouter des lignes manuellement
 
-Vous pouvez également ajouter des lignes manuellement en cliquant sur le bouton `Ajouter un Article`. Le processus est le même que pour une [Livraison Entrante](/docs/replenishment/inbound-shipments/#ajouter-des-lignes-à-une-expédition-entrante) régulière, à l'exception que seuls les articles figurant sur la commande d'achat sont disponibles.
+Vous pouvez également ajouter des lignes manuellement en cliquant sur le bouton `Ajouter un article`. Le processus est le même que pour une [Livraison Entrante](/docs/replenishment/inbound-shipments/inbound-shipments/#ajouter-des-lignes-a-une-expedition-entrante) régulière, sauf qu'au lieu de rechercher un article, vous choisissez une ligne dans la liste déroulante `Commande d'achat`, qui ne propose que les lignes de la Commande d'Achat liée.
+
+<div class="note">
+<code>Ajouter à partir de la liste principale</code> n'est pas disponible sur une Livraison Entrante Externe liée à une Commande d'Achat : ses lignes proviennent de la commande.
+</div>
 
 ### Modifier une ligne
 
-Pour modifier une ligne, cliquez dessus pour ouvrir la fenêtre de modification. Vous pouvez ajuster : le lot et la date d'expiration, la taille de paquet et les conditionnements reçus, la tarification, l'emplacement de stockage, et le statut d'autorisation (si activé).
+Pour modifier une ligne, cliquez dessus pour ouvrir la fenêtre de modification. Vous pouvez ajuster : le lot et la date d'expiration, la taille de conditionnement et les conditionnements reçus, la tarification (prix de coût et de vente par conditionnement) et l'emplacement de stockage dans la section `Tarifs et informations supplémentaires`, et le statut d'autorisation (si activé, voir ci-dessous).
 
 ### Supprimer des lignes
 
@@ -216,6 +234,7 @@ Les lignes ne peuvent être supprimées que si le statut de la livraison est inf
 | Action                                 | Description                                                                 |
 | :------------------------------------- | :-------------------------------------------------------------------------- |
 | **Supprimer**                          | Supprime les lignes sélectionnées                                           |
+| **Modifier l'emplacement**             | Déplace les lignes sélectionnées vers un emplacement de stockage            |
 | **Modifier Campagne/Programme**        | Associe les lignes sélectionnées à une campagne ou un programme             |
 | **Définir les quantités à 0**          | Définit les quantités de paquets à zéro pour les lignes sélectionnées       |
 | **Retourner les lignes sélectionnées** | Crée un retour fournisseur pour les lignes sélectionnées                    |
@@ -251,6 +270,8 @@ Pour modifier le statut d'autorisation d'une ligne, vous pouvez soit :
 
 1. **Sélectionner des lignes** dans la liste et utiliser les boutons **Approuver**, **Rejeter** ou **En attente** dans la barre de pied de page
 2. **Modifier une ligne** et changer le menu déroulant Statut autor. dans la fenêtre de modification
+
+Sur une livraison liée à une Commande d'Achat, les boutons du pied de page ne sont plus disponibles une fois la livraison <code>Reçue</code> ou <code>Vérifiée</code>.
 
 <div class="note">
 Passer le statut d'une ligne à <code>Approuvée</code> ou <code>Rejetée</code> nécessite la permission <code>Autoriser les marchandises reçues</code>. Les utilisateurs sans cette permission ne peuvent voir que le statut actuel.
@@ -320,6 +341,4 @@ Vous pouvez retourner du stock reçu via une Livraison Entrante Externe en créa
 
 ## Télécharger des documents
 
-La Livraison Entrante Externe inclut un onglet `Documents` où vous pouvez télécharger et gérer les documents liés (bons de livraison, documents de transport, relevés de température). Sélectionnez `Télécharger un document` en haut de l'écran et choisissez un fichier.
-
-Vous pouvez télécharger ou supprimer des documents précédemment chargés en les sélectionnant dans la liste et en choisissant l'action appropriée dans la barre de pied de page.
+La Livraison Entrante Externe inclut un onglet `Documents` où vous pouvez télécharger et gérer les documents liés (bons de livraison, documents de transport, relevés de température). Il fonctionne de la même façon que pour une Livraison Entrante régulière : voir [Télécharger des documents](/docs/replenishment/inbound-shipments/inbound-shipments/#telecharger-des-documents).

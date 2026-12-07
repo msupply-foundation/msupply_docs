@@ -329,10 +329,10 @@ Le bouton sera désactivé si le statut de la Commande d'Achat est autre que <st
 
 Une nouvelle fenêtre `Listes Maîtresses` s'ouvre. Cliquez simplement sur l'une des listes disponibles.
 
-![Bouton Ajouter un article](../../images/add-item-master-lists.png)
+![Bouton Ajouter un article](../../images/add-item-master-lists-fr.png)
 
 Cliquez sur `OK` sur le message de confirmation :
-![Bouton Ajouter un article](../../images/add-item-master-list-prompt.png)
+![Bouton Ajouter un article](../../images/add-item-master-list-prompt-fr.png)
 
 Des lignes de remplacement seront ajoutées à votre Commande d'Achat, affichées en police bleue avec une quantité de conditionnements à zéro. Vous pouvez ensuite les modifier en suivant les étapes décrites ci-dessus.
 

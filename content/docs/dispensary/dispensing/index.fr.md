@@ -27,7 +27,7 @@ Pour utiliser les prescriptions, assurez-vous que votre dépôt est configuré e
 
 Choisissez `Dispensaire` > `Prescription` dans le volet de navigation.
 
-![Go to Prescriptions](images/goto_prescriptions.png)
+![Go to Prescriptions](images-fr/goto_prescriptions.png)
 
 Vous verrez une liste des Prescriptions (si vous n'en voyez aucune, vous ne faites probablement que commencer !).
 
@@ -63,9 +63,9 @@ Depuis cet écran, vous pouvez :
 
 ### Rechercher une prescription
 
-Les Prescriptions peuvent être filtrées par Statut, Référence, Numéro de facture, Date de dispensation et Nom du patient
+Les Prescriptions peuvent être filtrées par Statut, Référence, Numéro de facture, Date de dispensation et Nom du patient. Les filtres de nom du patient et de date de dispensation sont toujours affichés au-dessus de la liste ; les autres s'ajoutent avec le bouton `Ajouter un filtre`.
 
-![Prescription Filters](images/prescription_filters.png)
+![Prescription Filters](images-fr/prescription_filters.png)
 
 <div class="note">
 Le filtre numéro de facture nécessite une correspondance exacte donc rechercher "1" ne retournera pas les factures 10, 11, 12, etc.
@@ -83,14 +83,14 @@ Vous pouvez supprimer une prescription de la liste des Prescriptions.
 
 1. Choisir la prescription que vous voulez supprimer en cochant la case à l'extrémité gauche de la liste. Vous pouvez choisir plusieurs prescriptions à supprimer. Vous pouvez même toutes les choisir en utilisant la case à cocher principale dans les en-têtes de liste.
 2. Le pied de page `Actions` s'affichera en bas de l'écran quand une prescription est choisie. Il affichera le nombre de prescriptions choisies et les actions qui peuvent être entreprises. Cliquez sur `Supprimer`.
-3. Une notification confirme combien de prescriptions ont été supprimées (coin inférieur gauche).
+3. Acceptez la confirmation. Les enregistrements supprimés disparaissent de la liste.
 
 <div class="note">
 Vous ne pouvez supprimer que les Prescriptions avec un statut <code>NOUVEAU</code> ou <code>COLLECTÉ</code>. Les prescriptions vérifiées peuvent être annulées, mais pas supprimées.
 </div>
 
-![Prescription list: delete](images/prescription_delete_step_1.png)
-![Prescription list: delete](images/prescription_delete_step_2.png)
+![Prescription list: delete](images-fr/prescription_delete_step_1.png)
+![Prescription list: delete](images-fr/prescription_delete_step_2.png)
 
 ## Créer une Prescription
 
@@ -98,67 +98,63 @@ Vous ne pouvez supprimer que les Prescriptions avec un statut <code>NOUVEAU</cod
 
 2. Appuyer sur le bouton `Nouvelle Prescription`, dans le coin supérieur droit
 
-![New Prescription Button](images/click_new_prescription.png)
+![New Prescription Button](images-fr/click_new_prescription.png)
 
-3. Une nouvelle fenêtre s'ouvre, dans laquelle vous pouvez choisir un patient et d'autres détails pour la prescription
+3. La fenêtre `Créer un enregistrement de délivrance` s'ouvre, dans laquelle vous recherchez le patient
 
-![Fenêtre Nouvelle Prescription](images/prescription_new_prescription_name.png)
+![Fenêtre Nouvelle Prescription](images-fr/prescription_new_prescription_name.png)
 
 #### Choisir un Patient
 
-Dans la fenêtre `Nouvelle Prescription`, vous verrez un formulaire pour rechercher les patients disponibles. La liste des patients se chargera quand vous commencerez à taper - une fois que vous voyez le patient correct sur votre écran, vous pouvez le choisir (vous n'avez pas besoin d'entrer le nom complet ou le code)
+Dans la fenêtre `Créer un enregistrement de délivrance`, recherchez le patient à l'aide de l'un des champs `Prénom`, `Nom`, `Date de naissance` ou `Identifiant patient`. Les patients correspondants s'affichent au fur et à mesure que vous tapez - vous n'avez pas besoin d'entrer le nom complet ou le code. Cliquez sur le patient pour le choisir : l'enregistrement de délivrance est créé immédiatement.
 
-Si aucune correspondance n'est trouvée, un bouton `Nouveau patient` apparaîtra. Cliquez dessus pour ouvrir une section où vous pouvez entrer les détails du patient.  
-![Create new patient pop up](images/prescription_new_prescription_no_match.png)
+Pour rechercher des patients créés dans un autre dépôt, cliquez sur `Rechercher dans les autres dépôts`.
 
-Entrez le prénom et le nom de famille du patient pour activer le bouton `Rechercher`. Cela affichera tous les patients correspondants même s'ils ont été créés sur un site mSupply différent.
+Si aucune correspondance n'est trouvée, cliquez sur le lien `Cliquez ici pour ajouter une entrée` (ou sur le bouton `Nouveau patient` en haut de la fenêtre) pour entrer les détails du patient.  
+![Create new patient pop up](images-fr/prescription_new_prescription_no_match.png)
 
-![Create new patient window](images/prescription_new_prescription_create_patient.png)
+Le formulaire de nouveau patient est prérempli avec les noms que vous avez recherchés, et vérifie si un patient portant ce nom existe déjà. Entrez les détails restants, puis cliquez sur `Sauvegarder et délivrer` pour ajouter le patient et créer l'enregistrement de délivrance.
 
-Cliquez sur un patient pour le choisir pour la prescription, ou choisissez `Créer un nouveau patient` pour continuer et entrer les détails restants pour un nouveau patient. Une fois terminé, choisir Enregistrer pour ajouter le patient et continuer à créer la prescription.
+![Create new patient window](images-fr/prescription_new_prescription_create_patient.png)
 
 <div class="tip">
-Si vous avez trouvé un patient correspondant, mais ce n'est pas le bon, cliquez sur l'option <b>Nouveau Patient</b> qui s'affiche en bas de la liste
+Si vous avez trouvé un patient correspondant, mais ce n'est pas le bon, cliquez sur le bouton <b>Nouveau patient</b> en haut de la fenêtre
 </div>
 
 ### Patient
 
-Si vous avez choisi le mauvais patient, vous pouvez changer le patient en tapant dans le champ `Patient` pour rechercher et choisir le bon dans la liste déroulante. Si aucune correspondance n'est trouvée, vous pouvez également créer un nouveau patient à partir d'ici.
+Si vous avez choisi le mauvais patient, cliquez dans le champ `Patient`. La fenêtre de recherche de patient s'ouvre, en indiquant le patient que vous remplacez : recherchez le bon patient et cliquez dessus. Si aucune correspondance n'est trouvée, vous pouvez également créer un nouveau patient à partir d'ici.
 
-Si vous avez choisi le mauvais patient, vous pouvez changer le nom du patient dans le champ `Patient` en tapant quelques caractères pour rechercher et ensuite en le choisissant dans la liste déroulante :
-
-![Change patient](images/prescription_change_patient_step_1.png)
-![Change patient](images/prescription_change_patient_step_2.png)
-![Change patient](images/prescription_change_patient_step_3.png)
-
-Vous devrez peut-être taper plus du nom du patient ou du code si vous avez plus de 100 patients pour que le nom du patient s'affiche dans la liste déroulante.
+![Change patient](images-fr/prescription_change_patient_step_1.png)
+![Change patient](images-fr/prescription_change_patient_step_2.png)
+![Change patient](images-fr/prescription_change_patient_step_3.png)
 
 ### Modifier les Détails du Patient
 
 Pour modifier les détails du patient choisi, cliquez sur l'icône crayon à côté du nom du patient. Après avoir apporté des modifications, cliquez sur Enregistrer pour mettre à jour les informations, ou choisir `Afficher Patient` pour ouvrir le dossier du patient.
 
-![Edit patient](images/prescription_edit_patient_step_1.png)
-![Edit patient](images/prescription_edit_patient_step_2.png)
+![Edit patient](images-fr/prescription_edit_patient_step_1.png)
+![Edit patient](images-fr/prescription_edit_patient_step_2.png)
 
 Les détails d'assurance peuvent être affichés dans l'onglet Assurance si vous avez configuré les [Fournisseurs d'Assurance](/docs/dispensary/patients/#insurance) dans mSupply</a>
 
 #### Praticien(ne)
 
-C'est un champ optionnel pour le praticien qui a prescrit le médicament. Vous pouvez rechercher un praticien existant par code ou nom. Si aucune correspondance n'est trouvée, cliquez sur `Créer praticien` pour en ajouter un nouveau.
+C'est un champ optionnel, dans l'en-tête de l'enregistrement de délivrance, pour le praticien qui a prescrit le médicament. Vous pouvez rechercher un praticien existant par code ou nom. Si aucune correspondance n'est trouvée, cliquez sur `Créer praticien` pour en ajouter un nouveau.
 
-![New clinician](images/clinicians_search_new_prescription.png)
+![New clinician](images-fr/clinicians_search_new_prescription.png)
 
-Entrez les détails du praticien, puis cliquez sur `Créer` pour enregistrer le praticien et l'ajouter à la prescription.
+Entrez les détails du praticien, puis cliquez sur `Sauvegarder` pour enregistrer le praticien et l'ajouter à la prescription.
 
-![New clinician](images/clinicians_create_from_new_prescription.png)
+![New clinician](images-fr/clinicians_create_from_new_prescription.png)
 
 ### Changer le Praticien
 
 Si vous avez choisi le mauvais praticien, vous pouvez changer le praticien en tapant dans le champ `Praticien` pour rechercher et choisir le bon dans la liste déroulante. Si aucune correspondance n'est trouvée, vous pouvez également créer un nouveau praticien à partir d'ici.
 
-![Change clinician](images/prescription_change_clinician_step_1.png)
-![Change clinician](images/prescription_change_clinician_step_2.png)
-![Change clinician](images/prescription_change_clinician_step_3.png)
+![Change clinician](images-fr/prescription_change_clinician_step_1.png)
+![Change clinician](images-fr/prescription_change_clinician_step_2.png)
+![Change clinician](images-fr/prescription_change_clinician_step_3.png)
 
 <div class="note">
 Le support pour Modifier les praticiens sera disponible dans les versions futures d'Open mSupply
@@ -166,20 +162,18 @@ Le support pour Modifier les praticiens sera disponible dans les versions future
 
 #### Définir d'autres Champs de Prescription
 
-Les champs suivants sont optionnels - si aucun de ceux-ci ne vous est utile, cliquez simplement sur `Créer` pour créer la prescription après avoir choisi le patient.
+Le choix d'un patient crée immédiatement l'enregistrement de délivrance. Les champs suivants sont optionnels ; ils se trouvent dans l'en-tête de l'enregistrement de délivrance, et vous pouvez les remplir par la suite :
 
 - **Date** : La date de dispensation. Elle est par défaut à la date actuelle, mais peut être changée à une date passée si vous entrez une prescription antidatée.
 - **Référence** : C'est un champ de texte libre qui peut être utilisé pour stocker un numéro de référence ou d'autres informations sur la prescription.
 - **Praticien** : Le praticien qui a prescrit le médicament.
 - **Programme** : Le programme auquel cette prescription est associée. Si choisi, seuls les articles de ce programme seront disponibles pour être ajoutés à la prescription.
 
-Après avoir choisi un patient, et rempli tous les autres détails pertinents, appuyez sur le bouton `Créer`.
-
 <div class="imagetitle">
 Si tout s'est bien passé, vous devriez voir le nom de votre patient dans le coin supérieur gauche et le statut devrait être <code>NOUVEAU</code> 
 </div>
 
-![Prescription: created](images/prescription_created.png)
+![Prescription: created](images-fr/prescription_created.png)
 
 ### Afficher ou modifier le Volet d'Information de la Prescription
 
@@ -199,11 +193,11 @@ Si vous utilisez un grand écran, le volet d'information sera automatiquement ou
 
 Pour ouvrir le Volet d'Information, vous pouvez appuyer sur le bouton `Plus`, situé dans le coin supérieur droit de la vue Prescription.
 
-![Open and close the Information Panel](images/prescription_infopanel_more.png)
+![Open and close the Information Panel](images-fr/prescription_infopanel_more.png)
 
 Vous pouvez fermer en appuyant sur le bouton `X Fermer`, dans le coin supérieur droit du volet d'information.
 
-![Open and close the Information Panel](images/prescription_infopanel_open.png)
+![Open and close the Information Panel](images-fr/prescription_infopanel_open.png)
 
 #### Volet d'Information
 
@@ -232,11 +226,11 @@ Dans la section **Actions**, vous pouvez :
 
 Le suivi du statut est situé dans le coin inférieur gauche de l'écran Prescription.
 
-Les statuts passés sont surlignés en bleu, les statuts suivants apparaissent en gris.
+Le statut actuel est surligné en orange, les statuts passés apparaissent en noir et les statuts suivants en gris.
 
-![Séquence de statut d'ordonnance montrant les étapes Nouveau, Prélevé et Vérifié](images/prescription_statussequence1.png)
+![Séquence de statut d'ordonnance montrant les étapes Nouveau, Prélevé et Vérifié](images-fr/prescription_statussequence1.png)
 
-![Séquence de statut d'ordonnance montrant l'étape actuelle à Prélevé entre Nouveau et Vérifié](images/prescription_statussequence2.png)
+![Séquence de statut d'ordonnance montrant l'étape actuelle à Prélevé entre Nouveau et Vérifié](images-fr/prescription_statussequence2.png)
 
 Il y a 3 statuts pour une Prescription :
 
@@ -246,19 +240,19 @@ Il y a 3 statuts pour une Prescription :
 | **Collecté** | La prescription est collectée et est maintenant prête à être donnée au patient. Les produits font toujours partie de votre stock et la prescription peut toujours être modifiée. |
 | **Vérifié**  | Le patient a reçu son médicament.                                                                                                                                                |
 
-Si vous passez la souris sur le suivi du statut, une fenêtre d'historique de prescription apparaît. Vous pouvez voir la date quand une prescription a été mise à jour d'un statut à un autre.
+Si vous passez la souris sur le suivi du statut, une fenêtre `Historique des statuts` apparaît. Vous pouvez voir la date quand une prescription a été mise à jour d'un statut à un autre.
 
 <div class="imagetitle">
 Cette prescription a été créée, collectée et vérifiée le 18/08/2023
 </div>
 
-![Prescription status: hover](images/prescription_statussequence_hover.png)
+![Prescription status: hover](images-fr/prescription_statussequence_hover.png)
 
-### Bouton Fermer et Confirmer
+### Retour à la liste et bouton Confirmer
 
-#### Bouton Fermer
+#### Retour à la liste
 
-Appuyez sur le bouton `Fermer` pour quitter la vue Prescription et retourner à la liste des Prescriptions.
+Il n'y a pas de bouton `Fermer`. Pour retourner à la liste des Prescriptions, appuyez sur `Délivrance` dans le fil d'Ariane en haut à gauche de l'écran, ou dans le menu de navigation.
 
 #### Bouton Confirmer
 
@@ -275,11 +269,9 @@ Lors de la gestion d'une Prescription, vous ne pouvez confirmer que les statuts 
 
 Appuyez sur le bouton `Ajouter Article` (coin supérieur droit) de la fenêtre prescription ou appuyez sur `Alt`+`N` sur le clavier pour commencer à ajouter des articles à la prescription.
 
-![Add Item button](images/prescription_add_item_button.png)
+![Add Item button](images-fr/prescription_add_item_button.png)
 
-Une fois qu'un article a été ajouté à la prescription, vous pouvez également utiliser le bouton `Nouvel Article` dans le volet de gauche pour ajouter un article supplémentaire.
-
-![New Item Button](images/prescription_new_item_button.png)
+La fenêtre `Ajouter Article` ajoute un article à la fois. Pour ajouter un autre article, appuyez à nouveau sur `Ajouter Article` une fois que vous avez enregistré le premier.
 
 ### Choisir un Article
 
@@ -291,9 +283,9 @@ Dans la fenêtre `Ajouter Article`, vous pouvez rechercher un article en :
 
 Une fois que votre article est surligné, appuyez sur le nom ou appuyez sur `Entrée`.
 
-![Adding an item to a prescription](images/prescription_additem_step_1.png)
-![Adding an item to a prescription](images/prescription_additem_step_2.png)
-![Adding an item to a prescription](images/prescription_additem_step_3.png)
+![Adding an item to a prescription](images-fr/prescription_additem_step_1.png)
+![Adding an item to a prescription](images-fr/prescription_additem_step_2.png)
+![Adding an item to a prescription](images-fr/prescription_additem_step_3.png)
 
 Une fois l'article choisi, vous pouvez voir les informations sur l'article divisées en différentes sections
 
@@ -301,7 +293,7 @@ Une fois l'article choisi, vous pouvez voir les informations sur l'article divis
 
 Cela montre le nom de l'article et le code.
 
-![alt text](images/prescription_item_section.png)
+![alt text](images-fr/prescription_item_section.png)
 
 #### Section Quantité
 
@@ -310,7 +302,7 @@ Cette section montre ce qui suit :
 - les lots disponibles pour cet article
 - l'unité de l'article (par ex. _Comprimés_)
 
-![Quantity Section](images/prescription_qty_section.png)
+![Quantity Section](images-fr/prescription_qty_section.png)
 
 ### Distribuer le stock
 
@@ -337,7 +329,7 @@ Ceci est une liste des numéros de lots que vous avez en dépôt pour cet articl
 | **Disponible (unités)** | Nombre d'unités disponibles (pas déjà allouées à d'autres factures)                                   |
 | **Unités Distribuées**  | Quantité totale d'unités à distribuer                                                                 |
 
-![List of available batch numbers](images/prescription_additem_listofbatches.png)
+![List of available batch numbers](images-fr/prescription_additem_listofbatches.png)
 
 #### Distribuer une quantité
 
@@ -345,30 +337,30 @@ Ceci est une liste des numéros de lots que vous avez en dépôt pour cet articl
 Dans l'exemple ci-dessous, nous distribuons 1000 unités de l'article. Toutes les 1000 unités seront prises du même lot (première ligne). Les deux autres lots n'ont pas été choisis car ils sont périmés ou en attente.
 </div>
 
-![Auto allocate 1000 units from single batch](images/prescription_additem_1.png)
-![Auto allocate 1000 units from single batch (Collapsed View)](images/prescription_additem_1_collapsed.png)
+![Auto allocate 1000 units from single batch](images-fr/prescription_additem_1.png)
+![Auto allocate 1000 units from single batch (Collapsed View)](images-fr/prescription_additem_1_collapsed.png)
 
 <div class="imagetitle">
 Dans cet autre exemple, nous distribuons 11 unités. Le système choisit deux lots avec différentes tailles de boîte. 
 </div>
 
-![Allocated Item 2 Batches selected](images/prescription_additem_issueunitstwobatches.png)
-![Allocated Item 2 Batches selected (Collapsed View)](images/prescription_additem_issueunitstwobatches_collapsed.png)
+![Allocated Item 2 Batches selected](images-fr/prescription_additem_issueunitstwobatches.png)
+![Allocated Item 2 Batches selected (Collapsed View)](images-fr/prescription_additem_issueunitstwobatches_collapsed.png)
 
 #### Avertissements
 
 Vous pouvez voir un ou plusieurs messages d'avertissement sur cet écran :
 
-![Warning: can't allocate that many](images/prescription_warning_cant_allocate_more_than_we_have.png)
+![Warning: can't allocate that many](images-fr/prescription_warning_cant_allocate_more_than_we_have.png)
 Cet avertissement vous indique que vous essayez de distribuer plus d'unités que vous n'en avez en stock. Vous devrez réduire la quantité que vous essayez de distribuer, ou ajouter plus de stock au système.
 
-![Warning: Partial Pack](images/prescription_warning_non-whole-packs.png)
+![Warning: Partial Pack](images-fr/prescription_warning_non-whole-packs.png)
 
 Cet avertissement vous indique qu'à cause des tailles de boîtes disponibles, la quantité que vous essayez de distribuer résulterait en une boîte partielle distribuée. Si vous ne voulez pas diviser une boîte, vous devrez entrer une quantité qui est un multiple de la/des taille(s) de boîte disponible(s).
 
-![Warning: Expired stock](images/prescription_warning_on-hold.png)
+![Warning: Expired stock](images-fr/prescription_warning_on-hold.png)
 
-Cet avertissement vous indique qu'une partie de votre stock est en attente et/ou périmé ne peut pas être alloué automatiquement.
+Cet avertissement vous indique qu'une partie de votre stock est périmée et n'a pas été allouée automatiquement. Le stock en attente n'est pas du tout affiché lors de la dispensation.
 
 #### Distribuer en doses
 
@@ -384,12 +376,12 @@ Les colonnes de quantité suivantes seront affichées à la place lors de la dis
 | **Doses Disponibles** | Nombre total de doses disponibles dans votre dépôt                                                                                                                                             |
 | **Doses Distribuées** | Nombre total de doses à distribuer                                                                                                                                                             |
 
-![List of available batch numbers with doses](images/prescription_additem_listofbatches_with_doses.png)
+![List of available batch numbers with doses](images-fr/prescription_additem_listofbatches_with_doses.png)
 
 ### Allocation Manuelle
 
 Peu importe comment le système alloue automatiquement le stock, vous pouvez toujours changer manuellement la quantité au niveau du numéro de lot directement.
-Cette méthode vous permet également de choisir des lots périmés, mais pas des lots en attente.
+Cette méthode vous permet également de choisir des lots périmés. Les lots en attente ne sont pas listés.
 
 Pour choisir ou ajuster les lots choisis, entrez ou modifiez la quantité dans la colonne `Unités Distribuées`.
 
@@ -406,16 +398,18 @@ Il y a 3 façons d'entrer la posologie
 
 1. Vous pouvez choisir la posologie par défaut de l'article dans la liste déroulante [(Voir la Documentation mSupply pour la configuration de la posologie des articles)](https://docs.msupply.org.nz/items:item_basics:tab_dispensing?#default_directions)
 
-![Default Item Directions](images/prescriptions_default_item_directions.png)
+![Default Item Directions](images-fr/prescriptions_default_item_directions.png)
 
 2. Vous pouvez entrer une posologie définie ou abrégée dans la zone de texte qui sera développée vers le champ de posologie complet
    [(Voir la Documentation mSupply pour la configuration des abréviations)](https://docs.msupply.org.nz/dispensing:abbreviations)
 
-![Abbreviation Expansion](images/prescriptions_abbr_expansion.png)
+Lorsque l'abréviation est développée, la zone d'abréviation est vidée et le texte complet s'affiche dans la zone de posologie. Cliquez en dehors de la zone (ou appuyez sur `Tab`) pour la développer : appuyer sur `Entrée` enregistre la ligne.
+
+![Abbreviation Expansion](images-fr/prescriptions_abbr_expansion.png)
 
 3. Vous pouvez entrer ou modifier la posologie dans la zone de texte
 
-![Manually entering directions](images/prescription_manual_directions.png)
+![Manually entering directions](images-fr/prescription_manual_directions.png)
 
 ### Confirmer l'Article, la Quantité et autres détails
 
@@ -448,16 +442,14 @@ Pour modifier une ligne de prescription, appuyez dessus. Vous verrez la fenêtre
 2. Choisir la/les ligne(s) que vous voulez supprimer en cochant la/les case(s) sur le côté gauche de la liste
 3. Le pied de page `Actions` s'affichera en bas de l'écran quand une ligne de prescription est choisie. Il affichera le nombre de lignes de prescription choisies et les actions qui peuvent être entreprises.
 4. Cliquez sur `Supprimer`
-5. Accepter la confirmation
-6. Une notification de succès sera affichée en bas à gauche de l'écran
+5. Accepter la confirmation. Les lignes supprimées disparaissent de la liste.
 
 <div class="imagetitle">
 Dans l'exemple ci-dessous, nous supprimons <i>article 088882 - Ibuprofène 200mg comprimés</i>
 </div>
 
-![Alt Text](images/prescription_delete_lines_step_1.png)
-![Alt Text](images/prescription_delete_lines_step_2.png)
-![Alt Text](images/prescription_delete_lines_step_3.png)
+![Alt Text](images-fr/prescription_delete_lines_step_1.png)
+![Alt Text](images-fr/prescription_delete_lines_step_2.png)
 
 <div class="tip">
 Vous pouvez supprimer plusieurs lignes à la fois. Assurez-vous de vérifier ce qui est choisi avant d'effectuer l'action Supprimer. 
@@ -467,7 +459,7 @@ Vous pouvez supprimer plusieurs lignes à la fois. Assurez-vous de vérifier ce 
 
 Une prescription peut être antidatée en changeant le champ Date dans l'en-tête. Ceci doit être fait avant d'ajouter des articles à la prescription.
 
-![Prescription Date UI Control](images/prescription_backdate_highlight.png)
+![Prescription Date UI Control](images-fr/prescription_backdate_highlight.png)
 
 #### Niveaux de Stock
 
@@ -484,7 +476,7 @@ Si un stock que vous vous attendez à voir ne s'affiche pas comme disponible, ut
 
 Si vous avez déjà assigné du stock à une prescription, et ensuite vous changez la date de la prescription, vous verrez cet avertissement :
 
-![Backdating a Prescription - Delete lines](images/prescription_backdate_delete_lines.png)
+![Backdating a Prescription - Delete lines](images-fr/prescription_backdate_delete_lines.png)
 
 Le système a besoin de recalculer les niveaux de stock disponibles basés sur la nouvelle date, donc les lignes existantes seront supprimées et vous devrez les ajouter à nouveau. Par conséquent, il est recommandé de définir la date avant d'ajouter des articles à la prescription !
 
@@ -519,7 +511,7 @@ Une fois que la prescription a été confirmée :
 Open mSupply a une impression d'étiquettes basique qui sera améliorée avec plus de flexibilité dans le futur.
 
 ![Prescription label](images/prescription_label.jpg)
-![Prescription abbreviation](images/prescription_abbreviation.png)
+![Prescription abbreviation](images-fr/prescription_abbreviation.png)
 
 ### Commencer
 
@@ -535,17 +527,17 @@ Voir la section [Posologie / Conseil d'utilisation](#posologie-conseil-d-utilisa
 
 ### Imprimer Tout
 
-Lors de l'affichage de la prescription globale, vous verrez que les lignes qui ont une posologie auront une icône de bulle de commentaire. Une fois que toute la posologie est entrée sur toutes les lignes, c'est le bon moment pour imprimer toutes vos étiquettes ! Appuyez sur le bouton `Imprimer Étiquettes` en haut de la page.
+Lors de l'affichage de la prescription globale, vous verrez que les lignes qui ont une posologie auront une icône de bulle de commentaire. Une fois que toute la posologie est entrée sur toutes les lignes, c'est le bon moment pour imprimer toutes vos étiquettes ! Appuyez sur le bouton `Imprimer toutes les étiquettes` en haut de la page.
 
-![Prescription label print all](images/prescription_page.png)
+![Prescription label print all](images-fr/prescription_page.png)
 
 Note : Si vous avez plusieurs lots du même article, seulement 1 étiquette sera imprimée avec le nombre total d'unités à travers les lots noté dans la ligne du haut de l'étiquette.
 
 ### Imprimer les Lignes Choisies
 
-Vous pouvez choisir des lignes individuelles dans la prescription pour imprimer des étiquettes en cochant la colonne à gauche, puis en appuyant sur `Imprimer Étiquettes` dans la barre d'action en bas de l'écran.
+Vous pouvez choisir des lignes individuelles dans la prescription pour imprimer des étiquettes en cochant la colonne à gauche, puis en appuyant sur `Imprimer les étiquettes sélectionnées` dans la barre d'action en bas de l'écran.
 
-![Prescription label row action](images/prescription_print_label_row.png)
+![Prescription label row action](images-fr/prescription_print_label_row.png)
 
 ### Dépannage
 
@@ -575,11 +567,11 @@ La vue détaillée de prescription montre chaque article dans la prescription, a
 
 Si vous n'avez pas assez de place sur votre écran, ou n'êtes simplement pas intéressé par certaines des colonnes montrées, vous avez l'option de masquer quelles colonnes sont affichées dans cette vue.
 
-Cliquez sur le bouton `Afficher / masquer les colonnes` qui est en haut à droite du tableau. Cela donne une liste des colonnes disponibles - vous pouvez cocher les colonnes que vous voulez voir. Les options choisies sont stockées pour le navigateur actuel, donc la prochaine fois que vous afficherez une Prescription, vous verrez seulement les colonnes choisies. Si vous avez choisi quelles colonnes afficher, alors le bouton est affiché en bleu pour vous rappeler qu'il y a plus de colonnes disponibles.
+Cliquez sur le bouton des colonnes qui se trouve au-dessus du tableau, à droite. Cela donne une liste des colonnes disponibles - cliquez sur l'icône en forme d'œil à côté d'une colonne pour l'afficher ou la masquer. Vous pouvez également déplacer et épingler des colonnes à partir de cette liste. Les options choisies sont stockées pour le navigateur actuel, donc la prochaine fois que vous afficherez une Prescription, vous verrez seulement les colonnes choisies. Si vous avez masqué certaines colonnes, le bouton est mis en évidence pour vous rappeler qu'il y a plus de colonnes disponibles.
 
-![Hide columns](images/prescription_columns_step_1.png)
-![Hide columns](images/prescription_columns_step_2.png)
-![Hide columns](images/prescription_columns_step_3.png)
+![Hide columns](images-fr/prescription_columns_step_1.png)
+![Hide columns](images-fr/prescription_columns_step_2.png)
+![Hide columns](images-fr/prescription_columns_step_3.png)
 
 Si certaines colonnes sont masquées, vous pouvez cliquer sur `Afficher tout` pour afficher toutes les colonnes à nouveau.
 
@@ -587,8 +579,8 @@ Si certaines colonnes sont masquées, vous pouvez cliquer sur `Afficher tout` po
 
 Si une prescription a déjà été vérifiée, elle ne peut pas être supprimée, mais elle peut être annulée.
 
-Ceci est fait dans la section actions du Volet latéral.
-![Cancel Prescription](images/prescriptions_cancel_button.png)
+Ceci est fait avec le bouton `Annuler dispensation` dans le volet latéral.
+![Cancel Prescription](images-fr/prescriptions_cancel_button.png)
 
 Une fois qu'une prescription est annulée, elle s'affichera toujours dans la liste des prescriptions, mais avec un statut `ANNULÉ`.
 
@@ -598,13 +590,13 @@ Une fois qu'une prescription est annulée, elle s'affichera toujours dans la lis
 
 1. Une fois que vous avez fini d'entrer les articles pour la Prescription, cliquez sur le bouton `Confirmer Vérifié`.
 
-   ![Prescription Confirm Verified](images/prescription_confirm_verified.png)
+   ![Prescription Confirm Verified](images-fr/prescription_confirm_verified.png)
 
-2. S'il y a un prix de vente non-zéro pour les articles dans la prescription, Une nouvelle fenêtre apparaîtra pour vous permettre d'entrer les détails de paiement pour la prescription du patient.
+2. Si des [fournisseurs d'assurance](/docs/dispensary/patients/#insurance) sont configurés et qu'il y a un prix de vente non-zéro pour les articles dans la prescription, une nouvelle fenêtre apparaîtra pour vous permettre d'entrer les détails de paiement pour la prescription du patient.
 
-   ![Prescription Payment Modal](images/prescription_payment_modal.png)
+   ![Prescription Payment Modal](images-fr/prescription_payment_modal.png)
 
-3. Cliquez sur le bouton `Enregistrer` une fois que tout est terminé.
+3. Cliquez sur le bouton `OK` une fois que tout est terminé.
 
 4. Cliquer sur le bouton `Annuler` arrêtera le processus d'enregistrement.
 
@@ -614,14 +606,14 @@ S'il y a des polices d'assurances disponibles pour vos patients, vous pouvez ind
 
 1. Une fois que vous avez fini d'entrer les articles pour la Prescription, cliquez sur le bouton `Confirmer Vérifié`.
 
-   ![Insurance Confirm Verified](images/prescription_confirm_verified.png)
+   ![Insurance Confirm Verified](images-fr/prescription_confirm_verified.png)
 
 2. Cliquez sur la liste déroulante pour la Police d'Assurance et choisir l'assurance à utiliser.
 
-   ![Insurance Select Scheme](images/insurance_select_provider_modal.png)
+   ![Insurance Select Scheme](images-fr/insurance_select_provider_modal.png)
 
 3. Le montant de remise et le montant payé par l'assurance s'afficheront automatiquement après avoir choisi une assurance.
 
-   ![Insurance Covered](images/insurance_covered.png)
+   ![Insurance Covered](images-fr/insurance_covered.png)
 
-4. Cliquez sur le bouton `Enregistrer` une fois que tout est terminé.
+4. Cliquez sur le bouton `OK` une fois que tout est terminé.
