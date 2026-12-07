@@ -110,7 +110,7 @@ En cliquant sur le bouton `Voir le patient` ici, vous accéderez à l'écran qui
 
 Pour modifier un patient, cliquez sur le nom du patient dans la liste des patients.
 
-S'il y a plus de données dans votre vue Patient, c'est probablement parce que les Programmes Patient sont configurés. Vous pouvez en savoir plus dans la documentation [Programmes Patient](/docs/programs/program-module).
+S'il y a plus de données dans votre vue Patient, c'est probablement parce que les Programmes Patient sont configurés. Vous pouvez en savoir plus dans la documentation [Programmes Patient](/docs/programs/patient-programs/).
 
 ## Assurance
 
