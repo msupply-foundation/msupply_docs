@@ -97,7 +97,7 @@ You can only delete Supplier Returns if they have not been <code>SHIPPED</code>.
 
 ### Create from Inbound Shipment
 
-Often, you will be returning goods that you received via an Inbound Shipment. In this case, you can [create a Supplier Return from the Inbound Shipment](../inbound-shipments/#returning-stock-from-an-inbound-shipment) itself.
+Often, you will be returning goods that you received via an Inbound Shipment. In this case, you can [create a Supplier Return from the Inbound Shipment](/docs/replenishment/inbound-shipments/inbound-shipments/#returning-stock-from-an-inbound-shipment) itself.
 
 ### Create manually
 

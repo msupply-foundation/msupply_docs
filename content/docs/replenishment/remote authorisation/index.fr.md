@@ -49,15 +49,15 @@ De plus, vous devrez avoir les dépôts configurés pour une utilisation normale
 ### Commandes Internes
 
 Suivez le processus de création d'une Commande Interne basée sur un programme.
-Si vous avez correctement configuré les préférences du dépôt, vous verrez une colonne supplémentaire dans la vue liste des Commandes Internes, indiquant le statut d'approbation de la commande nouvellement créée :
+Si vous avez correctement configuré les préférences du dépôt, vous verrez une colonne supplémentaire `Statut de l'autorisation` dans la vue liste des Commandes Internes, indiquant le statut d'approbation de la commande nouvellement créée :
 
-![Liste des Commandes Internes](images/authorisation-internal-order-list.png)
+![Liste des Commandes Internes](images-fr/authorisation-internal-order-list.png)
 
-De plus, lors de la consultation des détails de la Commande Interne, vous verrez deux nouvelles colonnes et le statut d'approbation de la commande :
+De plus, lors de la consultation des détails de la Commande Interne, vous verrez deux nouvelles colonnes, `Quantité Autorisée (cond.)` et `Commentaire (Autorisation)`. Le statut d'approbation de la commande est indiqué par `Statut de l'autorisation` dans la section `Info commande` du panneau latéral (cliquez sur `Plus` pour l'ouvrir). Ces informations s'affichent dès que le statut d'autorisation de la commande n'est plus `N/A` :
 
-![Liste des Commandes Internes](images/authorisation-internal-order-detail.png)
+![Liste des Commandes Internes](images-fr/authorisation-internal-order-detail.png)
 
-La **Quantité approuvée** est la quantité approuvée par l'approbateur. Elle peut différer de la quantité demandée. Si c'est le cas, l'approbateur a la possibilité de saisir un commentaire explicatif, qui est affiché dans la colonne **Commentaire d'approbation**.
+La colonne **Quantité Autorisée (cond.)** indique la quantité approuvée par l'approbateur. Elle peut différer de la quantité demandée. Si c'est le cas, l'approbateur a la possibilité de saisir un commentaire explicatif, qui est affiché dans la colonne **Commentaire (Autorisation)**.
 
 ### Autorisation
 
@@ -65,21 +65,23 @@ Le processus d'autorisation est détaillé dans la [documentation du serveur cen
 
 ### Réquisitions
 
-Dans le dépôt fournisseur, vous verrez également quelques changements. La liste des Réquisitions a une colonne supplémentaire :
+Dans le dépôt fournisseur, vous verrez également quelques changements. La liste des Réquisitions a une colonne supplémentaire `Statut de l'autorisation` :
 
-![Liste des Réquisitions](images/authorisation-requisition-list.png)
+![Liste des Réquisitions](images-fr/authorisation-requisition-list.png)
 
-Et lors de la consultation des détails, vous pouvez voir le statut d'approbation et les nouvelles colonnes, comme dans la Commande Interne. Lorsque la Réquisition est en état d'approbation `En attente`, vous ne pouvez pas non plus confirmer la finalisation ni créer une expédition :
+Et lors de la consultation des détails, vous pouvez voir le statut d'approbation dans le champ `Statut de l'autorisation` en haut de la page, ainsi que les nouvelles colonnes `Unités approuvées` et `Commentaire (Autorisation)`. Lorsque la Réquisition est en état d'approbation `En attente`, les boutons `Distribution autorisée`, `Ajouter un article` et `Créer une livraison` sont désactivés :
 
-![Liste des Réquisitions](images/authorisation-requisition-detail-pending.png)
+![Liste des Réquisitions](images-fr/authorisation-requisition-detail-pending.png)
 
-Une fois approuvée par le processus d'autorisation à distance, le statut est mis à jour et vous pouvez modifier la réquisition :
+Une fois approuvée par le processus d'autorisation à distance, le statut passe à `Approuvé` et vous pouvez modifier la réquisition. Les boutons `Distribution autorisée` et `Créer une livraison` sont désormais disponibles :
 
-![Liste des Réquisitions](images/authorisation-requisition-detail-approved.png)
+![Liste des Réquisitions](images-fr/authorisation-requisition-detail-approved.png)
 
 Le statut d'autorisation peut avoir plusieurs valeurs différentes :
 
 - **Aucun** : la Réquisition n'a pas besoin d'autorisation et n'est pas soumise au système d'autorisation à distance. C'est le cas pour les Réquisitions qui ne concernent pas un programme. Toutes les Réquisitions avec ce statut peuvent être modifiées normalement.
 - **En attente** : la Réquisition attend l'autorisation d'une ou plusieurs de ses lignes. Une Réquisition avec ce statut ne peut pas être modifiée et vous ne pouvez pas créer d'Expéditions Sortantes à partir de celle-ci.
-- **Autorisée** : toutes les lignes en attente d'autorisation ont été autorisées (avec ou sans ajustements). Les commentaires et la quantité à fournir peuvent être modifiés, et des Expéditions Sortantes peuvent être créées à partir des Réquisitions autorisées.
+- **Approuvé** : toutes les lignes en attente d'autorisation ont été autorisées (avec ou sans ajustements). Les commentaires et la quantité à fournir peuvent être modifiés, et des Expéditions Sortantes peuvent être créées à partir des Réquisitions approuvées.
 - **Refusée** : l'approbateur a examiné la Réquisition et toutes les lignes ont été refusées. Comme pour le statut En attente, une Réquisition avec ce statut ne peut pas être modifiée et vous ne pouvez pas créer d'Expéditions Sortantes à partir de celle-ci.
+
+Vous pouvez également voir les statuts **Approuvé automatiquement**, **Approuvé par un tiers** et **Rejeté par un tiers**. Une Réquisition avec le statut `Rejeté par un tiers` ne peut pas être modifiée, comme une Réquisition `Refusée`. Les Réquisitions avec le statut `Approuvé automatiquement` ou `Approuvé par un tiers` peuvent être modifiées.
