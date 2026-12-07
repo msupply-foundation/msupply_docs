@@ -99,7 +99,7 @@ Here's the list of preferences which are currently in use:
 | Keep requisition lines with zero requested quantity on finalise                 | [Requisitions](/docs/distribution/requisitions/)                                                         |
 | Monthly consumption look back period                                            | Used for some [Reports](/docs/getting-started/reports/)                                                  |
 | Months lead time                                                                | Used for some [Reports](/docs/getting-started/reports/)                                                  |
-| Open mSupply: Uses program module                                               | If using [Patient Programs](/docs/programs/program-module/)                                              |
+| Open mSupply: Uses program module                                               | If using [Patient Programs](/docs/programs/patient-programs/)                                              |
 | Set pack to one for all visible items in this store                             | Will enable the 'pack to one' feature when receiving stock                                               |
 | Show extra fields in requisition                                                | Displays additional fields for internal orders and requisitions                                          |
 | Stocktake frequency                                                             | Used for some [Reports](/docs/getting-started/reports/)                                                  |

@@ -21,7 +21,7 @@ For GAPS functionality, you will only need to configure a new Master List, and m
 
 ![OG immunisation program](images/og_immunisation_program.png)
 
-For Immunization [Patient Programs](/docs/programs/program-module), contact your administrator to get set up.
+For Immunization [Patient Programs](/docs/programs/patient-programs/), contact your administrator to get set up.
 
 Once the base Immunization Program is created, it can be further configured in the [Open mSupply Central Server](/docs/getting-started/central-server). See the <a href="#permissions-restrictions">Permissions & Restrictions</a> section for more details.
 
@@ -39,8 +39,10 @@ The list of Immunization Programs is divided into 2 columns:
 
 | Column              | Description                                                      |
 | :------------------ | :--------------------------------------------------------------- |
-| **Program Name**    | The name of the Immunization Program                             |
-| **Vaccine Courses** | The Vaccine Courses that are a part of that Immunization Program |
+| **Program name**    | The name of the Immunization Program                             |
+| **Vaccine courses** | The Vaccine Courses that are a part of that Immunization Program |
+
+To find a program by name, click `Add filter` and choose `Program name`.
 
 ## Viewing Immunization Program Details
 
@@ -48,7 +50,7 @@ To view an Immunization Program in more detail, click on it. This will take you 
 
 ![immunizations: detail](images/immunizations_detail.png)
 
-You can use the `Close` button in the bottom right to close the detail view, and go back to the list of Immunization Programs.
+To go back to the list of Immunization Programs, click `Immunizations` in the breadcrumb at the top of the page.
 
 ### Vaccine Courses
 
@@ -59,34 +61,44 @@ The list of Vaccine Courses is divided into 3 columns:
 | Column                 | Description                                           |
 | :--------------------- | :---------------------------------------------------- |
 | **Name**               | The name of the Vaccine Course                        |
-| **Target Demographic** | The demographic to receive the vaccine Vaccine Course |
+| **Target demographic** | The demographic to receive the Vaccine Course         |
 | **Doses**              | The number of doses included in the course            |
 
 ### Adding a new Vaccine Course
 
-To add a new Vaccine Course, click the `Add vaccine course` button in the top right.
+To add a new Vaccine Course, click the `New vaccine course` button in the top right.
 
 ![vaccine course: add button](images/vaccine_course_add_button.png)
 
-This will open a new window, where you can enter the details of the new Vaccine Course, e.g. Vaccine course name, wastage rate, dose schedule.
+This will open the `Create vaccine course` window, where you can enter the details of the new Vaccine Course. The window has two tabs: `Course details` and `Rates per store`.
 
 ![vaccine course: create modal](images/vaccine_course_add.png)
+
+On the `Course details` tab, the fields are grouped into sections:
+
+- **Course**: the `Vaccine course name` and the `Vaccine items`. Both are required.
+- **Forecasting**: the `Target demographic`, `Coverage rate`, `Wastage rate`, `Average doses per person per year` and `Include in GAPS calculations`. The coverage and wastage rates are required.
+- **Dose schedule**: the `Can skip dose` checkbox and the table of doses (see [Doses](#doses) below).
+
+`Average doses per person per year` is the average number of doses a person in the target demographic receives in a year, used to forecast how much to order. Leave it blank to count every dose in the course each year, which suits a group that is new every year, such as births.
 
 #### Per-store rates
 
 By default, coverage and wastage rates apply to a vaccine course across every store that administers it. If your stores have different rates, though, you can override the defaults on a per-store basis.
 
-To get started, click the **Configure per store** button:
+To get started, click the `Rates per store` tab at the top of the vaccine course window:
 
 ![vaccine course: configure per-store button](images/vaccine_course_configure_per_store_button.png)
 
-This opens a table where you can set a coverage and wastage rate for each store. Any store you leave blank will fall back to the global rate defined on the vaccine course itself.
+This shows a table where you can set a wastage and coverage rate for each store. Type in the `Filter by store name` field to find a store. Any store you leave blank will fall back to the global rate defined on the vaccine course itself.
 
 ![vaccine course: per-store rates table](images/vaccine_course_configure_per_store_table.png)
 
+The rates are saved with the rest of the vaccine course when you click `Save`.
+
 #### Doses
 
-To add doses to the Vaccine Course, click the `(+) Dose` button. This will add a new row to the `dose schedule` table, where the details of the dose can be entered, including when the dose can administered.
+To add doses to the Vaccine Course, click the `(+) Dose` button. This will add a new row to the `Dose schedule` table, where the details of the dose can be entered, including when the dose can administered.
 
 ![vaccine course: dose edit table](images/vaccine_course_dose_edit.png)
 
@@ -95,7 +107,7 @@ The Dose Schedule table is divided into 7 columns:
 | Column                  | Description                                                                                                              |
 | :---------------------- | :----------------------------------------------------------------------------------------------------------------------- |
 | **Dose #**              | The number of the dose in the schedule                                                                                   |
-| **Label**               | The label of the dose, to appear in the [Vaccination Card](/docs/programs/program-module#vaccination-cards)              |
+| **Label**               | The label of the dose, to appear in the [Vaccination Card](/docs/programs/patient-programs/#vaccination-cards)              |
 | **From age**            | Minimum recommended age to receive the dose (in years and months)                                                        |
 | **To age**              | Maximum recommended age to receive the dose (in years and months)                                                        |
 | **Custom age label**    | Custom age label to be displayed in the Vaccination Card. If not defined, the default is the `From age` (e.g. `6 years`) |
@@ -106,7 +118,7 @@ The Dose Schedule table is divided into 7 columns:
   If custom age labels are used, ensure that label is the same across all doses in the Immunization Program with the same <code>From age</code>. For example, if you want to replace "0 months" with "Birth", all doses across all Vaccine Courses with a <code>From age</code> of 0 months will need the custom age label of "Birth". This ensures correct grouping of doses in the Vaccination Card.
 </div>
 
-Once you are happy with the Vaccine Course details, click OK to save the new Vaccine Course.
+Once you are happy with the Vaccine Course details, click `Save` to save the new Vaccine Course.
 
 Click `Cancel` at any time to close the window and discard your changes.
 
@@ -114,7 +126,7 @@ Click `Cancel` at any time to close the window and discard your changes.
 
 ### Editing a Vaccine Course
 
-To view or edit the details of a Vaccine Course, click on the row in the list. This will re-open the editing window, for you to view or change any details.
+To view or edit the details of a Vaccine Course, click on the row in the list. This will open the `Edit vaccine course details` window, for you to view or change any details. The `Save` button is available once you have made a change.
 
 ![vaccine course: edit modal](images/vaccine_course_detail.png)
 
@@ -122,7 +134,7 @@ To view or edit the details of a Vaccine Course, click on the row in the list. T
 
 For some vaccine courses, every dose matters and the order they're given in is important.
 
-In practice, though, that isn't always possible. For example: if a patient misses their birth dose (bOPV0), they shouldn't have to catch up on it later - they can simply move on to the next dose (bOPV1) at their next visit. To allow this kind of flexibility for a vaccine course, tick the `Can skip dose` checkbox.
+In practice, though, that isn't always possible. For example: if a patient misses their birth dose (bOPV0), they shouldn't have to catch up on it later - they can simply move on to the next dose (bOPV1) at their next visit. To allow this kind of flexibility for a vaccine course, tick the `Can skip dose` checkbox above the `Dose schedule` table.
 
 Here's how dose skipping works:
 
@@ -134,17 +146,17 @@ Here's how dose skipping works:
 
 You can delete Vaccine Course from the list.
 
-Select the Vaccine Course that you wish to delete by checking the box on the right end of the list. You can select more than one Vaccine Course to be deleted at once. You can even select them all using the master checkbox in the table header.
+Select the Vaccine Course that you wish to delete by checking the box at the left end of the row. You can select more than one Vaccine Course to be deleted at once. You can even select them all using the master checkbox in the table header.
 
 ![vaccine courses: select to delete](images/master-checkbox-immunisations.png)
 
-The `Actions` footer will display at the bottom of the screen when an immunization line is selected. It will display the number of immunization lines selected and the actions which can be taken. Click `Delete`.
+A footer will display at the bottom of the screen when a Vaccine Course is selected. It shows the number of Vaccine Courses selected (for example `3 Selected`), a `Delete` button and a `Clear selection` button. Click `Delete`.
 
-You will be asked to confirm that you wish to delete the selected Vaccine Courses. Press `Cancel` to prevent deleting, or `Ok` to confirm.
+You will be asked to confirm that you wish to delete the selected Vaccine Courses. Press `Cancel` to prevent deleting, or `OK` to confirm.
 
 ![vaccine courses: confirm delete](images/vaccine_courses_confirm_delete.png)
 
-A notification in the bottom left corner will confirm how many courses were deleted.
+The window closes and the list of Vaccine Courses refreshes. A Vaccine Course that is in use cannot be deleted: if any of the selected courses can't be deleted, a `Can't do that!` message tells you so.
 
 ## Permissions & Restrictions
 

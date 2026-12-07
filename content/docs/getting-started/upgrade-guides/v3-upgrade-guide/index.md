@@ -26,7 +26,7 @@ Once you click `Initialise`, the records begin syncing across. You can follow th
 
 ![central initialisation in progress](images/central-init-tabs.png)
 
-When initialisation has finished, you can log in and start using the app. However, before you can set up any new v3 remote sites, all of the stores for each of those sites (as defined in legacy mSupply) must have synced across to the Open mSupply central server. Follow the legacy mSupply documentation to do this. You can speed things up by setting a short sync interval in the sync settings of the Open mSupply central server.
+When initialisation has finished, you can log in and start using the app. However, before you can set up any new v3 remote sites, all of the stores for each of those sites (as defined in legacy mSupply) must have synced across to the Open mSupply central server. Follow the legacy mSupply documentation to do this. You can speed things up by setting a short sync interval on the Open mSupply central server: go to `Settings` > `Synchronisation`, enter a small number in `Interval (seconds)` and click `Save`.
 
 ![central sync interval](images/central-sync-interval.png)
 
@@ -56,7 +56,7 @@ This is the simplest of the steps. Upgrade the remote site to v3 as you would fo
 
 If the Open mSupply central server has already received all of the stores for this remote site from legacy mSupply, the remote site switches over to sync v7 the next time it syncs. This happens automatically and you are unlikely to notice it unless you trigger a sync manually. If the central server is not ready yet, the switch to sync v7 fails. This is nothing to worry about: the remote site keeps trying on each sync until the central server has the stores it needs.
 
-Once the switch to sync v7 has completed, you will see that the sync modal and the sync settings have changed, as shown below. From this point on, the remote site no longer communicates with legacy mSupply directly. It only communicates with the Open mSupply central server.
+Once the switch to sync v7 has completed, you will see that the sync window (opened from the sync status in the footer) and the sync settings (`Settings` > `Synchronisation`) have changed, as shown below. From this point on, the remote site no longer communicates with legacy mSupply directly. It only communicates with the Open mSupply central server.
 
 ![remote upgrade sync modal](images/remote-upgrade-sync-modal.png)
 
@@ -66,15 +66,15 @@ Once the switch to sync v7 has completed, you will see that the sync modal and t
 
 When initialising a remote site locally from customer data, you would usually clear the site's hardware ID in legacy mSupply. Once a site's stores have started syncing to the Open mSupply central server (as described above), legacy mSupply no longer lets you clear the hardware ID. From now on, the Open mSupply central server is responsible for hardware ID checks.
 
-To reset a hardware ID, open the page shown below on the Open mSupply central server and click the site whose hardware ID you want to reset.
+To reset a hardware ID, open `Manage` > `Sites` on the Open mSupply central server, as shown below, and click the site whose hardware ID you want to reset.
 
 ![site management sites list](images/site-management-sites-list.png)
 
-Then click the `Clear Hardware ID` button in the modal, as shown below.
+This opens the `Edit site` window. Click the `Clear Hardware ID` button, as shown below, and click `OK` to confirm. The hardware ID is cleared straight away, and clicking `Cancel` afterwards doesn't undo it.
 
 ![clear hardware id modal](images/clear-hardware-id-modal.png)
 
-You will also notice a `Clear Sync Token` button. Sync tokens are new in sync v7: every remote site that syncs to the Open mSupply central server using sync v7 needs a token. The central server issues the token automatically when the site is initialised or first switches over to sync v7. The only time you need to clear it is when reinitialising a site.
+You will also notice a `Clear Sync Token` button, which also asks you to confirm and applies straight away. Sync tokens are new in sync v7: every remote site that syncs to the Open mSupply central server using sync v7 needs a token. The central server issues the token automatically when the site is initialised or first switches over to sync v7. The only time you need to clear it is when reinitialising a site.
 
 Testers and developers who need to bypass the hardware ID and token checks can use the setting described in the [Sync settings](#sync) section.
 
