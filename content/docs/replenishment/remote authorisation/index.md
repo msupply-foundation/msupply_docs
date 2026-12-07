@@ -49,15 +49,15 @@ In addition, you'll need to have the stores configured for normal usage in Open 
 ### Internal Orders
 
 Follow the process of creating a program based Internal Order.
-If you have the store preferences configured correctly, you will see an additional column in the list view of Internal Orders, which shows the approval status of the newly created order:
+If you have the store preferences configured correctly, you will see an additional `Auth status` column in the list view of Internal Orders, which shows the approval status of the newly created order:
 
 ![Internal Order list](images/authorisation-internal-order-list.png)
 
-In addition, when viewing the details of the Internal Order, you'll see two new columns and the approval status of the order:
+In addition, when viewing the details of the Internal Order, you'll see two new columns, `Approved packs` and `Approval comment`. The approval status of the order is shown as `Auth status` in the `Order info` section of the side panel (click `More` to open it). These are shown once the order has an auth status other than `None`:
 
 ![Internal Order list](images/authorisation-internal-order-detail.png)
 
-The **Approved Quantity** is the quantity approved by the authoriser. This may be different to the requested quantity. If so, the authoriser has the option of entering an explanatory comment, which is shown in the **Approval Comment** column.
+The **Approved packs** column shows the quantity approved by the authoriser. This may be different to the requested quantity. If so, the authoriser has the option of entering an explanatory comment, which is shown in the **Approval comment** column.
 
 ### Authorisation
 
@@ -65,15 +65,15 @@ The authorisation process is detailed in the [central server documentation](http
 
 ### Requisitions
 
-In the supplying store, you'll see a few changes too. The Requisition list has gained an additional column:
+In the supplying store, you'll see a few changes too. The Requisition list has gained an additional `Auth status` column:
 
 ![Requisition list](images/authorisation-requisition-list.png)
 
-And when viewing details, you can see the approval status and new columns, just as in the Internal Order. When the Requisition is in the `Pending` approval state, you also cannot confirm finalised or create a shipment:
+And when viewing details, you can see the approval status in the `Auth status` field at the top of the page, and the new columns `Approved units` and `Approval comment`. When the Requisition is in the `Pending` approval state, the `Supply approved`, `Add item` and `Create shipment` buttons are disabled:
 
 ![Requisition list](images/authorisation-requisition-detail-pending.png)
 
-Once approved by the remote authorisation process though, the status is updated, and you can edit the requisition:
+Once approved by the remote authorisation process though, the status is updated to `Approved`, and you can edit the requisition. The `Supply approved` and `Create shipment` buttons are now available:
 
 ![Requisition list](images/authorisation-requisition-detail-approved.png)
 
@@ -81,5 +81,7 @@ The authorisation status can have a few different values:
 
 - **None**: the Requisition does not need authorisation and is not subject to the remote authorisation system. This is true for Requisitions which are not for a program. All Requisitions with this status can be edited normally.
 - **Pending**: the Requisition is awaiting authorisation of one or more of its lines. A Requisition with this status cannot be edited and you cannot create Outbound Shipments from it.
-- **Authorised**: all lines that were waiting for authorisation have been authorised (with or without adjustments). The comments and quantity to supply can be edited and Outbound Shipments can be created from Requisitions that are authorised.
+- **Approved**: all lines that were waiting for authorisation have been authorised (with or without adjustments). The comments and quantity to supply can be edited and Outbound Shipments can be created from Requisitions that are approved.
 - **Denied**: the authoriser has reviewed the Requisition and the lines have all been denied. Like the Pending status, a Requisition with this status cannot be edited and you cannot create Outbound Shipments from it.
+
+You may also see the statuses **Auto approved**, **Approved by another** and **Denied by another**. A Requisition with the status `Denied by another` cannot be edited, like one that is `Denied`. Requisitions with the status `Auto approved` or `Approved by another` can be edited.
