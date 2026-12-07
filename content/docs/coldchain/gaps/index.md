@@ -51,12 +51,12 @@ To determine an accurate `CCE functioning capacity` it is necessary to obtain re
 ![Equipment list with the Functional status filter showing options such as Functioning, Functioning but needs attention and Not Functioning](images/cce_functional_status.png)
 This data can be obtained in two ways:
 
-1. Manually - each facility user submits a [functional status report](/docs/coldchain/equipment/#update-status) for each of their CCE
+1. Manually - each facility user submits a [functional status report](/docs/coldchain/equipment/equipment/#update-status) for each of their CCE
 2. Automatically - each CCE directly reports its own functional status (\*_future feature_)
 
 As of version 2.7, only the manual option is available.
 
-Therefore, to obtain an accurate `CCE functioning capacity` it is **vitally important to implement a robust SOP** for facilities so that they regularly report the functional status of their CCE by submitting a [functional status report](/docs/coldchain/equipment/#update-status) (for example, on a weekly basis)
+Therefore, to obtain an accurate `CCE functioning capacity` it is **vitally important to implement a robust SOP** for facilities so that they regularly report the functional status of their CCE by submitting a [functional status report](/docs/coldchain/equipment/equipment/#update-status) (for example, on a weekly basis)
 
 ### 3. Reviewing aggregated CCE data
 

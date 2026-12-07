@@ -78,7 +78,7 @@ Un exemple de modèle (au format CSV) est disponible au téléchargement ici :
 
 Les données devront être converties dans le format du modèle CSV fourni afin qu'Open mSupply puisse traiter et charger ces données.
 
-Un fichier CSV peut être téléchargé une fois qu'il a été créé dans le format exemple.
+Un fichier CSV peut être importé une fois qu'il a été créé dans le format exemple.
 
 #### Exporter
 

@@ -257,7 +257,7 @@ External Inbound Shipments support an optional line-level authorisation workflow
 
 ### Enabling Line Authorisation
 
-Line authorisation is controlled by the store preference **External inbound shipment lines must be authorised**. This can be enabled in [Manage > Stores](/docs/manage/facilities/#editing-store-preferences).
+Line authorisation is controlled by the store preference **External inbound shipment lines must be authorised**. This can be enabled in [Manage > Stores](/docs/manage/facilities/#store-preferences).
 
 When this preference is enabled:
 

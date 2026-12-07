@@ -1,15 +1,15 @@
 +++
 title = "Clients"
-description = "Voir et Gérer les Clients"
+description = "Voir et gérer vos clients"
 date = 2022-03-19T18:20:00+00:00
 updated = 2022-03-19T18:20:00+00:00
 draft = false
-weight = 1
+weight = 21
 sort_by = "weight"
 template = "docs/page.html"
 
 [extra]
-lead = "Voir et Gérer les Clients"
+lead = "Voir et gérer vos clients"
 toc = true
 top = false
 +++
@@ -20,14 +20,14 @@ Pour le moment, vous ne pouvez voir que vos clients et leurs informations. À l'
 
 ## Voir les Clients
 
-Pour voir les clients de votre dépôt, allez dans le menu  `Distribution` ensuite `Clients`. 
+Pour voir les clients de votre dépôt, allez dans le menu `Distribution` et cliquez sur `Clients`. 
 
-![Page](images/cust_gotocust2_fr.png)
+![Page](images-fr/cust_gotocust2.png)
 
 Une liste de clients visibles dans votre dépôt vous sera présentée. 
 
 <div class="remarque">
-Vous ne pouvez voir que les clients qui sont visibles pour votre dépôt. Il peut y avoir plus de clients dans l'organisation que vous n'en voyez dans votre dépôt.  
+Vous ne pouvez voir que les clients qui sont visibles pour votre dépôt. Il peut y avoir davantage de clients dans votre organisation.  
 <br>
 <br>
 Si vous ne trouvez pas le client que vous recherchez, contactez votre administrateur. 
@@ -38,4 +38,4 @@ Si vous ne trouvez pas le client que vous recherchez, contactez votre administra
 
 Cliquez sur l'un de vos clients pour voir ses détails. Les détails, tels que l'adresse, le code de facturation, le niveau d'approvisionnement et le fait que le client soit bloqué ou non, sont en lecture seule. Cliquez sur `OK` pour fermer la fenêtre.
 
-![Name Detailed View](images/cust_detailedview_fr.png)
+![Vue détaillée du client](images-fr/cust_detailedview.png)
