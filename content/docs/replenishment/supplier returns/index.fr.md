@@ -15,7 +15,7 @@ top = false
 
 Les Retours fournisseurs peuvent être utilisés pour retourner du stock à un fournisseur.
 
-Il est important de pouvoir retourner des articles à un fournisseur sans que cela soit comptabilisé comme des articles émis à un client. Si vous émettez simplement des articles à votre fournisseur via une Expédition Sortante, ces articles seront comptés dans les « émissions » (consommation) de votre dépôt. Un Retour fournisseur est la bonne façon de retourner des articles à un fournisseur.
+Il est important de pouvoir retourner des articles à un fournisseur sans que cela soit comptabilisé comme des articles émis à un client. Si vous émettez simplement des articles à votre fournisseur via une Livraison Sortante, ces articles seront comptés dans les « émissions » (consommation) de votre dépôt. Un Retour fournisseur est la bonne façon de retourner des articles à un fournisseur.
 
 Si vous avez utilisé mSupply par le passé, vous connaissez peut-être ce concept sous le nom de **Crédit fournisseur**.
 
@@ -62,7 +62,8 @@ Depuis cet écran, vous pouvez :
 
 ### Rechercher par nom de fournisseur
 
-Vous pouvez filtrer la liste des retours par nom de fournisseur ou par statut. Cliquez sur `Ajouter un filtre` et choisissez `Nom` pour filtrer par nom de fournisseur :
+Vous pouvez filtrer la liste des retours par nom de fournisseur ou par statut. Cela peut être utile si vous cherchez un retour en particulier !
+Cliquez sur `Ajouter un filtre` et choisissez `Nom` pour filtrer par nom de fournisseur :
 
 ![Filtre des Retours fournisseurs](images-fr/or_filter.png)
 
@@ -70,15 +71,17 @@ Saisissez le nom d'un fournisseur dans le champ `Nom`. Tous les retours pour ce 
 
 ### Exporter les Retours fournisseurs
 
-La liste des Retours fournisseurs peut être exportée en fichier CSV. Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page) et le fichier sera téléchargé. La fonction d'export téléchargera tous les Retours fournisseurs, pas seulement la page actuelle, si vous avez plus de retours que la limite de la page actuelle.
+La liste des Retours fournisseurs peut être exportée en fichier CSV (valeurs séparées par des virgules). Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page)
 
 ![Bouton d'export](images-fr/export.png)
 
+et le fichier sera téléchargé. La fonction d'export téléchargera tous les Retours fournisseurs, pas seulement la page actuelle, si vous avez plus de retours que la limite de la page actuelle.
+
 ### Supprimer un Retour fournisseur
 
-Vous pouvez supprimer un retour depuis la liste.
+Vous pouvez supprimer un retour depuis la liste des Retours fournisseurs.
 
-1. Sélectionnez le retour à supprimer en cochant la case à gauche. Vous pouvez en sélectionner plusieurs, voire tous en utilisant la case principale.
+1. Sélectionnez le retour à supprimer en cochant la case à l'extrémité gauche de la liste. Vous pouvez sélectionner plusieurs retours à supprimer. Vous pouvez même tous les sélectionner à l'aide de la case principale dans l'en-tête de la liste.
 
 2. Un pied de page s'affiche en bas de l'écran lorsqu'un retour est sélectionné. Il indique le nombre de retours sélectionnés et les actions possibles. Cliquez sur `Supprimer`. `Désélectionner` désélectionne tous les retours.
 
@@ -92,9 +95,9 @@ Vous ne pouvez supprimer les Retours fournisseurs que s'ils n'ont pas été <cod
 
 ## Créer un Retour fournisseur
 
-### Créer depuis une Expédition Entrante
+### Créer depuis une Livraison Entrante
 
-Souvent, vous retournerez des articles que vous avez reçus via une Expédition Entrante. Dans ce cas, vous pouvez [créer un Retour fournisseur depuis l'Expédition Entrante](/fr/docs/replenishment/inbound-shipments/inbound-shipments/#retourner-du-stock-depuis-une-livraison-entrante) elle-même.
+Souvent, vous retournerez des articles que vous avez reçus via une Livraison Entrante. Dans ce cas, vous pouvez [créer un Retour fournisseur depuis la Livraison Entrante](/fr/docs/replenishment/inbound-shipments/inbound-shipments/#retourner-du-stock-depuis-une-livraison-entrante) elle-même.
 
 ### Créer manuellement
 
@@ -132,27 +135,39 @@ Si tout s'est bien passé, vous devriez voir le nom de votre fournisseur dans le
 
 Une fois votre Retour fournisseur créé, vous pouvez saisir une référence fournisseur dans le champ `Référence fournisseur`, s'ils en ont une (ex. _BC#1234567_).
 
-### Consulter ou modifier le panneau d'informations
+### Consulter ou modifier le panneau d'informations du Retour fournisseur
 
 Le panneau d'informations vous permet de voir ou de modifier des informations sur le Retour fournisseur. Il est divisé en plusieurs sections :
 
 - Informations supplémentaires
-- Documents liés
-- Détails de transport
+- Documents annexes
+- Détails transport
+
+Nous prévoyons d'ajouter d'autres sections à l'avenir, au fur et à mesure que Open mSupply se développera.
 
 #### Comment ouvrir et fermer le panneau d'informations ?
 
-Pour ouvrir le panneau, appuyez sur le bouton `Plus` dans le coin supérieur droit. Pour le fermer, appuyez sur le bouton `X Fermer`.
+Pour ouvrir le panneau d'informations, vous pouvez appuyer sur le bouton `Plus`, situé dans le coin supérieur droit de la vue Retour fournisseur.
+
+Vous pouvez le fermer en appuyant sur le bouton `X Fermer`, dans le coin supérieur droit du panneau d'informations.
 
 #### Informations supplémentaires
 
-Dans cette section, vous pouvez : voir qui a créé le Retour fournisseur, voir et modifier la couleur du retour, et rédiger ou modifier un commentaire.
+Dans la section **Informations supplémentaires**, vous pouvez :
 
-#### Documents liés
+- Voir qui a créé le Retour fournisseur (nom de l'utilisateur)
+- Afficher et modifier la couleur du Retour fournisseur. Pour modifier la couleur, appuyez sur le cercle coloré et sélectionnez une couleur dans la fenêtre contextuelle
+- Écrire ou modifier un commentaire
 
-Dans cette section, vous pouvez voir d'autres documents de transaction liés au Retour fournisseur. Si votre retour a été créé depuis une **Expédition Entrante**, le numéro de référence de l'Expédition Entrante apparaîtra dans cette section.
+#### Documents annexes
 
-#### Détails de transport
+Dans la section **Documents annexes**, vous pouvez voir d'autres documents de transaction liés au Retour fournisseur.
+
+Si votre Retour fournisseur a été créé depuis une **Livraison Entrante**, le numéro de référence de la Livraison Entrante apparaîtra dans cette section.
+
+À l'avenir, nous inclurons également d'autres documents tels que des documents de transport ou des bons de prélèvement.
+
+#### Détails transport
 
 Dans cette section, vous pouvez voir ou modifier un numéro de référence de transport (ex. un numéro de réservation ou de suivi).
 
@@ -163,7 +178,7 @@ Dans cette section, vous pouvez voir ou modifier un numéro de référence de tr
 
 ### Séquence de statuts du Retour fournisseur
 
-La séquence de statuts est située dans le coin inférieur gauche de l'écran.
+La séquence de statuts est située dans le coin inférieur gauche de l'écran du Retour fournisseur.
 
 Le statut actuel est mis en surbrillance en orange, les statuts passés sont affichés en noir et les statuts suivants apparaissent en gris.
 
@@ -187,7 +202,7 @@ Il y a 5 statuts pour le Retour fournisseur :
 | **Reçu**     | Votre fournisseur a reçu le retour.                                                                                                                                  |
 | **Vérifié**  | Votre fournisseur a vérifié la quantité du retour. Les articles font maintenant partie de son inventaire.                                                            |
 
-Si vous survolez la séquence de statuts, une fenêtre `Historique des statuts` apparaît avec les dates de chaque changement de statut.
+Si vous survolez la séquence de statuts, une fenêtre `Historique des statuts` apparaît. Vous pouvez y voir la date à laquelle un retour est passé d'un statut à un autre.
 
 <div class="imagetitle">
 L'historique des statuts d'un retour qui a été créé, prélevé et expédié
@@ -195,13 +210,13 @@ L'historique des statuts d'un retour qui a été créé, prélevé et expédié
 
 ![Statut sortie : survol](images-fr/is_statussequence_hover.png)
 
-### Case à cocher En attente
+### Case à cocher Bloqué
 
 Située dans le coin inférieur gauche, à gauche de la séquence de statuts.
 
 Cocher la case `Bloqué` empêche le Retour fournisseur d'être mis à jour vers le statut suivant. Une confirmation vous est demandée avant d'activer ou de désactiver le blocage. La case n'est plus affichée une fois que le retour a été <code>EXPÉDIÉ</code>.
 
-![Case à cocher En attente](../../images/holdcheckbox.png)
+![Case à cocher Bloqué](../../images/holdcheckbox.png)
 
 ### Bouton Confirmer
 
@@ -209,18 +224,20 @@ Pour revenir à la liste des Retours fournisseurs, utilisez le fil d'Ariane en h
 
 #### Bouton Confirmer
 
-Le bouton `Confirmer` met à jour le statut d'un retour. Lors de la gestion d'un Retour fournisseur, vous pouvez uniquement confirmer les statuts Prélevé et Expédié.
+Le bouton `Confirmer` met à jour le statut d'un retour. Le statut que vous pouvez confirmer dépend du statut actuel du retour et suit la séquence présentée ci-dessous.
+
+Lors de la gestion d'un Retour fournisseur, vous pouvez uniquement confirmer les statuts Prélevé et Expédié.
 
 | Confirmer...           | Statut actuel | Statut suivant |
 | :--------------------- | :------------ | :------------- |
 | **Confirmer Prélevé**  | Nouveau       | Prélevé        |
 | **Confirmer Expédié**  | Prélevé       | Expédié        |
 
-Vous n'avez pas à suivre la séquence dans l'ordre. Vous pouvez choisir de passer directement à `Expédié` en sautant `Prélevé` par exemple.
+Vous n'êtes pas obligé de faire passer un retour au statut suivant de la séquence. Vous pouvez choisir de passer directement à `Expédié` en sautant `Prélevé` par exemple.
 
 Si le retour est bloqué, le bouton affiche `Lever la suspension et confirmer` suivi du statut.
 
-Appuyez sur la flèche vers le bas du bouton `Confirmer` et sélectionnez le statut vers lequel vous voulez mettre à jour le retour. Seuls les statuts vers lesquels le retour peut encore passer sont listés.
+Comme illustré ci-dessous, appuyez sur la flèche vers le bas du bouton `Confirmer` et sélectionnez le statut vers lequel vous voulez mettre à jour le retour. Seuls les statuts vers lesquels le retour peut encore passer sont listés.
 
 ![Sauter un statut](images-fr/or_confirm_skip_status.png)
 
@@ -232,7 +249,11 @@ Appuyez sur le bouton `Ajouter un article` (coin supérieur droit).
 
 ### Sélectionner un article
 
-Une nouvelle fenêtre s'ouvre, avec un champ de recherche d'article en haut (`Entrer le code ou le nom de l'article`). Vous pouvez rechercher un article par la liste, par nom ou par code.
+Une nouvelle fenêtre s'ouvre, avec un champ de recherche d'article en haut (`Entrer le code ou le nom de l'article`). Vous pouvez rechercher un article :
+
+- en parcourant la liste des articles disponibles
+- ou en tapant tout ou partie du nom de l'article
+- ou en tapant tout ou partie d'un code d'article
 
 Une fois votre article mis en surbrillance, appuyez sur son nom ou sur `Entrée`. La fenêtre affiche également le fournisseur (`Retour à`) et la `Référence fournisseur`.
 
@@ -242,16 +263,16 @@ Une fois votre article mis en surbrillance, appuyez sur son nom ou sur `Entrée`
 
 À l'étape `Sélectionner la quantité`, vous voyez la liste des numéros de lot que vous avez en stock pour cet article :
 
-- **Lot** : numéro de lot
+- **Lot** : numéro de lot. C'est une désignation donnée aux produits fabriqués lors d'un même cycle de fabrication.
 - **Date d'expiration** : date d'expiration du lot (format : JJ/MM/AAAA)
 - **Unité** : l'unité de l'article
 - **Unités / Cond.** : nombre d'unités par paquet
-- **Cond. utilisables** : nombre de paquets disponibles pour le retour (non déjà alloués à d'autres expéditions ou retours)
+- **Cond. utilisables** : nombre de paquets disponibles (non déjà alloués à d'autres expéditions ou retours)
 - **Bloqué** : indique si la ligne de stock est bloquée
 - **Cond. à retourner** : nombre de paquets à retourner
 
 <div class="note">
-Les lignes de stock <b>en attente</b> seront affichées dans la liste mais sont désactivées et ne peuvent pas être sélectionnées pour un retour.
+Les lignes de stock <b>bloquées</b> seront affichées dans la liste mais sont désactivées et ne peuvent pas être sélectionnées pour un retour.
 </div>
 
 ![Liste des numéros de lot disponibles](images-fr/or_additem_listofbatches.png)
@@ -268,9 +289,11 @@ Dans l'exemple ci-dessous, nous retournons les 9 paquets du premier lot de la li
 
 #### Avertissements
 
-Si vous oubliez de saisir une quantité à retourner et cliquez sur `Étape suivante`, vous verrez ce message d'avertissement en bas de la fenêtre. Vous devrez ajouter une quantité à retourner pour au moins un lot.
+Vous pouvez voir un ou plusieurs messages d'avertissement sur cet écran :
 
 ![Avertissement de quantité de retour !](images-fr/or_addquantities_warning.png)
+
+Si vous oubliez de saisir une quantité à retourner pour l'un des lots et cliquez sur `Étape suivante`, vous verrez ce message d'avertissement en bas de la fenêtre. Vous devrez ajouter une quantité à retourner pour au moins un lot. Vous pouvez cliquer sur `Annuler` si vous ne souhaitez plus retourner ce stock.
 
 ### Sélectionner une raison
 
@@ -307,7 +330,7 @@ Vous pouvez modifier une ligne de retour si le retour a un statut inférieur à 
 
 Si vous définissez la quantité à retourner à `0`, cette ligne sera supprimée du retour.
 
-Si vous définissez toutes les quantités à `0` et cliquez sur `Étape suivante`, vous verrez un message d'avertissement vous informant qu'aucune quantité de retour n'a été fournie. En cliquant à nouveau sur `Étape suivante`, la fenêtre se fermera et toutes les lignes pour cet article seront supprimées.
+Si vous définissez toutes les quantités à `0` et cliquez sur `Étape suivante`, vous verrez ce message d'avertissement. Il vous informe qu'aucune quantité de retour n'a été fournie ; vous pouvez alors cliquer à nouveau sur `Étape suivante` pour confirmer, auquel cas la fenêtre se fermera et toutes les lignes pour cet article seront supprimées.
 
 ![Avertissement : aucune quantité !](images-fr/or_edit_noquantities.png)
 
@@ -322,14 +345,14 @@ Lors de la modification d'une ligne de retour, vous ne pouvez pas changer l'arti
 3. Cliquez sur le bouton `Supprimer` qui apparaît en bas de la page. `Désélectionner` désélectionne toutes les lignes.
 
 <div class="tip">
-Vous pouvez supprimer plusieurs lignes à la fois. Vérifiez bien la sélection avant de procéder à la suppression.
+Vous pouvez supprimer plusieurs lignes à la fois. Vérifiez bien ce qui est sélectionné avant d'effectuer l'action Supprimer.
 </div>
 
 ## Traiter un Retour fournisseur
 
 ### Confirmer le prélèvement du Retour fournisseur
 
-Le prélèvement désigne le processus consistant à récupérer les articles individuels dans un entrepôt ou une pharmacie.
+Le prélèvement désigne le processus consistant à récupérer les articles individuels dans un site de distribution (généralement un entrepôt ou une pharmacie).
 
 Une fois le retour créé, l'étape suivante est d'aller chercher les articles pour préparer le retour effectif. Pour faciliter cela, vous pouvez générer un document de **bon de prélèvement** indiquant :
 
@@ -350,11 +373,11 @@ Une fois le prélèvement confirmé :
 - Vous êtes invité à confirmer l'expédition via le bouton `Confirmer Expédié`
 - Si votre fournisseur utilise également mSupply, un **Retour client** a été généré et est maintenant visible pour votre fournisseur
 
-À ce stade, vous pouvez encore modifier les lignes de retour. Cependant, si le prélèvement a été confirmé, assurez-vous d'informer votre entrepôt de tout changement.
+À ce stade, vous pouvez encore modifier les lignes de retour, ajouter des articles ou supprimer des lignes existantes. Cependant, si le prélèvement a été confirmé, veillez à informer votre site de distribution de tout changement, afin qu'il puisse s'assurer que le retour est toujours correct.
 
 ### Confirmer l'expédition du Retour fournisseur
 
-La dernière étape pour retourner du stock est de confirmer que le stock a été expédié.
+La dernière étape pour retourner du stock avec un Retour fournisseur est de confirmer que le stock a été expédié.
 
 Pour confirmer qu'un Retour fournisseur a été expédié, appuyez sur le bouton `Confirmer Expédié`.
 
@@ -376,7 +399,9 @@ Si votre fournisseur utilise également mSupply, vous pourrez voir quand il reç
 
 Lors de la consultation d'un retour spécifique, chaque lot du retour est listé sur sa propre ligne.
 
-Si vous n'avez pas assez d'espace sur votre écran, vous pouvez masquer certaines colonnes en cliquant sur le bouton `Modifier les colonnes` (une icône) en haut à droite du tableau. Cela donne une liste des colonnes disponibles : cliquez sur l'icône en forme d'œil d'une colonne pour l'afficher ou la masquer. Vous pouvez également déplacer et épingler des colonnes, et utiliser `Afficher tout`, `Cacher tout` ou `Réinitialiser l'ordre`. Les options choisies sont enregistrées pour le navigateur actuel, de sorte que la prochaine fois que vous afficherez un Retour fournisseur, vous ne verrez que les colonnes sélectionnées.
+Si vous n'avez pas assez d'espace sur votre écran, ou si certaines des colonnes affichées ne vous intéressent pas, vous pouvez choisir de masquer des colonnes dans cette vue.
+
+Cliquez sur le bouton `Modifier les colonnes` (une icône) qui se trouve en haut à droite du tableau. Cela donne une liste des colonnes disponibles : cliquez sur l'icône en forme d'œil d'une colonne pour l'afficher ou la masquer. Vous pouvez également déplacer et épingler des colonnes, et utiliser `Afficher tout`, `Cacher tout` ou `Réinitialiser l'ordre`. Les options choisies sont enregistrées pour le navigateur actuel, de sorte que la prochaine fois que vous afficherez un Retour fournisseur, vous ne verrez que les colonnes sélectionnées.
 
 <div class="imagetitle">
 Dans l'exemple ci-dessous, nous masquons les colonnes de tarification (`Coût / Cond.` et `Coût d'achat total`).

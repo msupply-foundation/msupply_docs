@@ -76,17 +76,19 @@ La liste des Commandes d'Achat est divisée en les colonnes suivantes :
 
 ### Filtrer les Commandes d'Achat
 
-Vous pouvez filtrer la liste des Commandes d'Achat par fournisseur, numéro, statut, date de confirmation, date de livraison demandée et date d'envoi.
+Vous pouvez filtrer la liste des Commandes d'Achat par fournisseur, numéro, statut, date de confirmation, date de livraison demandée et date d'envoi. C'est pratique si vous cherchez une commande en particulier !
 
-Le filtre `Fournisseur` est toujours affiché dans la barre de filtres. Pour ajouter un autre filtre, cliquez sur `Ajouter un filtre` et choisissez-le dans la liste. Pour supprimer tous les filtres, cliquez sur `Réinitialiser`.
+Le filtre `Fournisseur` est toujours affiché dans la barre de filtres. Pour ajouter un autre filtre, cliquez sur `Ajouter un filtre` et choisissez-le dans la liste.
 
 ![Filtre des Commandes d'Achat](images-fr/po_filter.png)
+
+Par exemple, pour filtrer par nom de fournisseur, commencez à saisir tout ou partie du nom d'un fournisseur dans le champ `Fournisseur`. Toutes les Commandes d'Achat de ce fournisseur apparaîtront dans la liste. Pour supprimer tous les filtres, cliquez sur `Réinitialiser`.
 
 ![Résultats filtrés](images-fr/po_filtered.png)
 
 ### Exporter les Commandes d'Achat
 
-La liste des Commandes d'Achat peut être exportée en fichier CSV. Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page). La flèche à côté du bouton vous permet d'exporter vers Excel à la place.
+La liste des Commandes d'Achat peut être exportée en fichier CSV (valeurs séparées par des virgules). Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page) et le fichier sera téléchargé. La flèche à côté du bouton vous permet d'exporter vers Excel à la place.
 
 ![Bouton d'export](images-fr/po_export.png)
 
@@ -94,7 +96,7 @@ La fonction d'export téléchargera toutes les Commandes d'Achat correspondant �
 
 ### Supprimer une Commande d'Achat
 
-Vous pouvez supprimer une commande depuis la liste des Commandes d'Achat
+Vous pouvez supprimer une commande depuis la liste des Commandes d'Achat.
 
 1. Sélectionnez la Commande d'Achat à supprimer en cochant la case à gauche de la liste. Vous pouvez en sélectionner plusieurs. Vous pouvez même tous les sélectionner en utilisant la case principale dans les en-têtes de liste.
 
@@ -222,7 +224,11 @@ Le même montant est affiché comme `Total de la commande` en bas de l'écran de
 
 #### Autre
 
-Dans la section **Autre**, vous pouvez : sélectionner un donateur, sélectionner un mode d'expédition, et rédiger ou modifier un commentaire.
+Dans la section **Autre**, vous pouvez :
+
+- Sélectionner un donateur
+- Sélectionner un mode d'expédition (si vous l'avez <a href="https://docs.msupply.org.nz/issuing_goods:issuing_goods_customer_invoice?s%5B%5D=shipping&s%5B%5D=method#shipping_method">configuré dans mSupply</a>)
+- Rédiger ou modifier un commentaire
 
 <div class="note">
 La configuration des donateurs est effectuée sur le serveur central mSupply. Cette <a href="https://docs.msupply.org.nz/receiving_goods:donors?s[]=donor#adding_or_editing_donors">page de documentation</a> vous explique comment procéder.
@@ -269,6 +275,10 @@ Voir [Modifier une ligne d'une Commande d'Achat](#modifier-une-ligne-d-une-comma
 
 Une Commande d'Achat `Envoyé` peut aussi être annulée depuis le [panneau d'informations](#actions). Son statut devient alors `Annulé`, qui s'affiche à la place de `Finalisé` dans la séquence de statuts.
 
+Le statut Prêt pour validation ne s'applique que si la préférence Exiger l’autorisation des commandes d’achat est activée. Si elle est désactivée, les Commandes d'Achat passent directement du statut Créé au statut Approuvé(e).
+
+Vous verrez que la barre de statuts ne comporte que les statuts qui s'appliquent selon les préférences d'autorisation.
+
 <figure align="center">
     <img src="images-fr/po_statussequence2.png" alt="Séquence de statuts de la Commande d'Achat (Approuvé(e))" style="width:60%">
     <figcaption align="center">Séquence de statuts : le statut actuel est <code>Approuvé(e)</code>.</figcaption>
@@ -284,7 +294,9 @@ L'historique des statuts d'une Commande d'Achat qui a été créée, approuvée 
 
 ### Bouton Confirmer
 
-Le bouton `Confirmer`, en bas à droite de l'écran de la Commande d'Achat, permet de mettre à jour le statut d'une Commande d'Achat. Il porte le nom du statut suivant, par exemple `Confirmer Approuvé(e)`. Les statuts ne peuvent pas être sautés.
+Le bouton `Confirmer`, en bas à droite de l'écran de la Commande d'Achat, permet de mettre à jour le statut d'une Commande d'Achat. Il porte le nom du statut suivant, par exemple `Confirmer Approuvé(e)`. Le statut que vous pouvez confirmer dépend du statut actuel de la Commande d'Achat et suit la séquence indiquée ci-dessous.
+
+Lorsque vous gérez une Commande d'Achat, vous ne pouvez confirmer que le statut suivant, affiché sur le bouton. Les statuts ne peuvent pas être sautés.
 
 | Statut actuel            | Statut suivant (autorisation activée) | Statut suivant (autorisation désactivée) |
 | :----------------------- | :------------------------------------ | ---------------------------------------- |
@@ -294,9 +306,13 @@ Le bouton `Confirmer`, en bas à droite de l'écran de la Commande d'Achat, perm
 | **Envoyé**               | Finalisé                              | Finalisé                                 |
 | **Finalisé**             |                                       |                                          |
 
+Les Commandes d'Achat doivent passer par les statuts exactement dans cet ordre. Le système affiche toujours sur le bouton le prochain statut disponible. Il n'y a plus de bouton une fois la Commande d'Achat `Finalisé` ou `Annulé`.
+
 <div class="note">
 Vous ne pouvez pas changer le statut d'une Commande d'Achat tant qu'elle n'a pas au moins une ligne et que chaque ligne n'a pas de quantité demandée.
 </div>
+
+Cliquer sur le bouton de confirmation affiche un message de confirmation, qui peut contenir des informations supplémentaires. Cliquez sur `OK` pour confirmer le nouveau statut, ou sur `Annuler`. Lorsque vous finalisez une Commande d'Achat, le message vous avertit que plus aucun article ne pourra être reçu sur cette commande (et que les lignes avec des quantités en attente seront fermées à la réception) ; cliquez sur `Finaliser malgré tout` pour continuer.
 
 ![](images-fr/po_confirm.png)
 
@@ -314,7 +330,11 @@ Les lignes ne peuvent être ajoutées que lorsque la Commande d'Achat est au sta
 
 ### Sélectionner un article
 
-Dans la fenêtre `Ajouter un article`, cliquez sur le champ `Article`. Vous pouvez rechercher un article par : la liste des articles disponibles, tout ou partie d'un nom d'article, ou tout ou partie d'un code article.
+Dans la fenêtre `Ajouter un article`, cliquez sur le champ `Article`. Vous pouvez rechercher un article :
+
+- en parcourant la liste des articles disponibles
+- ou en saisissant tout ou partie d'un nom d'article
+- ou en saisissant tout ou partie d'un code article
 
 Une fois votre article mis en surbrillance, appuyez sur son nom ou sur `Entrée`.
 
@@ -352,6 +372,8 @@ Dans l'exemple ci-dessous, nous commandons 50 conditionnements de 100 pour l'art
 
 ![Ajouter des quantités d'article](images-fr/po_additem_quantities.png)
 
+<div class="note">Le chiffre « en commande ailleurs » correspond au nombre d'unités du même article figurant dans d'autres Commandes d'Achat au statut `Envoyé`</div>
+
 ### Confirmer l'article et les quantités
 
 Une fois terminé, vous pouvez ajouter la nouvelle ligne en appuyant sur `Sauvegarder`. Pour ajouter une autre ligne, appuyez de nouveau sur le bouton `Ajouter un article`.
@@ -368,16 +390,18 @@ L'option sera désactivée si le statut de la Commande d'Achat est autre que <st
 
 ![Bouton Ajouter un article](images-fr/po_add_button_masterlist.png)
 
-Une nouvelle fenêtre `Listes maîtresses` s'ouvre. Cliquez simplement sur l'une des listes disponibles.
+Une nouvelle fenêtre `Listes maîtresses` s'ouvre. Elle vous permet de sélectionner la liste maîtresse souhaitée. Cliquez simplement sur l'une des listes disponibles.
 
 ![Bouton Ajouter un article](../../images/add-item-master-lists-fr.png)
 
 Cliquez sur `OK` sur le message de confirmation (`Êtes-vous sûr(e) de vouloir ajouter tous les articles de la liste maîtresse ?`) :
 ![Bouton Ajouter un article](../../images/add-item-master-list-prompt-fr.png)
 
-Des lignes de remplacement seront ajoutées à votre Commande d'Achat, mises en évidence par un fond teinté et une barre de couleur à gauche, avec des quantités et une tarification à zéro. Vous pouvez ensuite les modifier en suivant les étapes décrites ci-dessus. Vous ne pourrez pas changer le statut de la Commande d'Achat tant que chaque ligne n'aura pas de quantité demandée.
+Des lignes de remplacement seront alors ajoutées à votre Commande d'Achat, qui ressemblera à ceci :
 
 ![Bouton Ajouter un article](images-fr/po_placeholder_lines.png)
+
+Les lignes importées ont un nombre de conditionnements à zéro : elles sont donc mises en évidence par un fond teinté et une barre de couleur à gauche, avec des quantités et une tarification à zéro. Vous pouvez ensuite les modifier en suivant les étapes décrites ci-dessus. Vous ne pourrez pas changer le statut de la Commande d'Achat tant que chaque ligne n'aura pas de quantité demandée.
 
 ## Ajouter des lignes via une importation
 
@@ -391,6 +415,8 @@ L'option sera désactivée si le statut de la Commande d'Achat est autre que <st
 
 La fenêtre `Importer des lignes dans la commande d'achat` s'ouvrira. Elle comporte trois étapes : `Téléversement`, `Vérification` et `Import`. Cliquez sur `Téléchargez un modèle.` pour télécharger un modèle CSV que vous pouvez utiliser pour importer des lignes de Commande d'Achat.
 
+Les données doivent être converties au format du modèle CSV fourni pour qu'Open mSupply puisse les traiter et les charger.
+
 Lorsque vous êtes prêt, glissez-déposez le fichier CSV dans la fenêtre ou cliquez sur `Rechercher les fichiers` pour le sélectionner depuis votre ordinateur.
 
 ![](images-fr/po_download_template.png)
@@ -401,7 +427,11 @@ Après le chargement de votre fichier CSV, vos données seront validées et affi
 
 ![](images/po_upload_file.png)
 
-Vous pouvez utiliser le bouton `Exporter` en bas de la fenêtre pour télécharger un CSV incluant les messages d'erreur.
+Si vous chargez un fichier qui n'est pas au format CSV, le message `Fichier invalider` s'affiche immédiatement. D'autres erreurs courantes sont une valeur de prix ou un calcul qui donne un nombre invalide. Ces erreurs s'affichent dans la colonne `Message d'erreur`.
+
+Vous pouvez utiliser le bouton `Exporter` en bas de la fenêtre pour télécharger un CSV incluant les messages d'erreur, afin de comprendre ce qui n'a pas fonctionné.
+
+Une fois les erreurs corrigées, fermez la fenêtre avec `Annuler` et importez à nouveau le fichier corrigé.
 
 Lorsqu'il n'y a pas d'erreurs, cliquez sur `Importer` pour ajouter les lignes à la Commande d'Achat.
 
@@ -430,6 +460,10 @@ Rien ne peut être modifié sur une ligne clôturée, ni une fois la Commande d'
 
 Lors de la modification d'une ligne, cliquez sur `Sauvegarder` pour enregistrer vos modifications, ou sur `Sauvegarder & Suivant` pour les enregistrer et ouvrir la ligne suivante.
 
+<div class="note">
+Lors de la modification d'une ligne de Commande d'Achat, vous ne pouvez pas changer l'article. Il faut supprimer la ligne et en créer une nouvelle.
+</div>
+
 ### Supprimer une ligne de Commande d'Achat
 
 1. Ouvrez la Commande d'Achat à modifier
@@ -440,11 +474,17 @@ Lors de la modification d'une ligne, cliquez sur `Sauvegarder` pour enregistrer 
 
 ![Supprimer une ligne de bon de commande](images-fr/po_delete_lines.png)
 
+<div class="tip">
+Vous pouvez supprimer plusieurs lignes à la fois. Vérifiez bien la sélection avant de lancer la suppression.
+</div>
+
 ### Autres actions sur les lignes
+
+Si vous avez sélectionné des lignes en cochant la case à gauche de la liste, plusieurs actions sont possibles. Elles ne concernent que les lignes sélectionnées.
 
 | Action                    | Effet                                                                                                                                                                                                                         |
 | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Supprimer                 | Supprime les lignes sélectionnées. Disponible uniquement lorsque la Commande d'Achat est au statut `Créé` ou `Prêt pour validation`                                                                                          |
+| Supprimer                 | Comme décrit ci-dessus, supprime les lignes sélectionnées. Disponible uniquement lorsque la Commande d'Achat est au statut `Créé` ou `Prêt pour validation`                                                                                          |
 | Fermé(e) à la réception   | Définit le `Statut de la ligne` à `Terminé` pour toutes les lignes sélectionnées, après confirmation. Plus aucun stock ne peut être reçu sur les lignes clôturées. Disponible uniquement lorsque la Commande d'Achat est au statut `Envoyé` |
 | Désélectionner            | Efface les cases de sélection                                                                                                                                                                                                 |
 
@@ -460,7 +500,14 @@ Cet onglet affiche les [Livraisons Entrantes Externes](/fr/docs/replenishment/in
 
 ### Détails
 
-Des informations supplémentaires sur la Commande d'Achat peuvent être saisies ici : officier d'autorisation 1 & 2, instructions supplémentaires, agent du fournisseur, message d'en-tête, conditions de transport.
+Des informations supplémentaires sur la Commande d'Achat peuvent être saisies ici. Les champs suivants sont modifiables :
+
+- Officier d'autorisation 1
+- Officier d'autorisation 2
+- Instructions supplémentaires
+- Agent du fournisseur
+- Message d'en-tête
+- Conditions de transport
 
 ![Onglet détails](images-fr/po_details_tab.png)
 
@@ -477,6 +524,8 @@ Les documents peuvent être ajoutés et supprimés jusqu'à ce que la Commande d
 
 ### Journal
 
-L'onglet `Journal` affiche le journal d'activité de cette Commande d'Achat, enregistrant toutes les actions des utilisateurs effectuées via Open mSupply, avec leur `Date`, `Heure`, `Utilisateur`, `Evénement` et `Détails`.
+L'onglet `Journal` affiche le journal d'activité de cette Commande d'Achat.
+
+Il enregistre toutes les actions des utilisateurs effectuées pour la Commande d'Achat via Open mSupply, avec leur `Date`, `Heure`, `Utilisateur`, `Evénement` et `Détails`.
 
 ![Onglet journal](images-fr/po_log_tab.png)

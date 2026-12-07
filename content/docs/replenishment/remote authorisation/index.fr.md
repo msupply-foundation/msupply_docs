@@ -79,9 +79,9 @@ Une fois approuvée par le processus d'autorisation à distance, le statut passe
 
 Le statut d'autorisation peut avoir plusieurs valeurs différentes :
 
-- **Aucun** : la Réquisition n'a pas besoin d'autorisation et n'est pas soumise au système d'autorisation à distance. C'est le cas pour les Réquisitions qui ne concernent pas un programme. Toutes les Réquisitions avec ce statut peuvent être modifiées normalement.
+- **N/A** : la Réquisition n'a pas besoin d'autorisation et n'est pas soumise au système d'autorisation à distance. C'est le cas pour les Réquisitions qui ne concernent pas un programme. Toutes les Réquisitions avec ce statut peuvent être modifiées normalement.
 - **En attente** : la Réquisition attend l'autorisation d'une ou plusieurs de ses lignes. Une Réquisition avec ce statut ne peut pas être modifiée et vous ne pouvez pas créer d'Expéditions Sortantes à partir de celle-ci.
 - **Approuvé** : toutes les lignes en attente d'autorisation ont été autorisées (avec ou sans ajustements). Les commentaires et la quantité à fournir peuvent être modifiés, et des Expéditions Sortantes peuvent être créées à partir des Réquisitions approuvées.
-- **Refusée** : l'approbateur a examiné la Réquisition et toutes les lignes ont été refusées. Comme pour le statut En attente, une Réquisition avec ce statut ne peut pas être modifiée et vous ne pouvez pas créer d'Expéditions Sortantes à partir de celle-ci.
+- **Rejeté** : l'approbateur a examiné la Réquisition et toutes les lignes ont été refusées. Comme pour le statut En attente, une Réquisition avec ce statut ne peut pas être modifiée et vous ne pouvez pas créer d'Expéditions Sortantes à partir de celle-ci.
 
-Vous pouvez également voir les statuts **Approuvé automatiquement**, **Approuvé par un tiers** et **Rejeté par un tiers**. Une Réquisition avec le statut `Rejeté par un tiers` ne peut pas être modifiée, comme une Réquisition `Refusée`. Les Réquisitions avec le statut `Approuvé automatiquement` ou `Approuvé par un tiers` peuvent être modifiées.
+Vous pouvez également voir les statuts **Approuvé automatiquement**, **Approuvé par un tiers** et **Rejeté par un tiers**. Une Réquisition avec le statut `Rejeté par un tiers` ne peut pas être modifiée, comme une Réquisition au statut `Rejeté`. Les Réquisitions avec le statut `Approuvé automatiquement` ou `Approuvé par un tiers` peuvent être modifiées.
