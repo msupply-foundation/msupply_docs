@@ -27,7 +27,7 @@ Tous les produits retournés par un client doivent être enregistrés dans mSupp
 
 Choisissez `Distribution` > `Retours Client` dans le panneau de navigation.
 
-![go to Customer Return](images/gotoir.png)
+![go to Customer Return](images-fr/gotoir.png)
 
 Vous recevrez une liste des retours clients si certains ont déjà été créés.
 
@@ -47,24 +47,24 @@ De cet écran, vous pouvez :
 | **Statut**      | Statut actuel du retour       |
 | **Numéro**      | Numéro de référence du retour |
 | **Créé**        | Date de création du retour    |
-| **Commentaire** | Commentaire pour le retour    |
+| **Commentaire** | Une icône de commentaire, si le retour a un commentaire |
 | **Référence**   | Référence client              |
 
-2. La liste peut afficher un nombre fixe de retours par page. Dans le coin inférieur gauche, vous pouvez voir combien de retours sont actuellement affichés sur votre écran.
-3. Si vous avez plus de retours que la limite actuelle, vous pouvez naviguer vers les autres pages en appuyant sur le numéro de page ou en utilisant la droite des flèches gauche (coin inférieur droit).
-4. Vous pouvez également sélectionner un nombre différent de lignes à afficher par page en utilisant l’option située dans le coin inférieur droit de la page.
+2. La liste peut afficher un nombre fixe de retours par page. Le nombre total de retours est affiché sous la forme `N lignes` en haut à droite de la liste.
+3. Si vous avez plus de retours que la limite actuelle, vous pouvez naviguer vers les autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche en bas de la page.
+4. Vous pouvez également sélectionner un nombre différent de lignes à afficher par page à partir des paramètres du tableau (l’icône en forme d’engrenage).
 
 ### Recherche par nom de client
 
 Vous pouvez filtrer la liste des retours par nom de client ou par statut. Cela peut être utile si vous cherchez un retour particulier!
 
-Par exemple : Sélectionnez le filtre `Nom` dans la liste pour filtrer par nom de client. Tapez le nom d’un client dans le champ `Nom`. Tous les retours pour ce client apparaîtront dans la liste.
+Par exemple : cliquez sur `Ajouter un filtre` et choisissez `Nom` pour filtrer par nom de client. Tapez le nom d’un client dans le champ `Nom`. Tous les retours pour ce client apparaîtront dans la liste. Pour supprimer tous les filtres, cliquez sur `Réinitialiser`.
 
-![Customer Return filter](images/ir_filter.png)
+![Customer Return filter](images-fr/ir_filter.png)
 
 ### Exportation des retours clients
 
-La liste des retours clients peut être exportée dans un fichier séparé par des virgules (csv). Il suffit de cliquer sur le bouton d’exportation (à droite, en haut de la page)
+La liste des retours clients peut être exportée dans un fichier séparé par des virgules (csv). Il suffit de cliquer sur le bouton `Exporter CSV` (à droite, en haut de la page)
 
 ![Export button](images/export.png)
 
@@ -76,15 +76,15 @@ Vous pouvez supprimer un retour de la liste des retours clients.
 
 1. Sélectionnez le retour que vous voulez supprimer en cochant la case à gauche de la liste. Vous pouvez sélectionner plus d’un retour à supprimer. Vous pouvez même les sélectionner tous en utilisant la case à cocher maître dans les en-têtes de liste.
 
-2. Ouvrez le menu déroulant `Selectionner` (en haut à droite, au-dessus de la liste) et sélectionnez `Supprimer les lignes selectionnées`.
+2. Cliquez sur le bouton `Supprimer` qui apparaît en bas de la page. `Désélectionner` désélectionne tous les retours.
 
-3. Une notification confirme combien de retours ont été supprimés (coin inférieur gauche).
+3. Une fenêtre de confirmation vous demande de confirmer le nombre de retours à supprimer. Cliquez sur `OK` pour les supprimer.
 
 <div class="note">
-Vous ne pouvez supprimer les retours de clients que s’ils ont un statut <code>NOUVEAU</code>.
+Vous ne pouvez plus supprimer un retour client une fois qu’il a été <code>VÉRIFIÉ</code>. La suppression d’un retour <code>REÇU</code> retire également de votre inventaire le stock qu’il y avait ajouté.
 </div>
 
-![Inbound list: delete](images/delete-customer-return.png)
+![Inbound list: delete](images-fr/delete-customer-return.png)
 
 ## Création d’un retour client
 
@@ -96,35 +96,35 @@ Souvent, vous traiterez le retour de marchandises que vous avez envoyées par l�
 
 ### Créer manuellement
 
-1. Allez à `Distribution` > `Retours client`.
+1. Allez à `Distribution` > `Retours clients`.
 
-2. Appuyez sur le bouton `Nouveau Retour` dans le coin supérieur droit.
+2. Appuyez sur le bouton `Nouveau retour` dans le coin supérieur droit.
 
-![New Return](images/ir_newreturn.png)
+![New Return](images-fr/ir_newreturn.png)
 
-3. Une nouvelle fenêtre `Clients` s'ouvre, vous invitant à sélectionner un client.
+3. Une nouvelle fenêtre `Nom du client` s'ouvre, vous invitant à sélectionner un client.
 
 #### Sélectionner un client
 
-1. Dans la fenêtre `Clients` vous verrez une liste des clients disponibles. Vous pouvez sélectionner votre client dans la liste ou vous pouvez filtrer en tapant le nom du client.
+1. Dans la fenêtre `Nom du client`, commencez à taper le nom du client dans le champ `Nom du client`. Les clients correspondants s’affichent en dessous, et vous pouvez sélectionner votre client dans la liste.
 
 <div class="imagetitle">
 Dans l’exemple ci-dessous, nous souhaitons recevoir des articles retournés du <b>Dépot Médical Central de Tamaki</b>. 
 </div>
 
-![Create Customer Return](images/ir_create.png)
+![Create Customer Return](images-fr/ir_create.png)
 
 <div class="tip">
 Vous pouvez savoir si un client utilise également Open mSupply dans son dépot. Si c’est le cas, vous verrez une icône comme celle-ci <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> à côté du code client.
 </div>
 
-2. Une fois que vous appuyez sur `Entrée`, ou cliquez sur un client, votre retour de client est automatiquement créé.
+2. Une fois que vous cliquez sur un client, votre retour de client est automatiquement créé.
 
 Si tout s’est bien passé, vous devriez voir le nom de votre client dans le coin supérieur gauche et l’état devrait être <code>NOUVEAU</code>
 
 ### Entrez une référence client
 
-Une fois que votre retour client a été créé, vous pouvez entrer une référence de client dans le champ `Ref Client` s’il en a une (ex. _PO#1234567_)
+Une fois que votre retour client a été créé, vous pouvez entrer une référence de client dans le champ `Référence client` s’il en a une (ex. _PO#1234567_)
 
 ### Panneau de renseignements sur les retours clients
 
@@ -137,8 +137,6 @@ Le panneau d’information vous permet de voir ou de modifier les renseignements
 Nous prévoyons d’ajouter d’autres sections à l’avenir, au fur et à mesure que Open mSupply se développera.
 
 #### Comment ouvrir et fermer le panneau d’information?
-
-Si vous utilisez un grand écran, le panneau d’information s’ouvrira automatiquement pour vous. Toutefois, sur un écran de taille moyenne, le panneau d’information sera fermé par défaut.
 
 Pour ouvrir le panneau d’information, vous pouvez appuyer sur le bouton `Plus` situé dans le coin supérieur droit de la vue Retour client.
 
@@ -166,14 +164,14 @@ Si votre retour client a été créé automatiquement, via un retour fournisseur
 
 #### Actions
 
-1. **Supprimer:** Vous pouvez cliquer sur le bouton `Supprimer` pour supprimer le retour. Vous ne pouvez supprimer les retours de clients que lorsqu’ils sont dans le statut <code>NOUVEAU</code>.
+1. **Supprimer:** Vous pouvez cliquer sur le bouton `Supprimer` pour supprimer le retour. Vous ne pouvez plus supprimer un retour client une fois qu’il est <code>VÉRIFIÉ</code>.
 2. **Copier dans le presse-papiers**: Vous pouvez cliquer sur le bouton `Copier dans le presse-papiers` pour copier les détails de la facture dans le presse-papiers.
 
 ### Séquence de statut de retour client
 
 La séquence de statut se trouve dans le coin inférieur gauche de l’écran Retour client.
 
-Les statuts passés sont surlignés en bleu, les états suivants apparaissent en gris.
+Le statut actuel est surligné en orange, les statuts passés sont affichés en noir et les statuts suivants apparaissent en gris.
 
 Il y a 5 statuts pour le retour client :
 
@@ -182,20 +180,20 @@ Il y a 5 statuts pour le retour client :
 | **Nouveau**     | Il s’agit du premier état lorsque vous créez un nouveau retour client manuel                                                         |
 | **Sélectionné** | Le client a confirmé que le retour est sélectionné et prêt à être expédié (s’applique uniquement aux retours créés automatiquement). |
 | **Expédié**     | Le retour a été expédié et les marchandises sont en transit (s’applique uniquement aux retours créés automatiquement)                |
-| **Livré**       | Lorsque vous confirmez que le retour a été livré                                                                                     |
+| **Reçu**        | Lorsque vous confirmez que le retour a été reçu                                                                                      |
 | **Vérifié**     | Lorsque vous avez vérifié le retour du client                                                                                        |
 
 Vous avez probablement remarqué que deux des valeurs de statut ne s’appliquent qu’aux envois créés automatiquement. Ces données sont créées par le système lorsqu’un autre magasin du système crée un retour de fournisseur pour retourner les stocks à votre dépot. Si c’est le cas, vous verrez un message en haut de la page :
 
-![Automatic IS message](images/ir_message_automatic.png)
+![Automatic IS message](images-fr/ir_message_automatic.png)
 
-Notez que ce message apparaît différemment si le statut est `Livré` ou `Vérifié`
+Notez que ce message apparaît différemment si le statut est `Reçu` ou `Vérifié`
 
-![Automatic IS message: delivered](images/ir_message_automatic_delivered.png)
+![Automatic IS message: delivered](images-fr/ir_message_automatic_delivered.png)
 
 Si, toutefois, vous avez créé un envoi entrant manuellement, le message suivant s’affiche :
 
-![Manual IS message](images/ir_message_manual.png)
+![Manual IS message](images-fr/ir_message_manual.png)
 
 et vous verrez que la barre de statut ne contient que les valeurs du statut qui s’appliquent à ce type d’envoi.
 
@@ -207,90 +205,89 @@ et vous verrez que la barre de statut ne contient que les valeurs du statut qui 
 Si vous passez le curseur de la souris sur la séquence de statut, une fenêtre d’historique des retours apparaît. Vous pouvez voir la date à laquelle un retour a été mis à jour d’un statut à l’autre.
 
 <div class="imagetitle">
-Ce retour manuel a été créé le 28/03/2024
+L’historique des statuts d’un retour manuel
 </div>
 
-![Inbound status: hover 2](images/ir_status_sequence_hover_manual.png)
+![Inbound status: hover 2](images-fr/ir_status_sequence_hover_manual.png)
 
 <div class="imagetitle">
-Ce retour automatique a été créé, sélectionné et expédié le 26/03/24
+L’historique des statuts d’un retour automatique qui a été créé, prélevé, expédié et reçu
 </div>
 
-![Inbound status: hover](images/ir_status_sequence_hover_auto.png)
+![Inbound status: hover](images-fr/ir_status_sequence_hover_auto.png)
 
 ### Case à cocher En attente
 
 Situé dans le coin inférieur gauche, à gauche de la séquence de statut.
 
-Cocher la case `En attente` empêche le retour du client d’être mis à jour au prochain statut.
+Cocher la case `Bloqué` empêche le retour du client d’être mis à jour au prochain statut. Elle n’est plus affichée une fois que le retour ne peut plus être modifié.
 
 ![Inbound checkbox](../../images/holdcheckbox.png)
 
-### Bouton de fermer et de confirmer
+### Bouton Confirmer
 
-#### Bouton Fermer
-
-Appuyez sur le bouton `Fermer` pour quitter la vue Retour du client et retourner à la liste Retours du client.
+Pour retourner à la liste des retours clients, utilisez le fil d’Ariane en haut de la page.
 
 #### bouton Confirmer
 
 Le bouton `Confirmer` met à jour le statut d’un retour. Le statut que vous pouvez confirmer dépend du statut actuel du retour et suit la séquence ci-dessous.
 
-Lorsque vous gérez un retour de client, vous ne pouvez le confirmer que comme étant livré ou vérifié.
+Lorsque vous gérez un retour de client, vous ne pouvez le confirmer que comme étant reçu ou vérifié.
 
-| Confirm...                    | Current Status | Next Status |
-| :---------------------------- | :------------- | :---------- |
-| **Confirmer la livraison**    | expédié        | livré       |
-| **Confirmer la vérification** | livré          | vérifié     |
+| Confirmer...          | Statut actuel | Statut suivant |
+| :-------------------- | :------------ | :------------- |
+| **Confirmer Reçu**    | Expédié       | Reçu           |
+| **Confirmer Vérifié** | Reçu          | Vérifié        |
 
-Pour les retours clients manuels, vous n’avez pas besoin de passer au statut suivant dans la séquence. Vous pouvez choisir de sauter `Livré` pour passer directement à `Confirmer Verifier`.
+Pour les retours clients manuels, vous n’avez pas besoin de passer au statut suivant dans la séquence. Vous pouvez choisir de sauter `Reçu` pour passer directement à `Confirmer Vérifié`.
+
+Si le retour est bloqué, le bouton affiche `Lever la suspension et confirmer` suivi du statut.
 
 Comme indiqué ci-dessous, appuyez sur la flèche vers le bas du bouton `Confirmer` et sélectionnez le statut auquel vous voulez que le retour soit mis à jour.
 
-![Skip Status: click](images/ir_confirm_skip_status_1.png)
-![Skip Status: menu](images/ir_confirm_skip_status_2.png)
+![Skip Status: click](images-fr/ir_confirm_skip_status_1.png)
+![Skip Status: menu](images-fr/ir_confirm_skip_status_2.png)
 
 ## Ajout de lignes à un retour client
 
-Appuyez sur le bouton `Ajouter Article` (en haut à droite).
+Appuyez sur le bouton `Ajouter un article` (en haut à droite).
 
-![Add Item button](images/ir_additembutton.png)
+![Add Item button](images-fr/ir_additembutton.png)
 
 ### Sélectionner un article
 
-Une nouvelle fenêtre `Ajouter article` s’ouvre. Dans la fenêtre `Ajouter article` vous pouvez rechercher un article en :
+Une nouvelle fenêtre s’ouvre, avec un champ de recherche d’article en haut. Vous pouvez rechercher un article en :
 
 - Lecture de la liste des articles disponibles
 - ou en tapant tout ou partie du nom de l’article
 - ou en tapant tout ou partie d’un code d’article
 
-Une fois que votre article est en surbrillance, appuyez sur le nom ou appuyez sur `Entrer`.
+Une fois que votre article est en surbrillance, appuyez sur le nom ou appuyez sur `Entrer`. La fenêtre affiche également le client (`Retour de`) et la `Référence client`.
 
 #### Étape de sélection des quantités
 
-Dans l’étape `Selectionner Quantitiés`, vous pouvez entrer les champs suivants :
+Dans l’étape `Sélectionner la quantité`, vous pouvez entrer les champs suivants :
 
-- **Code**: code article
-- **Nom**: nom d'article
 - **Lot**: Numéro de lot. C’est une désignation donnée aux produits fabriqués dans le même cycle de fabrication.
-- **Expiration**: Date d’expiration du lot (format : MM/AAAA)
-- **Taille de l'emballage**: Quantité d’unités par paquet
-- **Quantité d’emballage émise**: Nombre de colis qui ont été émis dans la livraison
-- **Quantité retournée**: Nombre de colis à retourner
+- **Date d'expiration**: Date d’expiration du lot (format : JJ/MM/AAAA)
+- **Unités / Cond.**: Quantité d’unités par paquet
+- **Cond. alloué(s)**: Nombre de colis qui ont été émis dans la livraison
+- **Cond. retourné(s)**: Nombre de colis à retourner
+- **Volume / Cond. (m³)**: Le volume d’un colis
 
-Si vous recevez plus d’un numéro de lot pour le même article, vous pouvez ajouter des lignes avec le bouton `Ajouter lot`.
+Si l’article figure déjà sur le retour, ses lots sont listés. Si vous recevez plus d’un numéro de lot pour le même article, vous pouvez ajouter des lignes avec le bouton `Ajouter un lot`, à côté de la recherche d’article.
 
-![List of batches](images/ir_list_of_batches.png)
+![List of batches](images-fr/ir_list_of_batches.png)
 
 #### Avertissements
 
 Vous pouvez voir un ou plusieurs messages d’avertissement sur cet écran.
 
-Si vous oubliez d’entrer une `Quantité Retournée` pour un lot et que vous cliquez sur `Etape suivante`, vous verrez ce message d’avertissement. Vous devrez ajouter une quantité retournée pour au moins un lot. Vous pouvez cliquer sur `Annuler` si vous ne voulez plus traiter le retour de ce stock.
+Si vous oubliez de saisir une valeur dans `Cond. retourné(s)` pour un lot et que vous cliquez sur `Étape suivante`, vous verrez ce message d’avertissement en bas de la fenêtre. Vous devrez ajouter une quantité retournée pour au moins un lot. Vous pouvez cliquer sur `Annuler` si vous ne voulez plus traiter le retour de ce stock.
 
-![return quantity warning!](images/ir_addquantities_warning.png)
+![return quantity warning!](images-fr/ir_addquantities_warning.png)
 
-### Donner les raisons
+### Sélectionner une raison
 
 <div class="note">
 
@@ -298,21 +295,21 @@ Les raisons de retour sont configurées sur le serveur central mSupply via **[op
 
 </div>
 
-Lorsque vous êtes satisfait des informations sur le lot et les quantités à retourner, vous pouvez appuyer sur le bouton `Etape suivante`. La liste des lots sera filtrée pour inclure uniquement les lots pour lesquels vous avez défini une quantité de retour. Dans cette vue, vous pouvez entrer une raison pour le retour de chaque lot, et un commentaire supplémentaire.
+Lorsque vous êtes satisfait des informations sur le lot et les quantités à retourner, vous pouvez appuyer sur le bouton `Étape suivante`. La liste des lots sera filtrée pour inclure uniquement les lots pour lesquels vous avez défini une quantité de retour. Dans cette étape `Sélectionner une raison`, vous pouvez choisir une `Raison` pour le retour de chaque lot, et ajouter un `Commentaire`.
 
-![Provide return reasons](images/ir_additem_returnstep.png)
+![Provide return reasons](images-fr/ir_additem_returnstep.png)
 
 ### Confirmer
 
 Lorsque vous êtes satisfait des quantités et des motifs, vous pouvez appuyer sur :
 
-- Le bouton `OK` Votre article sera ajouté au formulaire de retour du client.
-- le bouton `OK & suivant` pour ajouter un autre article immédiatement
-- le bouton `Retour`, pour revenir à l’étape `Selectionner quantité`
+- le bouton `Sauvegarder`. Votre article sera ajouté au formulaire de retour du client.
+- le bouton `Sauvegarder & Suivant` pour ajouter un autre article immédiatement
+- le bouton `Précédent`, pour revenir à l’étape `Sélectionner la quantité`
 
 ## Modification d’une ligne de retour du client
 
-Pour modifier une ligne de retour, appuyez dessus. Vous verrez la fenêtre `Modifier article`, qui est identique à la fenêtre `Ajouter article`, except that the item is already chosen.
+Pour modifier une ligne de retour, appuyez dessus. La même fenêtre que pour l’ajout d’un article s’ouvre, sauf que l’article est déjà choisi et ne peut pas être modifié.
 
 ### Modifier une ligne de retour
 
@@ -321,16 +318,16 @@ Pour modifier une ligne de retour, appuyez dessus. Vous verrez la fenêtre `Modi
 </div>
 
 1. Ouvrez le retour client que vous souhaitez modifier.
-2. Appuyez sur la ligne que vous voulez modifier. Une fenêtre identique à `Ajouter Article` apparaît. À ce stade, vous pouvez :
+2. Appuyez sur la ligne que vous voulez modifier. La même fenêtre que pour l’ajout d’un article apparaît. À ce stade, vous pouvez :
    - Modifier les informations du lot
    - Modifier la quantité retournée pour chaque lot
-   - Cliquez sur `Prochaine étape` pour afficher ou modifier les motifs et les commentaires.
+   - Cliquez sur `Étape suivante` pour afficher ou modifier les motifs et les commentaires.
 
 Si vous définissez la quantité retournée à `0`, cette ligne sera supprimée du retour.
 
-Si vous définissez toutes les quantités de retour à `0`, et cliquez sur `Prochaine étape` vous verrez ce message d’avertissement. Il vous informe qu’aucune quantité de retour n’a été fournie; à partir de là, vous pouvez cliquer sur `OK` à nouveau pour confirmer, auquel cas la fenêtre se fermera et toutes les lignes pour cet article seront supprimées.
+Si vous définissez toutes les quantités de retour à `0`, et cliquez sur `Étape suivante` vous verrez ce message d’avertissement. Il vous informe qu’aucune quantité de retour n’a été fournie; à partir de là, vous pouvez cliquer à nouveau sur `Étape suivante` pour confirmer, auquel cas la fenêtre se fermera et toutes les lignes pour cet article seront supprimées.
 
-![no quantities warning!](images/ir_edit_noquantities.png)
+![no quantities warning!](images-fr/ir_edit_noquantities.png)
 
 <div class="note">
  <b></b> Lorsque vous modifiez une ligne de retour, vous ne pouvez pas modifier l’article. Vous devez supprimer la ligne de retour et en créer une nouvelle. 
@@ -339,17 +336,17 @@ Si vous définissez toutes les quantités de retour à `0`, et cliquez sur `Proc
 ### Supprimer une ligne de retour
 
 1. Ouvrez le retour client que vous souhaitez modifier.
-2. Sélectionnez la ou les lignes que vous voulez supprimer en cochant la ou les cases à droite de la liste.
-3. Allez au menu déroulant `Actions` (en haut à droite, au-dessus de la liste)
-4. Sélectionnez l’action `Supprimer les lignes sélectionnées`
+2. Sélectionnez la ou les lignes que vous voulez supprimer en cochant la ou les cases à gauche de la liste.
+3. Cliquez sur le bouton `Supprimer` qui apparaît en bas de la page.
+4. Une fenêtre de confirmation vous demande de confirmer le nombre de lignes à supprimer. Cliquez sur `OK` pour les supprimer.
 
-![Delete lines actions dropdown](images/delete-customer-return-line-selected.png)
+![Delete lines actions dropdown](images-fr/delete-customer-return-line-selected.png)
 
 <div class="imagetitle">
 Dans l’exemple ci-dessous, nous supprimons <i>article 030063 - Acetylsalicylic Acid 100mg tabs</i>
 </div>
 
-![Inbound list: delete](images/delete-customer-return.png)
+![Inbound list: delete](images-fr/delete-customer-return.png)
 
 <div class="tip">
  <b></b> Vous pouvez supprimer plusieurs lignes à la fois. N’oubliez pas de vérifier ce qui est sélectionné avant d’effectuer l’action Supprimer. 
@@ -363,12 +360,12 @@ Que votre retour soit **manuel** ou **automatique**, la première étape pour re
 
 À ce stade, vous n’avez pas besoin de vérifier si les quantités ou d’autres informations sont correctes, il vous suffit de confirmer que vous avez reçu les marchandises retournées par votre client.
 
-Pour confirmer qu’un retour de client a été livré, cliquez sur le bouton `Confirmer la livraison`.
+Pour confirmer qu’un retour de client a été reçu, cliquez sur le bouton `Confirmer Reçu`.
 
 Une fois que vous avez fait ceci :
 
 - Les articles font maintenant partie de votre inventaire
-- Le statut de retour est maintenant `LIVRÉ`
+- Le statut de retour est maintenant `REÇU`
 
 <div class="note">
 Si votre retour client est <b>automatique</b>, vous ne pouvez pas confirmer sa livraison à moins que le client n’ait confirmé son envoi. En d’autres termes, votre statut de livraison doit être <code>EXPÉDIÉ</code> avant que vous puissiez confirmer que vous avez reçu les articles retournées. 
@@ -394,26 +391,16 @@ Une fois que vous avez fait ceci :
 
 ## Visualisation d’un retour client
 
-Lorsque vous affichez un retour spécifique, vous pouvez afficher les lots de ce retour groupés par article ou avec chaque lot répertorié séparément. Pour changer le mode de visualisation, cliquez sur l’interrupteur `Grouper par article`.
-
-![Group by Item button](../../images/table_group_by_item_button.png)
-
-Lorsqu'ils sont regroupés par article, tous les lots d'un article sont affichés sous la ligne de cet article. Une flèche à gauche indique que vous pouvez développer cet article pour afficher les lots.
-
-![Group by Item](images/ir_group_by_item.png)
-
-Voici à quoi ressemble la vue étendue :
-
-![Group by Item](images/ir_group_by_item_expanded.png)
+Lorsque vous affichez un retour spécifique, chaque lot du retour est listé sur sa propre ligne.
 
 Si vous n’avez pas assez de place sur votre écran, ou si certaines des colonnes affichées ne vous intéressent tout simplement pas, vous avez la possibilité de masquer les colonnes qui sont affichées dans cette vue.
 
-Cliquez sur le bouton `Afficher / masquer les colonnes` qui se trouve en haut à droite du tableau. Cela donne une liste des colonnes disponibles - vous pouvez vérifier les colonnes que vous voulez voir. Les options choisies sont enregistrées pour le navigateur actuel, de sorte que la prochaine fois que vous afficherez un retour client, vous ne verrez que les colonnes sélectionnées.
+Cliquez sur le bouton `Modifier les colonnes` (une icône) qui se trouve en haut à droite du tableau. Cela donne une liste des colonnes disponibles : cliquez sur l’icône en forme d’œil d’une colonne pour l’afficher ou la masquer. Vous pouvez également déplacer et épingler des colonnes, et utiliser `Afficher tout`, `Cacher tout` ou `Réinitialiser l'ordre`. Les options choisies sont enregistrées pour le navigateur actuel, de sorte que la prochaine fois que vous afficherez un retour client, vous ne verrez que les colonnes sélectionnées.
 
 ![Hide column button](../../images/table_filter_button.png)
 
 <div class="imagetitle">
-Dans l’exemple ci-dessous, nous cachons les colonnes de lot, d’expiration et de quantité unitaire
+Dans l’exemple ci-dessous, nous cachons les colonnes de lot, d’expiration et d’unité
 </div>
 
-![Hide columns](images/ir_filter_columns.png)
+![Hide columns](images-fr/ir_filter_columns.png)

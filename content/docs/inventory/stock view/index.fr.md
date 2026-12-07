@@ -19,39 +19,44 @@ L'une des tâches les plus importantes — mais aussi les plus simples — dans 
 
 Dans le panneau de navigation, allez dans `Gestion des stocks` et appuyez sur le sous-menu `Stock` :
 
-![Stock : navigation](images/stock_gotostock.png)
+![Stock : navigation](images-fr/stock_gotostock.png)
 
 Une liste détaillée de votre inventaire apparaît :
 
-![Stock : liste](images/stock_viewstock.png)
+![Stock : liste](images-fr/stock_viewstock.png)
 
 | Colonne                       | Description                                                                                                                                                                                        |
 | :---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Code**                      | Code assigné à cet article dans mSupply                                                                                                                                                            |
 | **Nom**                       | C'est le nom par lequel mSupply fera référence à l'article                                                                                                                                         |
 | **Lot**                       | Numéro de lot de la ligne de stock                                                                                                                                                                 |
-| **Expiration**                | Date d'expiration du lot. Notez que la date s'affiche en rouge s'il reste moins de quatre mois avant la date d'expiration.                                                                         |
+| **Bloqué**                    | Indique si la ligne de stock est bloquée                                                                                                                                                           |
+| **Date d'expiration**         | Date d'expiration du lot. Notez que la date s'affiche en rouge s'il reste moins de quatre mois avant la date d'expiration.                                                                         |
 | **Statut VVM\***              | <p style="margin-bottom: 0">Indique la viabilité du vaccin.</p> <small>\*Activé via la préférence de dépôt [Gérer le statut VVM pour le stock](/docs/manage/facilities/#store-preferences)</small> |
-| **Emplacement**               | L'endroit où l'article est stocké dans votre dépôt                                                                                                                                                 |
+| **Code d'emplacement**        | Le code de l'emplacement où l'article est stocké dans votre dépôt                                                                                                                                  |
+| **Nom d'emplacement**         | Le nom de cet emplacement                                                                                                                                                                          |
 | **Unité**                     | L'unité de mesure de l'article                                                                                                                                                                     |
 | **Taille de conditionnement** | La taille de conditionnement de l'article (=nombre d'unités par conditionnement)                                                                                                                   |
 | **Qté conditionnements**      | Quantité totale de stock dans votre dépôt, en conditionnements                                                                                                                                     |
 | **Stock total**               | Quantité totale de stock dans votre dépôt, en unités                                                                                                                                               |
 | **Stock utilisable**          | Stock en dépôt utilisable (non alloué à la distribution), en unités                                                                                                                                |
 | **Coût conditionnement**      | Coût par conditionnement                                                                                                                                                                           |
+| **Prix / Cond.**              | Prix de vente par conditionnement                                                                                                                                                                  |
 | **Total**                     | Valeur totale du stock utilisable (`Qté conditionnements x Coût conditionnement`)                                                                                                                  |
 | **Fabricant**                 | Le fabricant de cet article en stock. Défini automatiquement lors de la sélection d'une variante d'article, ou peut être saisi manuellement                                                        |
 | **Fournisseur**               | Indique la source de cet article en stock                                                                                                                                                          |
 
 ### Rechercher un article spécifique
 
-Plusieurs filtres sont disponibles pour vous aider à trouver le stock recherché. Vous pouvez également utiliser la barre de recherche pour filtrer par nom d'article, code ou numéro de lot.
+Plusieurs filtres sont disponibles pour vous aider à trouver le stock recherché. Cliquez sur `Ajouter un filtre` pour filtrer par liste maîtresse, emplacement, date d'expiration, blocage ou statut VVM. Vous pouvez également utiliser le filtre `Recherchez` pour filtrer par nom d'article, code ou numéro de lot.
 
-![Stock : filtre](images/stock_filter.png)
+![Stock : filtre](images-fr/stock_filter.png)
+
+Par défaut, la liste comporte un filtre `Statut d'expiration : Non expiré`, de sorte que le stock expiré est masqué. Supprimez ce filtre, ou utilisez `Réinitialiser`, pour voir tout votre stock.
 
 ### Exporter le stock
 
-La liste du stock peut être exportée en fichier CSV. Cliquez simplement sur le bouton d'export (à droite, en haut de la page) pour télécharger le fichier :
+La liste du stock peut être exportée en fichier CSV ou Excel. Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page) pour télécharger le fichier, ou utilisez sa flèche pour exporter vers Excel :
 
 ![Bouton d'export](images/export.png)
 
@@ -77,13 +82,13 @@ Vous ne pouvez pas non plus commander davantage de cet article — il ne peut pa
 Il est rare que vous ayez besoin de créer une nouvelle ligne de stock de cette façon. Votre stock devrait être introduit via des Livraisons Entrantes, ou ajusté via un Inventaire.
 </div>
 
-Pour créer une nouvelle ligne de stock (i.e., un ajustement positif), cliquez sur le bouton `Ajouter du Stock` en haut à droite de votre écran.
+Pour créer une nouvelle ligne de stock (i.e., un ajustement positif), cliquez sur le bouton `Ajustement positif` en haut à droite de votre écran.
 
-![Stock : nouveau](images/stock_new.png)
+![Stock : nouveau](images-fr/stock_new.png)
 
 La fenêtre `Détails de la ligne de stock` apparaîtra, où vous pouvez sélectionner l'article pour lequel vous créez cette nouvelle ligne de stock.
 
-![Nouvelle ligne de stock : sélectionner un article](images/stock_new_item.png)
+![Nouvelle ligne de stock : sélectionner un article](images-fr/stock_new_item.png)
 
 Vous pouvez rechercher un article en :
 
@@ -93,9 +98,9 @@ Vous pouvez rechercher un article en :
 
 Cliquez sur le nom, ou utilisez les touches fléchées pour naviguer jusqu'à l'article souhaité et appuyez sur `Entrée`.
 
-Après avoir sélectionné un article, vous pouvez saisir les informations pour cette nouvelle ligne de stock. Vous devez au minimum fournir une quantité de paquets et une taille de paquet.
+Après avoir sélectionné un article, vous pouvez saisir les informations pour cette nouvelle ligne de stock. Les champs sont regroupés en sections `État des stocks`, `Lot & dates`, `Tarification`, `Rangement & conditionnement` et `Chaîne d'approvisionnement`. Vous devez au minimum fournir une quantité de paquets et une taille de paquet.
 
-![Nouvelle ligne de stock : saisir les détails](images/stock_new_details.png)
+![Nouvelle ligne de stock : saisir les détails](images-fr/stock_new_details.png)
 
 Voir la page [Campagnes](/docs/manage/campaigns/) pour plus de détails sur la configuration des campagnes.
 
@@ -107,17 +112,17 @@ Certains champs ne s'affichent que s'ils sont activés :
 
 Si vous avez configuré des [raisons d'ajustement d'inventaire](https://docs.msupply.org.nz/preferences:options?s[]=reasons) sur votre serveur central mSupply, vous devez également saisir une raison lors de la création d'une nouvelle ligne de stock.
 
-Si c'est le cas, le champ de raison sera activé comme ci-dessous :
+Si c'est le cas, le champ `Raison` est obligatoire :
 
-![Nouvelle ligne de stock : saisir une raison](images/stock_new_reason.png)
+![Nouvelle ligne de stock : saisir une raison](images-fr/stock_new_reason.png)
 
 ### Variante d'article
 
-Les [Variantes d'Articles](/docs/catalogue/items/#item-variants) seront disponibles pour la sélection si elles sont configurées dans votre système. Lors de la sélection d'une variante, un panneau coulissant affiche les variantes disponibles sous forme de cartes cliquables indiquant le nom de la variante, le fabricant et le type VVM (pour les vaccins). Vous pouvez également choisir `Saisie manuelle` pour saisir les détails manuellement.
+Les [Variantes d'Articles](/docs/catalogue/items/#item-variants) seront disponibles pour la sélection si elles sont configurées dans votre système. Lorsque vous sélectionnez un article qui a des variantes, une fenêtre vous demande si le stock correspond à l'une d'elles. Elle affiche les variantes sous forme de cartes cliquables indiquant le nom de la variante, le fabricant, le type de stockage au froid et le type VVM (pour les vaccins). Cliquez sur une carte pour sélectionner cette variante, ou cliquez sur `Non, saisir les valeurs manuellement` pour saisir vous-même les détails.
 
 Les variantes d'articles incluent des informations de conditionnemnet — si votre nouvelle ligne de stock a une taille de conditionnement correspondante, le champ `Volume par conditionnement` sera automatiquement rempli.
 
-![Panneau variante d'article](images/item-variant-slide.png)
+![Panneau variante d'article](images-fr/item-variant-slide.png)
 
 ### Fabricant
 
@@ -135,9 +140,9 @@ Si la préférence globale [Permettre le suivi du stock par donateur](/docs/mana
 
 ### Doses
 
-Si la préférence de dépôt [Gérer les vaccins en doses](/docs/manage/facilities/#store-preferences) est activée, vous verrez un champ de doses totales sous les champs de quantité de paquets lorsque vous travaillez avec des articles Vaccin.
+Si la préférence de dépôt [Gérer les vaccins en doses](/docs/manage/facilities/#store-preferences) est activée, les détails de la ligne de stock d'un article vaccin affichent le nombre de doses à côté de la quantité de conditionnements et des chiffres de stock, par exemple `40 (1 200 doses)`.
 
-![Nouvelle ligne de stock : quantité de paquets avec doses](images/pack_qty_with_doses.png)
+![Nouvelle ligne de stock : quantité de paquets avec doses](images-fr/pack_qty_with_doses.png)
 
 Une fois satisfait des informations du lot, cliquez sur `OK`. Cela enregistrera votre nouvelle ligne de stock en créant un `Ajustement d'inventaire`. Vous serez redirigé vers la page de détails de la ligne de stock.
 
@@ -147,25 +152,24 @@ Pour voir les détails d'un lot spécifique, cliquez sur cette ligne depuis la v
 
 ### Onglet Détails
 
-Dans l'onglet principal `Détails`, vous pouvez consulter et modifier les propriétés de ce lot.
+Dans l'onglet principal `Détails`, vous pouvez consulter et modifier les propriétés de ce lot. Les champs sont regroupés dans les mêmes sections que lors de la création d'une ligne de stock.
 
-![Onglet détails du stock](images/stock_detail_tab.png)
+![Onglet détails du stock](images-fr/stock_detail_tab.png)
 
-Une fois satisfait de vos modifications, appuyez sur le bouton `Enregistrer` en bas à droite. Vous pouvez également utiliser le bouton `Annuler` pour réinitialiser vos modifications.
+Une fois satisfait de vos modifications, appuyez sur le bouton `Enregistrer` en bas à droite. Vous pouvez également utiliser le bouton `Annuler` pour réinitialiser vos modifications. Lorsqu'il n'y a aucune modification, le bouton affiche `Fermer` et vous ramène à la liste du stock.
 
-Notez que vous ne pouvez pas modifier `Qté conditionnements` ou `Taille de conditionnement` depuis cette vue. Vous pouvez le faire via les fonctions [Reconditionnement](#reconditionner-le-stock) et [Ajustements](#ajuster-le-niveau-de-stock).
+Notez que vous ne pouvez pas modifier `Qté conditionnements` ou `Taille de conditionnement` depuis cette vue ; ces valeurs sont affichées en lecture seule, avec `Cond. utilisable`, `Stock disponible` et `Stock total (unités)`. Vous pouvez le faire via les fonctions [Reconditionnement](#reconditionner-le-stock) et [Ajustements](#ajuster-le-niveau-de-stock).
 
-`Case à cocher Bloquer` : Pour mettre une ligne de stock en attente, cochez la case Bloquer. Une fois une ligne de stock mise en attente, elle ne peut plus être émise. Elle sera toujours incluse dans le calcul du stock disponible, mais les lignes de stock en attente ne sont pas disponibles pour l'émission dans les livraisons sortantes ni les prescriptions.
+`Bloqué` : Pour mettre une ligne de stock en attente, cochez la case `Bloqué`. Une fois une ligne de stock mise en attente, elle ne peut plus être émise. Elle sera toujours incluse dans le calcul du stock disponible, mais les lignes de stock en attente ne sont pas disponibles pour l'émission dans les livraisons sortantes ni les prescriptions.
 
 #### Mettre à jour le code-barres
 
-Cette fonctionnalité est disponible lors de l'exécution des versions Android ou desktop d'Open mSupply. Un bouton supplémentaire s'affiche lors de la modification d'une ligne de stock :
+Lorsque vous utilisez la version Android d'Open mSupply avec un appareil photo, un bouton supplémentaire s'affiche à côté du champ code-barres lors de la modification d'une ligne de stock :
 
 ![Bouton scanner](images/stock-line-edit-scan.png)
 
-Cliquer dessus démarrera le scanner de codes-barres — si un est connecté, lors de l'exécution sur desktop. Sur Android, l'appareil photo est utilisé. Si un code-barres est scanné avec succès, le champ code-barres est rempli avec la valeur scannée. Si un QR code contenant des informations de lot et d'expiration est scanné, ces champs sont également remplis depuis le code scanné.
-
-<div class="tip">Vous pouvez également appuyer simultanément sur les touches 'Ctrl' et 's' pour démarrer le scanner de codes-barres</div>
+Cliquer dessus démarre l'appareil photo pour scanner un code-barres. Si un scanner de codes-barres physique est connecté, il n'y a pas de bouton : le scanner est toujours à l'écoute, vous pouvez donc scanner directement dans le champ code-barres.
+Si un code-barres est scanné avec succès, le champ code-barres est rempli avec la valeur scannée. Si un QR code contenant des informations de lot et d'expiration est scanné, ces champs sont également remplis depuis le code scanné.
 
 Une fois le code-barres mis à jour, ce code est associé à l'article pour cette taille de conditionnement particulière. Cet article sera maintenant automatiquement détecté lors de l'ajout d'articles à une Livraison Sortante via un scanner de codes-barres.
 
@@ -173,29 +177,29 @@ Les codes-barres mis à jour de cette façon seront également synchronisés ave
 
 ### Onglet Journal
 
-Pour voir les modifications apportées à cette ligne de stock, cliquez sur l'onglet `Journal`. La liste affiche les détails de chaque modification, ainsi que la date et l'heure de la modification et l'utilisateur qui l'a effectuée.
+Pour voir les modifications apportées à cette ligne de stock, cliquez sur l'onglet `Journal`. La liste affiche chaque événement (par exemple `Ajustement des stocks`, `Ligne de stock modifiée` ou `Reconditionné`) avec le détail des modifications, ainsi que la date et l'heure de la modification et l'utilisateur qui l'a effectuée.
 
 <div class="imagetitle" style="margin-bottom: 40px;">Journal, affichant les modifications apportées à ce lot</div>
 
-![Journal de la ligne de stock](images/stock_line_edit_log.png)
+![Journal de la ligne de stock](images-fr/stock_line_edit_log.png)
 
 ### Onglet Grand Livre
 
-L'onglet `Journal` affiche les modifications relatives au lot, telles que les changements d'emplacement ou de tarification. L'onglet `Grand Livre` affiche les mouvements de stock pour une ligne de stock particulière. Il peut s'agir de résultats d'Livraisons Entrantes/Sortantes, de Retours, de Reconditionnements ou d'Ajustements d'Inventaire.
+L'onglet `Journal` affiche les modifications relatives au lot, telles que les changements d'emplacement ou de tarification. L'onglet `Grand Livre` affiche les mouvements de stock pour une ligne de stock particulière. Il peut s'agir de résultats d'Livraisons Entrantes/Sortantes, de Retours, de Reconditionnements ou d'Ajustements d'Inventaire. Pour chaque mouvement, vous pouvez voir le type et le numéro de la transaction, la quantité en unités (`Unités (total)`), la raison, le `Stock final` qui en résulte et l'utilisateur.
 
 <div class="imagetitle" style="margin-bottom: 40px;">Grand Livre, affichant les mouvements de stock de ce lot</div>
 
-![Grand livre de la ligne de stock](images/stock_ledger.png)
+![Grand livre de la ligne de stock](images-fr/stock_ledger.png)
 
-### Onglet Historique VVM
+### Onglet Statut PCV
 
-Lors de la consultation d'une ligne de stock pour un vaccin, vous verrez, en plus des onglets listés ci-dessus, un onglet `Historique VVM`. Vous pouvez y consulter la liste des entrées de statut VVM pour cette ligne de stock.
+Lors de la consultation d'une ligne de stock pour un vaccin, vous verrez, en plus des onglets listés ci-dessus, un onglet `Statut PCV`. Vous pouvez y consulter la liste des entrées de statut VVM pour cette ligne de stock.
 
-![Onglet Historique VVM](images/vvm_history_tab.png)
+![Onglet Historique VVM](images-fr/vvm_history_tab.png)
 
-Pour mettre à jour le statut VVM de ce stock, cliquez sur le bouton `Nouveau statut`. Une fenêtre s'ouvre vous permettant de choisir le niveau de statut et d'entrer un commentaire (optionnel).
+Pour mettre à jour le statut VVM de ce stock, cliquez sur le bouton `Nouveau statut`. Une fenêtre `Ajouter un statut PCV` s'ouvre, vous permettant de choisir le niveau de statut et d'entrer un commentaire (optionnel).
 
-![Onglet Historique VVM](images/vvm_history_add_status.png)
+![Onglet Historique VVM](images-fr/vvm_history_add_status.png)
 
 <div class="tip">Les statuts VVM sont configurés sur le serveur central mSupply. Consultez la <a href="https://docs.msupply.org.nz/cold_chain_equipment:configure#set_up_vaccine_vial_monitor_vvm_statuses">documentation</a> pour savoir comment procéder.</div>
 
@@ -205,27 +209,27 @@ La fonctionnalité de reconditionnement permet de fractionner le stock en taille
 
 Dans le coin supérieur droit de la page de détails de la ligne de stock, cliquez sur le bouton `Reconditionnement`.
 
-![Bouton Reconditionner le stock](images/stock_repack.png)
+![Bouton Reconditionner le stock](images-fr/stock_repack.png)
 
-Au départ, la ligne de stock n'aura aucun reconditionnement affiché, vous verrez donc une fenêtre comme celle-ci :
+Une fenêtre `Détails du reconditionnement` s'ouvre. Au départ, la ligne de stock n'aura aucun reconditionnement affiché, vous verrez donc une fenêtre comme celle-ci :
 
-![Fenêtre de reconditionnement sans reconditionnements](images/repack-no-repacks.png)
+![Fenêtre de reconditionnement sans reconditionnements](images-fr/repack-no-repacks.png)
 
 Cliquez sur le bouton `Nouveau` pour démarrer un reconditionnement :
 
-![Formulaire de saisie du reconditionnement](images/repack-enter.png)
+![Formulaire de saisie du reconditionnement](images-fr/repack-enter.png)
 
-Depuis ici, vous pouvez saisir le nombre de paquets que vous souhaitez reconditionner, jusqu'à un maximum du nombre actuel de conditionnements en stock (représenté par le nombre à côté de `conditionnements disponibles`) — dans ce cas, 5 779 conditionnements sont disponibles.
+Depuis ici, vous pouvez saisir la `Quantité à reconditionner`, jusqu'à un maximum du nombre actuel de conditionnements en stock (affiché à côté de `Cond. utilisables`).
 
-Vous pouvez ensuite saisir une nouvelle taille de conditionnement, et un emplacement pour le nouveau stock (optionnel). Le `Nouveau nombre de conditionnements` est calculé automatiquement. Cliquez sur `Enregistrer` pour sauvegarder les modifications. Cliquer sur `Imprimer` vous permettra d'imprimer les détails de cette opération de reconditionnement.
+Vous pouvez ensuite saisir `Nouvelles Unités / Cond.`, et choisir un `Nouvel emplacement` pour le nouveau stock (optionnel). Le `Nouveau nombre de conditionnements` est calculé automatiquement. Cliquez sur `Enregistrer` pour sauvegarder les modifications. Cliquer sur `Exporter ou imprimer` vous permettra d'imprimer les détails de cette opération de reconditionnement.
 
 Les reconditionnements effectués depuis cet article de stock sont affichés dans une liste :
 
-![Liste des reconditionnements](images/repack-list.png)
+![Liste des reconditionnements](images-fr/repack-list.png)
 
-Cliquer sur l'une des lignes affichera les détails du reconditionnement et permettra de l'imprimer :
+Cliquer sur l'une des lignes affichera les détails du reconditionnement, y compris la taille de conditionnement et l'emplacement d'origine à côté des nouveaux, et permettra de l'imprimer avec `Exporter ou imprimer` :
 
-![Consulter un reconditionnement existant](images/repack-view.png)
+![Consulter un reconditionnement existant](images-fr/repack-view.png)
 
 Cliquez sur le bouton `Annuler` à tout moment pour fermer la fenêtre de reconditionnement.
 
@@ -239,17 +243,13 @@ La fonctionnalité `Ajuster` permet d'augmenter ou de diminuer le niveau de stoc
 
 Dans le coin supérieur droit de la page de détails de la ligne de stock, cliquez sur le bouton `Ajuster`.
 
-![Bouton Ajuster le stock](images/stock_adjust.png)
+![Bouton Ajuster le stock](images-fr/stock_adjust.png)
 
-Une nouvelle fenêtre s'ouvrira, où vous pouvez indiquer si vous souhaitez augmenter ou diminuer la quantité de conditionnements, et de combien.
+Une fenêtre `Ajustement de stock` s'ouvrira. Sous `Nombre de conditionnements à`, choisissez si vous souhaitez `Augmenter` ou `Diminuer` la quantité de conditionnements, et indiquez de combien. La fenêtre affiche le nombre actuel de conditionnements et le nombre après l'ajustement. Vous pouvez également modifier la `Date` de l'ajustement, pour enregistrer un ajustement survenu plus tôt.
 
-![Formulaire d'ajustement du stock](images/stock_adjust_form.png)
+![Formulaire d'ajustement du stock](images-fr/stock_adjust_form.png)
 
-Si vous avez configuré des [raisons d'ajustement d'inventaire](https://docs.msupply.org.nz/preferences:options?s[]=reasons) sur votre serveur central, vous devez également saisir une raison lors de l'ajustement de la quantité de conditionnements.
-
-Si c'est le cas, le champ de raison sera activé comme ci-dessous :
-
-![Nouvelle ligne de stock : saisir une raison](images/stock_new_reason.png)
+Si vous avez configuré des [raisons d'ajustement d'inventaire](https://docs.msupply.org.nz/preferences:options?s[]=reasons) sur votre serveur central, vous devez également sélectionner une `Raison` une fois le nombre de conditionnements saisi.
 
 Lorsque vous êtes prêt à ajuster le niveau de stock, cliquez sur le bouton `OK`. Vous verrez alors votre quantité de conditionnements mise à jour dans l'[onglet Détails](#onglet-details), et pourrez consulter l'ajustement dans l'[onglet Grand Livre](#onglet-grand-livre).
 

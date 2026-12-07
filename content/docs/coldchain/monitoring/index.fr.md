@@ -25,37 +25,38 @@ Pour toutes ces options, vous pouvez importer les données d'un fridge tag. Pour
 
 Choisissez `Chaîne du froid` > `MSurveillance` dans le panneau de navigation.
 
-![goto monitoring](images/goto_monitoring.png)
+![goto monitoring](images-fr/goto_monitoring.png)
 
-Cette page contient trois onglets, affichant différents apercus des données de controle des températures. L'onglet `Graphique` sera celui affiché par défaut.
+Cette page contient trois onglets, affichés dans l'en-tête de la page, affichant différents apercus des données de controle des températures. L'onglet `Graphique` sera celui affiché par défaut.
 
 ### Graphique
 
-![Apercu du graphique](images/chart_view.png)
+![Apercu du graphique](images-fr/chart_view.png)
 
-L'onglet Graphique montre un graphique avec tous les capteurs configurés. Vous pouvez filtrer les données par:
+L'onglet Graphique, `Température par capteur`, montre un graphique avec tous les capteurs configurés. Vous pouvez filtrer les données par:
 
 - Nom du capteur
 - Emplacement
-- Date/Période
+- Plage date/heure
 - Type d'anomalie
+- En attente
 
-Pour ajouter un filtre à la page, choisissez le filtre désiré dans le menu déroulant. Le filtre périodique s'appliquera à tous les onglets de la section de surveillance.
+Les filtres `Plage date/heure` et `En attente` sont affichés par défaut. Pour ajouter un autre filtre, cliquez sur `Ajouter un filtre` et choisissez-le dans la liste. Pour supprimer tous les filtres, cliquez sur `Réinitialiser`. Le filtre périodique s'appliquera à tous les onglets de la section de surveillance.
 
-<div class="note">Par défaut, les données des dernieres 24 heures sont affichées. Utilisez les champs date/heure pour observer une période de temps plus longue.</div>
+<div class="note">Par défaut, les données des dernieres 24 heures sont affichées. Utilisez le filtre <code>Plage date/heure</code> pour observer une période de temps plus longue.</div>
 
-![Filtre](images/chart_filter.png)
+![Filtre](images-fr/chart_filter.png)
 
 Si le capteur a enregistré une breche ou une anomalie - une icone apparaitra sur le tableau. Cliquez sur l'icone pour faire apparaitre l'information sur l'anomalie avec un bouton vous amenant vers la liste de toutes les breches.
 
-![Graphique des anomalies](images/chart_breach.png)
+![Graphique des anomalies](images-fr/chart_breach.png)
 
-S'affichent également sur le graphique les depassements de seuil de temperature de 2°C (zone rouge) et 8°C (zone bleue).
+S'affichent également sur le graphique des zones ombrées orange (en haut) et bleue (en bas). Elles représentent les seuils de température standard de 8°C et 2°C.
 
 <div class="note">Si vous avez configuré différentes valeurs de seuil, il est possible que vous voyiez des anomalies en dehors de l'éventail standard.</div>
 
 Si vous sélectionnez une période de temps longue, il est possible que s'affiche le message d'alerte suivant:
-![Alerte de graphique de chaîne du froid contenant trop de données](images/chart_view_too_much_data.png)
+![Alerte de graphique de chaîne du froid contenant trop de données](images-fr/chart_view_too_much_data.png)
 Pour éviter cela, sélectionnez une période plus courte ou choisissez un nombre de capteurs réduit.
 Seuls les premiers 8640 points de donnée s'affichent sur le graphique.
 
@@ -63,17 +64,16 @@ Seuls les premiers 8640 points de donnée s'affichent sur le graphique.
 
 L'onglet `Anomalies` montre les enregistrements de toutes les breches
 
-![Anomalies](images/breaches_list.png)
+![Anomalies](images-fr/breaches_list.png)
 
-La liste est divisée en 10 colonnes:
+La liste est divisée en 9 colonnes:
 
 | Colonne            | Description                                                                                                                    |
 | :----------------- | :----------------------------------------------------------------------------------------------------------------------------- |
-|                    | Une icone montrant une alerte si la breche est ignorée                                                                         |
+|                    | Une icône d'avertissement si l'anomalie n'a pas été prise en compte, ou une bulle avec le commentaire une fois prise en compte  |
 | **Statut**         | Le statut de la breche peut etre `Pris en compte` ou `Ignoré`                                                                  |
 | **Nom du capteur** | Nom du capteur                                                                                                                 |
 | **Emplacement**    | Emplacment actuel assigné au capteur                                                                                           |
-| **CCE**            | Nom de l'actif de la chaîne du froid auquel est rattaché le capteur                                                            |
 | **Début**          | Date et heure de début de l'anomalie                                                                                           |
 | **Fin**            | Date et heure de début de l'anomalie', si applicable                                                                           |
 | **Durée**          | La durée de l'anomalie, si elle s'est terminée. `En cours` s'affiche si la breche n'est pas terminée.                          |
@@ -84,15 +84,15 @@ You can filter the data displayed by:
 
 - Sensor name
 - Location
-- Date/Time Range
-- Type
+- Date/time range
+- Breach type
 - Unacknowledged
 
-To add a filter to the page, choose the required filter from the drop down. To remove any applied filters, click the `Remove all filters` option.
+To add a filter to the page, click `Add filter` and choose it from the list. To remove any applied filters, click `Clear all`.
 
-![Filter](images/breach_filter.png)
+![Filter](images-fr/breach_filter.png)
 
-<div class="note">By default, the `Unacknowledged` filter is shown on the breach list view page.
+<div class="note">By default, the `Date/time range` and `Unacknowledged` filters are shown on the breach list view page.
 </div>
 
 **Berlinger Fridge-tags and breach events**
@@ -102,36 +102,35 @@ To add a filter to the page, choose the required filter from the drop down. To r
 #### Acknowledging breaches
 
 From this list, you can choose to acknowledge a breach which then will stop the breach showing as a notification at the top of the page.
-If a breach has been unacknowledged you will see a red alert icon on the left of the row, like this:
+If a breach has been unacknowledged you will see a warning icon on the left of the row. Hovering over it shows the hint `Press to acknowledge this breach`:
 
-![Breach acknowledge button](images/breach_acknowledge_button.png)
+![Breach acknowledge button](images-fr/breach_acknowledge_button.png)
 
-Clicking the button will show a window, in this you can enter a comment to acknowledge the breach:
+Clicking the icon will show the `Acknowledge breach` window, in which you can enter a comment to acknowledge the breach:
 
-![Breach acknowledge dialog](images/breach_acknowledge.png)
+![Breach acknowledge dialog](images-fr/breach_acknowledge.png)
 
 If a breach is ongoing, i.e. it has not ended yet, then you are unable to acknowledge it yet, and the window is disabled:
 
-![Breach acknowledge ongoing](images/breach_acknowledge_ongoing.png)
+![Breach acknowledge ongoing](images-fr/breach_acknowledge_ongoing.png)
 
-Once a breach is acknowledged, the red alert icon is no longer shown for that breach row. Instead, a speech bubble icon is shown. Hovering over this (on the desktop / web version) or pressing it for a second (on tablets) will show the comment:
+Once a breach is acknowledged, the warning icon is no longer shown for that breach row. Instead, a speech bubble icon is shown. Hovering over this (on the desktop / web version) or pressing it for a second (on tablets) will show the comment:
 
-![Breach comment](images/breach_comment.png)
+![Breach comment](images-fr/breach_comment.png)
 
 ### Journal
 
 The log view shows a list of all temperature logs.
 
-![Logs](images/log_list.png)
+![Logs](images-fr/log_list.png)
 
-The list of temperature logs is divided into 6 columns:
+The list of temperature logs is divided into 5 columns:
 
 | Column          | Description                                                                                                                                                                            |
 | :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Date time**   | Date and time of the most recent activity for this sensor                                                                                                                              |
 | **Sensor name** | Name of the Sensor                                                                                                                                                                     |
 | **Location**    | Current location assigned to the sensor                                                                                                                                                |
-| **CCE**         | Name of the cold chain equipment item which the sensor is associated with                                                                                                              |
 | **Temperature** | The most recent temperature reported by the sensor                                                                                                                                     |
 | **Breach type** | If the sensor has had a breach, this shows the type of the most recent breach. This is a combination of Hot or Cold (shown by the icon and text colour) and Consecutive or Cumulative. |
 
@@ -139,27 +138,28 @@ You can filter the data displayed by:
 
 - Sensor name
 - Location
-- Date/Time Range
+- Date/time range
 - Breach type
+- Unacknowledged
 
-To add a filter to the page, choose the required filter from the drop down.
+To add a filter to the page, click `Add filter` and choose it from the list.
 
-![Filter](images/log_filter.png)
+![Filter](images-fr/log_filter.png)
 
-1. The list can display a fixed number of logs per page. On the bottom left corner, you can see how many logs are currently displayed on your screen.
+1. The list can display a fixed number of logs per page. The total number of logs is shown as `N rows` at the top right of the list.
 
-2. If you have more logs than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+2. If you have more logs than the current limit, you can navigate to the other pages by tapping on the page number or using the right or left arrows at the bottom of the page.
 
-3. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+3. You can also select a different number of rows to show per page from the table settings (the gear icon).
 
 ### Importing Fridge-tags
 
 If you are using Berlinger Fridge-tags, you can import the data directly into Open mSupply. To do this, insert the USB of the Fridge-tag into your computer.
-Then click the `Import Fridge-tag` button:
+Then click the `Import fridge sensor` button:
 
-![Import fridge tag](images/import_fridge_tag_button.png)
+![Import fridge tag](images-fr/import_fridge_tag_button.png)
 
-This will open a file browsing window, allowing you to select the `.txt` file of the Fridge-tag data. Simply click on the file and wait for the import to complete.
+This will open a file browsing window, allowing you to select the `.txt` or `.csv` file of the Fridge-tag data. Simply click on the file and wait for the import to complete.
 
 <div class="note">Currently supported devices are Fridge-tags and Q-Tags from Berlinger.</div>
 

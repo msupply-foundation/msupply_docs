@@ -36,6 +36,6 @@ Si vous ne trouvez pas le client que vous recherchez, contactez votre administra
 
 ## Voir les détails d'un client
 
-Cliquez sur l'un de vos clients pour voir ses détails.
+Cliquez sur l'un de vos clients pour voir ses détails. Les détails, tels que l'adresse, le code de facturation, le niveau d'approvisionnement et le fait que le client soit bloqué ou non, sont en lecture seule. Cliquez sur `OK` pour fermer la fenêtre.
 
 ![Name Detailed View](images/cust_detailedview_fr.png)

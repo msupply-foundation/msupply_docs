@@ -107,7 +107,7 @@ Vous ne pouvez supprimer que les expéditions avec un statut <code>NOUVEAU</code
 Dans l'exemple ci-dessous, du stock sera livré au client <b>Kamo Regional Warehouse</b>. 
 </div>
 
-![gif](images/os_select_customer.png)
+![gif](images-fr/os_select_customer.png)
 
 <div class="conseil">
 Vous pouvez savoir si un client utilise également mSupply dans son dépôt. Si c'est le cas, vous verrez cette icône <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> près du code du fournisseur. 
@@ -125,7 +125,7 @@ Si tout s'est bien passé, vous devriez voir le nom de votre client dans le coin
 
 Si vous avez sélectionné le mauvais client, vous pouvez modifier le nom du client dans le champ `Customer Name` ou le sélectionner dans la liste déroulante :
 
-![change customer](images/os_change_customer.png)
+![change customer](images-fr/os_change_customer.png)
 
 ### Saisir une référence client
 
@@ -191,7 +191,7 @@ Dans cette section, vous pouvez voir ou modifier un numéro de référence de tr
 
 Le status de la séquence se trouve dans le coin inférieur gauche de l'écran expédition.
 
-Les statuts passés sont mis en évidence en bleu, les statuts suivants apparaissent en gris.
+Le statut actuel est mis en évidence en orange, les statuts passés apparaissent en noir et les statuts suivants en gris.
 
 <figure>
 <img src="images/os_statussequence2.png" style="width:100%">
@@ -203,7 +203,7 @@ Les statuts passés sont mis en évidence en bleu, les statuts suivants apparais
 <figcaption align="center">Status Sequence: status actuel est </i><code>PICKED</code>.</figcaption>
 </figure>
 
-Il y a 6 statuts pour l'expédition :
+Il y a 7 statuts pour l'expédition :
 
 | Status        | Description                                                                                                                               | mSupply | Editable |
 | :------------ | ----------------------------------------------------------------------------------------------------------------------------------------- | :-----: | :------: |
@@ -211,16 +211,21 @@ Il y a 6 statuts pour l'expédition :
 | **Allocated** | L'allocation est confirmée. Les produits ne sont plus disponibles pour d'autres transferts mais font toujours partie de votre inventaire. |   sg    |    ✓     |
 | **Picked**    | Le transfert est prélevé et prêt à être expédié. Les produits font toujours partie de votre inventaire.                                   |   cn    |    ✓     |
 | **Shipped**   | Le transfert a été effectué et les produits ne font plus partie de votre inventaire.                                                      |   fn    |    ✓     |
-| **Delivered** | Votre client a reçu le transfert                                                                                                          |   fn    |          |
-| **Verified**  | Votre client a vérifié la quantité du transfert. Les produits font désormais partie de son inventaire.                                    |   fn    |          |
+| **Delivered** | Votre client a confirmé que le transfert a été livré                                                                                      |   fn    |          |
+| **Received**  | Votre client a reçu le transfert. Les produits font désormais partie de son inventaire.                                                   |   fn    |          |
+| **Verified**  | Votre client a vérifié la quantité du transfert.                                                                                          |   fn    |          |
 
-Si vous survolez le statut des séquences, une fenêtre d'historique des transferts s'affiche. Vous pouvez voir la date à laquelle un transfert est passé d'un statut à un autre.
+<div class="note">
+Les statuts Livré, Reçu et Vérifié ne s'appliquent que lorsque votre client est un autre dépôt utilisant Open mSupply. Ils sont définis automatiquement au fur et à mesure que votre client traite l'expédition entrante correspondante ; vous ne pouvez pas les choisir vous-même.
+</div>
+
+Si vous survolez le statut des séquences, une fenêtre `Historique des statuts` s'affiche. Vous pouvez voir la date à laquelle un transfert est passé d'un statut à un autre.
 
 <div class="imagetitle">
 Ce transfert a été créé, attribué et prélevé le 29/03/2022.
 </div>
 
-![Outbound status: hover](images/os_statussequence_hover.png)
+![Outbound status: hover](images-fr/os_statussequence_hover.png)
 
 ### Case à cocher Hold
 
@@ -230,11 +235,11 @@ Le fait de cocher la case `Hold` empêche la mise à jour du transfert sortant v
 
 ![Outbound checkbox](../../../images/holdcheckbox.png)
 
-### Bouton d'annulation et de confirmation
+### Retour à la liste et bouton de confirmation
 
-#### Bouton d'annulation
+#### Retour à la liste
 
-Tapez sur le bouton `Cancel` pour quitter la vue des transfert sortants et revenir à la liste des transferts sortants.
+Il n'y a pas de bouton `Fermer`. Pour revenir à la liste des transferts sortants, tapez sur `Livraisons sortantes` dans le fil d'Ariane en haut à gauche de l'écran, ou dans le menu de navigation.
 
 #### Bouton de confirmation
 
@@ -252,7 +257,7 @@ Il n'est pas nécessaire de mettre à jour un transfert pour qu'il passe au stat
 
 Comme indiqué ci-dessous, appuyez sur la flèche vers le bas du bouton `Confirm` et sélectionnez le statut dans lequel vous souhaitez que le transfert soit mis à jour.
 
-![Skip Status](images/os_confirmbutton_skipstatuses.png)
+![Skip Status](images-fr/os_confirmbutton_skipstatuses.png)
 
 ## Ajout de lignes à une expédition
 
@@ -260,7 +265,7 @@ Bouton de réapprovisionnement `Add Item` (en haut à droite).
 
 Une nouvelle fenêtre `Add Item` s'ouvre.
 
-![Add Item button](images/additembutton.png)
+![Add Item button](images-fr/additembutton.png)
 
 ### Sélectionner un article
 
@@ -272,9 +277,9 @@ Dans la fenêtre `Add Item` vous pouvez rechercher un élément par :
 
 Une fois que votre article est mis en évidence, tapez sur le nom ou appuyez sur `Enter`.
 
-![Add Item list](../../../images/adding-an-item-all.png)
-![Add Item by name](../../../images/adding-an-item-name.png)
-![Add Item by code](../../../images/adding-an-item-code.png)
+![Add Item list](../../../images/adding-an-item-all-fr.png)
+![Add Item by name](../../../images/adding-an-item-name-fr.png)
+![Add Item by code](../../../images/adding-an-item-code-fr.png)
 
 Une fois l'élément sélectionné, les informations suivantes s'affichent :
 
@@ -288,17 +293,15 @@ Une fois l'élément sélectionné, les informations suivantes s'affichent :
 <b>Example:</b> For the item *030453 - Amoxicillin 250mg tabs*, there are 3527 tabs available. 
 </div>
 
-![add item headers](images/additem_headers.png)
+![add item headers](images-fr/additem_headers.png)
 
-#### [Quantité] d'unités à délivrer en paquets de [Taille de l'emballage].
+#### Livrer [Quantité] [Unités]
 
 Dans le champ `Issue Quantity`, vous pouvez saisir la quantité que vous souhaitez délivrer à votre client.
 
-Par défaut, vous êtes invité à délivrer une quantité de **units**. Cependant, vous avez la possibilité de délivrer une quantité de paquets en changeant la valeur dans la deuxième liste déroulante (`Taille de l'emballage`).
+Par défaut, vous êtes invité à délivrer une quantité d'**unités** : la liste déroulante `Unités` à côté du champ `Livrer` affiche l'unité de l'article (ex. `Tab`). Vous pouvez délivrer une quantité d'emballages à la place en choisissant une taille d'emballage dans cette liste déroulante (ex. `Cond. de 12`).
 
-La valeur par défaut est `Any` lorsque vous délivrez des unités.
-
-![Outbound Issue quantity](images/os_issuequantityinunits.png)
+![Outbound Issue quantity](images-fr/os_issuequantityinunits.png)
 
 #### Liste des lots disponibles :
 
@@ -316,7 +319,7 @@ Il s'agit d'une liste de numéros de lots que vous avez en stock pour cet articl
 - **En attente**: Indiquer si un lot est en attente ou non. Il n'est pas possible d'émettre un lot en attente.
 - **Espace reservé**: La ligne de remplacement est utilisée lorsque la quantité à délivrer est supérieure au stock disponible.
 
-![List of available batch numbers](images/os_additem_listofbatches.png)
+![List of available batch numbers](images-fr/os_additem_listofbatches.png)
 
 ### Délivrer une quantité d'unités
 
@@ -327,13 +330,13 @@ Lors de la saisie d'un nombre dans le champ `Issue Quantity`, le système choisi
 Dans l'exemple ci-dessous, nous émettons 100 unités de l'article. Les 100 unités seront prélevées dans le même lot (deuxième ligne). Le premier lot n'a pas été sélectionné car il est périmé. 
 </div>
 
-![additem!](images/os_additem_issueunits.png)
+![additem!](images-fr/os_additem_issueunits.png)
 
 <div class="imagetitle">
 Dans cet autre exemple, nous émettons 1200 unités. Le système sélectionne deux lots avec des tailles d'emballage différentes. 
 </div>
 
-![additem!](images/os_additem_issueunitsthreebatches.png)
+![additem!](images-fr/os_additem_issueunitsthreebatches.png)
 
 Notez que dans cette liste, les lots qui sont disponibles pour la sélection sont affichés en premier et les lots qui ne le sont pas (en attente ou pas de stock disponible) sont affichés en dessous et dans une police grise.
 
@@ -342,12 +345,12 @@ Notez que dans cette liste, les lots qui sont disponibles pour la sélection son
 Vous pouvez décider de délivrer une quantité d'**emballages**. Pour ce faire, vous pouvez modifier la valeur de la liste déroulante `Taille de l'emballage`.
 
 <div class="imagetitle">
-Imaginons que votre client ne veuille que des emballages de 12 unités. Vous pouvez changer la valeur de la liste déroulante de `Any` à `12`. 
+Imaginons que votre client ne veuille que des emballages de 12 unités. Vous pouvez changer la liste déroulante `Unités` de l'unité de l'article (ex. `Sachet`) à `Cond. de 12`. 
 </div>
 
-![Alt Text](images/os_additem_switchtopack_1.png)
+![Alt Text](images-fr/os_additem_switchtopack_1.png)
 
-![Alt Text](images/os_additem_switchtopack_2.png)
+![Alt Text](images-fr/os_additem_switchtopack_2.png)
 
 Il vous est maintenant proposé d'émettre un certain nombre d'emballages de 12 unités. Seul(s) le(s) numéro(s) de lot avec une taille d'emballage de 12 unités peut(vent) être automatiquement délivré(s).
 
@@ -355,15 +358,15 @@ Il vous est maintenant proposé d'émettre un certain nombre d'emballages de 12 
 Dans l'exemple ci-dessous, nous délivrons 10 emballages de 12 unités :
 </div>
 
-![Alt Text](images/os_issuepacks_1.png)
+![Alt Text](images-fr/os_issuepacks_1.png)
 
 Puis passer aux paquets
 
-![Alt Text](images/os_issuepacks_2.png)
+![Alt Text](images-fr/os_issuepacks_2.png)
 
 Ce qui change la valeur `Émettre` tout en gardant la quantité totale :
 
-![Alt Text](images/os_issuepacks_3.png)
+![Alt Text](images-fr/os_issuepacks_3.png)
 
 <div class="remarque">
 <b></b> si vous avez déjà introduit une quantité d'unités et que vous passez à une quantité d'emballages, la quantité d'unités sera automatiquement convertie en la quantité correcte d'emballages.  
@@ -373,17 +376,17 @@ Lorsqu'une taille d'emballage est sélectionnée, les lignes de stock qui ont un
 
 ### Allocation manuelle
 
-Que vous ayez choisi de délivrer une quantité d'unités ou d'emballages, vous pouvez toujours modifier manuellement la quantité au niveau du numéro de lot directement avant d'appuyer sur OK.
+Que vous ayez choisi de délivrer une quantité d'unités ou d'emballages, vous pouvez toujours modifier manuellement la quantité au niveau du numéro de lot directement avant d'appuyer sur `Sauvegarder`.
 
 Il vous suffit de saisir ou de modifier la quantité dans la colonne `# Packs`.
 
-Le champ principal `Quantité à délivrer` sera automatiquement mis à jour avec la nouvelle quantité.
+Les totaux en bas de la fenêtre sont automatiquement mis à jour avec la nouvelle quantité.
 
 <div class="remarque">
  <b></b> Lors de l'allocation de quantités au niveau du numéro de lot, la quantité saisie est toujours une quantité d'emballages. 
 </div>
 
-![Répartition des quantités dans un envoi sortant](images/os_additem_manualallocation_1.png)
+![Répartition des quantités dans un envoi sortant](images-fr/os_additem_manualallocation_1.png)
 
 <figure>
 <img src="images/os_additem_manualallocation_2.png" style="width:100%" alt="Affectation manuelle d'un lot dans un envoi sortant">
@@ -400,37 +403,36 @@ Les lignes de remplacement peuvent être attribuées ultérieurement lorsque de 
 Étant donné qu'il n'y a pas de stock disponible pour les <i>042744-Diazepam Injection 5mg/ml Amp/2ml</i>, Le système délivre 100 unités dans le champ réservé. 
 </div>
 
-![Alt Text](images/os_additem_placeholder.png)
+![Alt Text](images-fr/os_additem_placeholder.png)
 
-Lorsque vous examinez une expédition, vous pouvez voir si une ligne d'expédition n'a pas été allouée ou a été partiellement allouée lorsqu'elle est surlignée en bleu.
+Lorsque vous examinez une expédition, vous pouvez voir si une ligne d'expédition n'a pas été allouée ou a été partiellement allouée lorsqu'elle est mise en évidence (une ligne teintée avec une barre colorée sur son bord gauche, et `Non alloué` dans la colonne `Lot`).
 
-![Alt Text](images/os_placeholderlines.png)
+![Alt Text](images-fr/os_placeholderlines.png)
 
 ### Confirmer l'article et la quantité
 
 Quand vous êtes satisfait de la quantité, vous pouvez appuyer sur :
 
-- le bouton `OK`. Vous êtes redirigé vers la vue Expédition sortante et votre article a été ajouté à la liste
-- le bouton `OK & Suivant` pour ajouter un autre article tout de suite
+- le bouton `Sauvegarder`. Vous êtes redirigé vers la vue Expédition sortante et votre article a été ajouté à la liste
+- le bouton `Sauvegarder & Suivant` pour ajouter un autre article tout de suite
 - le bouton `Annuler` si vous ne voulez plus ajouter l'article à l'expédition sortante
 
 ## Ajouter des lignes à une expédition sortante en utilisant une liste principale
 
 Appuyez sur le bouton `Ajouter depuis la liste principale` (coin supérieur droit).
 
-![Bouton Ajouter un article](images/os-add-from-master-list-button.png)
+![Bouton Ajouter un article](images-fr/os-add-from-master-list-button.png)
 
 Une nouvelle fenêtre `Listes principales` s'ouvre. Cela vous permet de sélectionner la liste principale requise. Cliquez simplement sur une des listes (si vous en avez de disponibles).
 Notez que les listes montrées sont celles qui sont visibles pour le client de l'expédition.
 
-![Bouton Ajouter un article](../../../images/add-item-master-lists.png)
+![Bouton Ajouter un article](../../../images/add-item-master-lists-fr.png)
 
-Cliquez sur `OK` sur l'invite :
-![Bouton Ajouter un article](../../../images/add-item-master-list-prompt.png)
+Sélectionnez la liste et cliquez sur `Sauvegarder`. Il n'y a pas d'invite de confirmation : les lignes sont ajoutées immédiatement.
 
 Vous aurez alors des lignes non allouées (espace réservé) ajoutées à votre expédition, qui ressemblera alors à ceci :
 
-![Bouton Ajouter un article](images/os-after-master-list.png)
+![Bouton Ajouter un article](images-fr/os-after-master-list.png)
 
 Comme vous pouvez le voir - toutes les quantités sont zéro. Vous pouvez suivre les étapes pour modifier ces lignes, comme détaillé ci-dessus.
 
@@ -463,7 +465,7 @@ Pour modifier une ligne d'expédition, appuyez dessus. La fenêtre `Modifier l'a
 Dans l'exemple ci-dessous, nous supprimons <i>trois lignes d'espace réservé</i>.
 </div>
 
-![delete outbound shipment line](images/delete_os_line.png)
+![delete outbound shipment line](images-fr/delete_os_line.png)
 
 <div class="tip">
  <b></b> Vous pouvez supprimer plusieurs lignes à la fois. Assurez-vous de vérifier ce qui est sélectionné avant d'effectuer l'action Supprimer. 
@@ -543,8 +545,9 @@ Une fois l'expédition confirmée :
 
 Si votre client utilise également mSupply, vous serez capable de voir quand ils recevront vos expéditions :
 
-- le statut deviendra `LIVRÉ` quand les marchandises sont reçues : votre client a confirmé qu'il a reçu vos marchandises
-- le statut deviendra `VÉRIFIÉ` quand l'expédition a été vérifiée par votre client. Les marchandises font maintenant partie de leur inventaire.
+- le statut deviendra `LIVRÉ` quand votre client confirme que l'expédition a été livrée
+- le statut deviendra `REÇU` quand votre client a reçu les marchandises. Les marchandises font maintenant partie de leur inventaire.
+- le statut deviendra `VÉRIFIÉ` quand l'expédition a été vérifiée par votre client.
 
 ## Traiter le retour de stock d'une expédition sortante
 
@@ -574,13 +577,13 @@ Les valeurs de `Quantité retournée` seront initialement `0` - vous pouvez ajus
 #### Avertissements
 
 Si vous oubliez d'entrer une `Quantité retournée` pour une ligne et cliquez sur `Étape suivante`, vous verrez ce message d'avertissement. Vous devrez ajouter une quantité retournée d'au moins une ligne. Vous pouvez cliquer sur `Annuler` si vous ne voulez plus traiter le retour de ce stock.
-![Select quantity warning](images/os_selectquantity_warning.png)
+![Select quantity warning](images-fr/os_selectquantity_warning.png)
 
 ### Fournir des raisons
 
 Une fois que vous êtes satisfait de vos quantités retournées, vous pouvez cliquer sur `Étape suivante`. La liste des lignes sera filtrée pour inclure seulement les lignes pour lesquelles vous avez fourni une quantité de retour. Dans cette vue, vous pouvez entrer une raison pour le retour de chaque ligne, et un commentaire supplémentaire.
 
-![Return lines](images/os_return_lines_modal.png)
+![Return lines](images-fr/os_return_lines_modal.png)
 
 ### Confirmer
 
@@ -591,12 +594,7 @@ Quand vous êtes satisfait des quantités et des raisons, vous pouvez appuyer su
 
 ## Visualiser une expédition sortante
 
-Lors de la visualisation d'une expédition spécifique, vous pouvez voir les lots sur cette expédition groupés par article ou avec chaque lot listé séparément.
-Pour changer le mode de vue, cliquez sur l'interrupteur `Grouper par article`.
-
-Quand groupé par article, vous pouvez développer l'article pour voir les lots individuels, ou utiliser le développement dans l'en-tête du tableau pour développer toutes les lignes groupées. Si vous cliquez sur un article vous verrez aussi tous les lots sélectionnés, comme montré dans cet exemple :
-
-![Grouper par article](images/os_group_by_item.png)
+Chaque lot de l'expédition est listé sur sa propre ligne. (L'interrupteur `Grouper par article` des versions précédentes n'est plus disponible.)
 
 Si vous n'avez pas assez de place sur votre écran, ou simplement n'êtes pas intéressé par certaines des colonnes montrées, vous avez l'option de cacher quelles colonnes sont montrées dans cette vue.
 
