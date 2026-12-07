@@ -655,7 +655,7 @@ If your customer is also using mSupply, you will be able to see when they'll rec
 
 ## Process return of stock from an Outbound Shipment
 
-Sometimes, stock sent via an Outbound Shipment will need to be returned. You can do this by creating an [Customer Return](../customer-returns).
+Sometimes, stock sent via an Outbound Shipment will need to be returned. You can do this by creating an [Customer Return](/docs/distribution/customer-returns/).
 
 1. Open the Outbound Shipment for which you would like to process the return of some or all of the stock
 2. Make sure that status is at least `SHIPPED`

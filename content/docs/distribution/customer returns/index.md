@@ -92,7 +92,7 @@ Customer Returns are created automatically, when a Supplier Return is created by
 
 ### Create from Outbound Shipment
 
-Often, you will be processing the return of goods that you sent via an Outbound Shipment. In this case, you can [create a Customer Return from the Outbound Shipment](../outbound-shipments/#process-return-of-stock-from-an-outbound-shipment) itself.
+Often, you will be processing the return of goods that you sent via an Outbound Shipment. In this case, you can [create a Customer Return from the Outbound Shipment](/docs/distribution/outbound-shipments/outbound-shipments/#process-return-of-stock-from-an-outbound-shipment) itself.
 
 ### Create manually
 

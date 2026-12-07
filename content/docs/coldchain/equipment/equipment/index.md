@@ -215,7 +215,7 @@ The `Details` tab shows the asset properties, in the `Asset properties` section.
 
 #### Status history
 
-The `Status history` tab shows the history of the functional status of the asset, and any [temperature mapping](/docs/coldchain/equipment/temperature_mapping/) entries. Each entry is shown as a card with the user, reason, observations and any documents. Entries can be filtered by date and by event (`All`, `Status change` or `Temperature mapping`).
+The `Status history` tab shows the history of the functional status of the asset, and any [temperature mapping](/docs/coldchain/equipment/temperature-mapping/) entries. Each entry is shown as a card with the user, reason, observations and any documents. Entries can be filtered by date and by event (`All`, `Status change` or `Temperature mapping`).
 
 Available functional statuses are:
 

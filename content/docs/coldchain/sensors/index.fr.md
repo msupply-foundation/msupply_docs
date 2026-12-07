@@ -41,7 +41,7 @@ L'utilisateur est un utilisateur mSupply standard, avec la configuration suivant
 
 <div class="warning">Lors de l'importation de Fridge-tags sur une tablette, Android 12 ou ultérieur est requis</div>
 
-Si vous utilisez des Fridge-tags Berlinger, vous pouvez importer les données directement dans Open mSupply. Pour ce faire, insérez l'USB du Fridge-tag dans votre ordinateur.
+Si vous utilisez des Fridge-tags Berlinger, vous pouvez importer les données directement dans Open mSupply. Pour ce faire, branchez la clé USB du Fridge-tag dans votre ordinateur.
 Cliquez ensuite sur le bouton `Importer les données des capteurs` de la page `Surveillance` :
 
 ![Importer fridge tag](images-fr/import_fridge_tag.png)
@@ -74,7 +74,7 @@ et enfin, confirmez les modifications :
 
 Les dispositifs Berlinger suivants sont compatibles avec Open mSupply :
 
-| Dispositifs             | Données d'anomalies affichées | Graphique de température affiché |
+| Dispositifs             | Données d'excursion affichées | Graphique de température affiché |
 | :---------------------- | :---------------------------- | :------------------------------- |
 | **Q-tag CLm doc**       | Oui                           | Oui                              |
 | **Q-tag CLm doc D**     | Oui                           | Oui                              |
@@ -114,9 +114,9 @@ Depuis cet écran, vous pouvez voir une liste de capteurs et vous pouvez modifie
 | **Numéro de série**    | Un identifiant unique pour le capteur                                                            |
 | **Niveau de batterie** | Lecture de batterie la plus récente, en pourcentage                                              |
 | **Dernier relevé**     | La température la plus récente rapportée par le capteur                                          |
-| **Date heure**         | Date et heure de la activité la plus récente pour ce capteur                                     |
+| **Date heure**         | Date et heure de l'activité la plus récente pour ce capteur                                      |
 | **Type de capteur**    | Le type de capteur, par exemple `mSupply` ou `Berlinger`                                         |
-| **Type d'anomalie**    | Si le capteur a eu une anomalie, cela montre le type de la anomalie la plus récente              |
+| **Type d'excursion**   | Si le capteur a connu une excursion, indique le type de l'excursion la plus récente              |
 
 Par défaut, seuls les capteurs actifs sont affichés. Désactivez l'interrupteur `Actif uniquement` dans la barre d'outils pour voir également les capteurs inactifs. Vous pouvez filtrer la liste par `Numéro de série` et `Emplacement`, et par `Type de capteur` depuis `Ajouter un filtre`.
 

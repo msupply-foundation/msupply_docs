@@ -47,7 +47,7 @@ Pour chaque inventaire, vous pouvez voir :
 Utilisez `Ajouter un filtre` au-dessus de la liste pour l'affiner, par exemple par statut. Le bouton `Exporter CSV` exporte la liste ; sa flèche propose également un export Excel.
 
 <div class="warning">
-Il est peu utile de conserver d'anciens inventaires avec le statut <code>NOUVEAU</code>, et cela peut même être dangereux, surtout si vous êtes sur le point de créer un nouvel inventaire contenant les mêmes articles. Si du temps s'est écoulé depuis la création de l'inventaire, les quantités instantanées et réelles sont presque certainement incorrectes. Pour des raisons de bonne gestion, il est recommandé de supprimer les anciens inventaires <code>NOUVEAU</code>.
+Il est peu utile de conserver d'anciens inventaires avec le statut <code>Créé</code>, et cela peut même être dangereux, surtout si vous êtes sur le point de créer un nouvel inventaire contenant les mêmes articles. Si du temps s'est écoulé depuis la création de l'inventaire, les quantités instantanées et réelles sont presque certainement incorrectes. Pour des raisons de bonne gestion, il est recommandé de supprimer les anciens inventaires <code>Créé</code>.
 </div>
 
 ## Inventaire initial
@@ -85,7 +85,7 @@ Une fenêtre `Nouvel inventaire` apparaît, proposant trois types d'inventaire :
 ![Inventaire : nouveau vide](images-fr/stocktake_new_blank_stocktake.png)
 
 <div class="note">
-Si la préférence de dépôt <a href="/docs/manage/facilities/#store-preferences">Gérer le statut VVM pour le stock</a> est activée, un filtre de statut VVM sera également disponible.
+Si la préférence de dépôt <a href="/fr/docs/manage/facilities/#preferences-du-depot">Gérer le statut VVM pour le stock</a> est activée, un filtre de statut VVM sera également disponible.
 </div>
 
 La fenêtre indique approximativement le nombre de lignes que comptera l'inventaire. Cliquez sur `Créer un inventaire` lorsque vous êtes prêt.
@@ -98,9 +98,17 @@ L'inventaire sera alors créé et les lignes de stock seront utilisées pour rem
 Ne vous inquiétez pas si un article manque dans votre inventaire nouvellement créé. Vous aurez la possibilité d'ajouter d'autres articles à votre inventaire par la suite.
 </div>
 
+### Inventaires aveugles
+
+Par défaut, un inventaire affiche le nombre de conditionnements attendu (théorique) à côté de chaque ligne pendant le comptage. Un **inventaire aveugle** masque ces chiffres attendus pendant le comptage, de sorte que le personnel n'enregistre que ce qu'il compte physiquement, sans être influencé par ce que le système attend. Cela aide à réduire les biais de comptage et donne une mesure plus juste de la précision de vos enregistrements de stock.
+
+Pendant le comptage d'un inventaire aveugle, les valeurs théoriques et les écarts sont masqués. Les quantités attendues et l'écart calculé restent enregistrés en arrière-plan, et redeviennent visibles une fois l'inventaire finalisé : vous pouvez ainsi examiner l'écart, qui est toujours repris dans le [rapport d'écarts d'inventaire](/docs/getting-started/reports/).
+
+Pour activer la fonction d'inventaire aveugle, activez la [préférence](/fr/docs/manage/facilities/#preferences-disponibles) de dépôt `Activer l'inventaire aveugle`. La fenêtre `Nouvel inventaire` affiche alors un message indiquant que l'inventaire aveugle est activé.
+
 #### Vaccins
 
-Si la préférence de dépôt [Gérer les vaccins en doses](/docs/manage/facilities/#store-preferences) est activée, vous verrez une colonne `Doses comptées`. Une colonne `Doses / Unité`, indiquant le nombre de doses par unité (ex. `Flacon`) pour les articles vaccins, est également disponible : elle est masquée par défaut, et vous pouvez l'afficher depuis les paramètres de colonnes du tableau.
+Si la préférence de dépôt [Gérer les vaccins en doses](/fr/docs/manage/facilities/#preferences-du-depot) est activée, vous verrez une colonne `Doses comptées`. Une colonne `Doses / Unité`, indiquant le nombre de doses par unité (ex. `Flacon`) pour les articles vaccins, est également disponible : elle est masquée par défaut, et vous pouvez l'afficher depuis les paramètres de colonnes du tableau.
 
 ![Ligne vaccin](images-fr/stocktake-vaccine-table.png)
 
@@ -112,7 +120,7 @@ Les lots de l'article qui ont du stock dans votre dépôt mais ne font pas encor
 
 Cliquez sur `Sauvegarder` pour enregistrer vos modifications, ou sur `Sauvegarder & Suivant` pour enregistrer et passer à l'article suivant.
 
-Si des [Variantes d'Articles](/docs/catalogue/items/#item-variants) sont configurées, vous pouvez sélectionner une variante via le panneau de sélection de Variante d'Article, qui affiche les variantes sous forme de cartes cliquables indiquant le nom de la variante, le fabricant et le type VVM (pour les vaccins). La sélection d'une variante définira automatiquement le fabricant. Vous pouvez également choisir `Saisie manuelle` pour saisir un fabricant manuellement.
+Si des [Variantes d'Articles](/fr/docs/catalogue/items/#variantes-d-articles) sont configurées, vous pouvez sélectionner une variante via le panneau de sélection de Variante d'Article, qui affiche les variantes sous forme de cartes cliquables indiquant le nom de la variante, le fabricant et le type VVM (pour les vaccins). La sélection d'une variante définira automatiquement le fabricant. Vous pouvez également choisir `Saisie manuelle` pour saisir un fabricant manuellement.
 
 ![Fenêtre de modification de l'inventaire](images-fr/stocktake_edit.png)
 
@@ -120,7 +128,7 @@ Vous pouvez utiliser le bouton `Ajouter un lot` pour ajouter d'autres lots d'un 
 
 ![Inventaire ajouter un lot](images-fr/stocktake_add_batch.png)
 
-<div class="note">Vous ne pouvez pas modifier la taille de paquet des lignes d'inventaire liées à une ligne de stock existante. Si vous souhaitez reconditionner, suivez les instructions dans <a href="/docs/inventory/stock-view/#repacking-stock">Reconditionnement</a>.</div>
+<div class="note">Vous ne pouvez pas modifier la taille de paquet des lignes d'inventaire liées à une ligne de stock existante. Si vous souhaitez reconditionner, suivez les instructions dans <a href="/fr/docs/inventory/stock-view/#reconditionner-le-stock">Reconditionnement</a>.</div>
 
 ### Saisir les raisons
 
@@ -151,7 +159,7 @@ Il existe plusieurs [types de raisons](https://docs.msupply.org.nz/preferences:o
 
 ### Statut VVM
 
-Vous pouvez mettre à jour de nombreuses informations sur la ligne de stock lors de votre inventaire, comme le numéro de lot, la date d'expiration et l'emplacement. Si vous utilisez la préférence de dépôt <a href="/docs/manage/facilities/#store-preferences">Gérer le statut VVM pour le stock</a>, vous pourrez également mettre à jour le statut VVM des articles vaccins.
+Vous pouvez mettre à jour de nombreuses informations sur la ligne de stock lors de votre inventaire, comme le numéro de lot, la date d'expiration et l'emplacement. Si vous utilisez la préférence de dépôt <a href="/fr/docs/manage/facilities/#preferences-du-depot">Gérer le statut VVM pour le stock</a>, vous pourrez également mettre à jour le statut VVM des articles vaccins.
 
 ![Statut VVM de l'inventaire](images-fr/stocktake_change_vvm.png)
 
@@ -175,7 +183,7 @@ S'il n'y a pas de lots avec du stock pour cet article, votre liste de lots sera 
 
 ![Inventaire ajouter un article sans lots](images-fr/stocktake_newitem_no_batches.png)
 
-<div class="tip">Lors de l'ajout d'un lot, la <code>Taille de conditionnement</code> et le <code>Prix de vente conditionnement</code> auront par défaut la valeur spécifiée par la <a href="https://docs.msupply.org.nz/items:item_basics:tab_storage?s%5B%5D=preferred&s%5B%5D=pack&s%5B%5D=size#preferred_pack_size">Taille de conditionnement préférée</a> et le <a href="https://docs.msupply.org.nz/items:item_basics:tab_general#default_sell_price_of_preferred_pack_size">Prix de vente par défaut de la taille de conditionnement préférée</a> si ceux-ci ont été spécifiés pour l'article actuel.</div>
+<div class="tip">Lors de l'ajout d'un lot, les champs <code>Unités / Cond.</code> et <code>Prix / Cond.</code> auront par défaut la valeur spécifiée par la <a href="https://docs.msupply.org.nz/items:item_basics:tab_storage?s%5B%5D=preferred&s%5B%5D=pack&s%5B%5D=size#preferred_pack_size">Taille de conditionnement préférée</a> et le <a href="https://docs.msupply.org.nz/items:item_basics:tab_general#default_sell_price_of_preferred_pack_size">Prix de vente par défaut de la taille de conditionnement préférée</a> si ceux-ci ont été spécifiés pour l'article actuel.</div>
 
 ## Imprimer la feuille d'inventaire
 
@@ -186,6 +194,12 @@ Lors de la consultation d'un inventaire spécifique, cliquez sur le bouton `Expo
 Une fenêtre `Sélectionner un formulaire` apparaît. Choisissez le rapport souhaité (par exemple une feuille d'inventaire, avec ou sans les quantités théoriques, ou un rapport d'écarts d'inventaire), puis cliquez sur `Imprimer` pour l'imprimer, ou sur `Télechargement PDF` pour l'enregistrer en fichier PDF.
 
 ![Menu d'impression](images-fr/stocktake_print_menu.png)
+
+## Documents justificatifs
+
+Vous pouvez joindre des documents justificatifs à un inventaire, par exemple une feuille de validation signée, une photo d'un comptage ou une feuille de pointage numérisée. Les preuves d'un comptage restent ainsi réunies avec l'enregistrement de l'inventaire.
+
+Pour ajouter un document, ouvrez l'onglet `Documents` de l'inventaire, utilisez l'option de téléversement et sélectionnez le fichier à joindre. Les documents téléversés sont listés avec leur **date de téléversement** et leur **taille de fichier**, pour que vous puissiez les distinguer d'un coup d'œil.
 
 ## Filtrer les lignes
 
@@ -200,6 +214,8 @@ Ou saisissez tout ou partie du nom d'un article :
 ![Filtrer par nom](images-fr/stocktake_filter_name.png)
 
 Vous pouvez également filtrer les lignes par `Emplacement` ou `Date d'expiration`.
+
+Si vous utilisez les [campagnes](/docs/manage/campaigns/), un filtre `Campagne` est disponible dans la vue de l'inventaire, pour savoir quel stock appartient à quelle campagne.
 
 ## Actions groupées
 

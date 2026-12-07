@@ -374,7 +374,7 @@ If you save a batch without a batch number or expiry date, you are asked whether
 
 **Additional vaccine columns**
 
-The batch card will have extra fields shown when certain preferences are enabled. These preferences are controlled in [Manage > Stores](/docs/manage/facilities/#editing-store-preferences).
+The batch card will have extra fields shown when certain preferences are enabled. These preferences are controlled in [Manage > Stores](/docs/manage/facilities/#store-preferences).
 
 The additional fields available with the `Display vaccine in doses` preference on are:
 
@@ -602,7 +602,7 @@ Once you have done this:
 
 ## Returning stock from an inbound shipment
 
-Sometimes, you might need to return stock that you received via an inbound shipment. You can do this by creating an [Supplier Return](../supplier-returns).
+Sometimes, you might need to return stock that you received via an inbound shipment. You can do this by creating an [Supplier Return](/docs/replenishment/supplier-returns/).
 
 1. Open the inbound shipment for which you would like to return some or all of the stock
 2. Make sure that status is at least `Delivered`

@@ -13,7 +13,7 @@ toc = true
 top = false
 +++
 
-L'une des tâches les plus importantes — mais aussi les plus simples — dans mSupply est de vérifier la quantité de stock disponible. Lorsque vous créez une Livraison Sortante et ajoutez un article, mSupply vous indique si vous avez suffisamment de stock. Mais à bien d'autres moments, vous pouvez avoir besoin de vérifier rapidement, et c'est très simple à faire.
+L'une des tâches les plus importantes, mais aussi les plus simples, dans mSupply est de vérifier la quantité de stock disponible. Lorsque vous créez une Livraison Sortante et ajoutez un article, mSupply vous indique si vous avez suffisamment de stock. Mais à bien d'autres moments, vous pouvez avoir besoin de vérifier rapidement, et c'est très simple à faire.
 
 ## Consulter le stock
 
@@ -25,26 +25,29 @@ Une liste détaillée de votre inventaire apparaît :
 
 ![Stock : liste](images-fr/stock_viewstock.png)
 
-| Colonne                       | Description                                                                                                                                                                                        |
-| :---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Code**                      | Code assigné à cet article dans mSupply                                                                                                                                                            |
-| **Nom**                       | C'est le nom par lequel mSupply fera référence à l'article                                                                                                                                         |
-| **Lot**                       | Numéro de lot de la ligne de stock                                                                                                                                                                 |
-| **Bloqué**                    | Indique si la ligne de stock est bloquée                                                                                                                                                           |
-| **Date d'expiration**         | Date d'expiration du lot. Notez que la date s'affiche en rouge s'il reste moins de quatre mois avant la date d'expiration.                                                                         |
-| **Statut VVM\***              | <p style="margin-bottom: 0">Indique la viabilité du vaccin.</p> <small>\*Activé via la préférence de dépôt [Gérer le statut VVM pour le stock](/docs/manage/facilities/#store-preferences)</small> |
-| **Code d'emplacement**        | Le code de l'emplacement où l'article est stocké dans votre dépôt                                                                                                                                  |
-| **Nom d'emplacement**         | Le nom de cet emplacement                                                                                                                                                                          |
-| **Unité**                     | L'unité de mesure de l'article                                                                                                                                                                     |
-| **Taille de conditionnement** | La taille de conditionnement de l'article (=nombre d'unités par conditionnement)                                                                                                                   |
-| **Qté conditionnements**      | Quantité totale de stock dans votre dépôt, en conditionnements                                                                                                                                     |
-| **Stock total**               | Quantité totale de stock dans votre dépôt, en unités                                                                                                                                               |
-| **Stock utilisable**          | Stock en dépôt utilisable (non alloué à la distribution), en unités                                                                                                                                |
-| **Coût conditionnement**      | Coût par conditionnement                                                                                                                                                                           |
-| **Prix / Cond.**              | Prix de vente par conditionnement                                                                                                                                                                  |
-| **Total**                     | Valeur totale du stock utilisable (`Qté conditionnements x Coût conditionnement`)                                                                                                                  |
-| **Fabricant**                 | Le fabricant de cet article en stock. Défini automatiquement lors de la sélection d'une variante d'article, ou peut être saisi manuellement                                                        |
-| **Fournisseur**               | Indique la source de cet article en stock                                                                                                                                                          |
+| Colonne                     | Description                                                                                                                                                                                        |
+| :-------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Code**                    | Code assigné à cet article dans mSupply                                                                                                                                                            |
+| **Nom**                     | C'est le nom par lequel mSupply fera référence à l'article                                                                                                                                         |
+| **Listes maîtresses**       | Affiche le nom de toutes les listes maîtresses auxquelles appartient cet article                                                                                                                   |
+| **Lot**                     | Numéro de lot de la ligne de stock                                                                                                                                                                 |
+| **Bloqué**                  | Indique si la ligne de stock est bloquée                                                                                                                                                           |
+| **Date d'expiration**       | Date d'expiration du lot. Notez que la date s'affiche en rouge s'il reste moins de quatre mois avant la date d'expiration.                                                                         |
+| **Date de fabrication**     | La date de fabrication du lot                                                                                                                                                                      |
+| **Statut PCV\***            | <p style="margin-bottom: 0">Indique la viabilité du vaccin.</p> <small>\*Activé via la préférence de dépôt [Gérer le statut VVM pour le stock](/fr/docs/manage/facilities/#preferences-du-depot)</small> |
+| **Code d'emplacement**      | Le code de l'emplacement où l'article est stocké dans votre dépôt                                                                                                                                  |
+| **Nom d'emplacement**       | Le nom de cet emplacement                                                                                                                                                                          |
+| **Unité**                   | L'unité de mesure de l'article                                                                                                                                                                     |
+| **Unités / Cond.**          | La taille de conditionnement de l'article                                                                                                                                                          |
+| **Nombre d'emballages**     | Quantité totale de stock dans votre dépôt, en conditionnements                                                                                                                                     |
+| **Stock total (unités)**    | Quantité totale de stock dans votre dépôt, en unités                                                                                                                                               |
+| **Stock disponible**        | Stock en dépôt disponible (non alloué à la distribution), en unités                                                                                                                                |
+| **Coût / Cond.**            | Coût par conditionnement                                                                                                                                                                           |
+| **Prix / Cond.**            | Prix de vente par conditionnement                                                                                                                                                                  |
+| **Coût total**              | Valeur totale du stock total (`Nombre d'emballages x Coût / Cond.`)                                                                                                                               |
+| **Fabricant**               | Le fabricant de cet article en stock. Défini automatiquement lors de la sélection d'une variante d'article, ou peut être saisi manuellement                                                        |
+| **Fournisseur**             | Indique la source de cet article en stock                                                                                                                                                          |
+| **Campagne**                | La [campagne](/docs/manage/campaigns/) à laquelle ce stock est alloué, le cas échéant                                                                                                              |
 
 ### Rechercher un article spécifique
 
@@ -54,6 +57,18 @@ Plusieurs filtres sont disponibles pour vous aider à trouver le stock recherch�
 
 Par défaut, la liste comporte un filtre `Statut d'expiration : Non expiré`, de sorte que le stock expiré est masqué. Supprimez ce filtre, ou utilisez `Réinitialiser`, pour voir tout votre stock.
 
+Si vous utilisez les [campagnes](/docs/manage/campaigns/), vous pouvez aussi filtrer la liste par `Campagne` pour n'afficher que le stock alloué à une campagne donnée, et trier la liste par campagne à l'aide de l'en-tête de colonne `Campagne`.
+
+### Grouper par article
+
+Pour réduire le nombre de lignes affichées dans le tableau, vous pouvez cliquer sur l'icône `Grouper par article` dans la barre d'outils en haut à droite du tableau :
+
+![Stock : filtre](images/stock_group_by_item.png)
+
+Les lignes de stock sont alors regroupées par article. Chaque ligne de groupe affiche le code de l'article et le nombre de lignes de stock du groupe, et vous pouvez la déplier pour voir les lignes de stock :
+
+![Stock : filtre](images-fr/stock_grouped_by_item.png)
+
 ### Exporter le stock
 
 La liste du stock peut être exportée en fichier CSV ou Excel. Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page) pour télécharger le fichier, ou utilisez sa flèche pour exporter vers Excel :
@@ -61,6 +76,8 @@ La liste du stock peut être exportée en fichier CSV ou Excel. Cliquez simpleme
 ![Bouton d'export](images/export.png)
 
 La fonction d'export téléchargera toutes les lignes de stock, pas seulement la page actuelle, si vous en avez plus de 20.
+
+Les données exportées incluent la colonne des campagnes (`Campagne`), pour que vous puissiez faire un rapport sur le stock par campagne dans votre tableur. Les exports incluent aussi le **nom et le code du dépôt** (dans les données elles-mêmes, dans le nom du fichier téléchargé et dans le nom de la feuille Excel), pour savoir clairement de quel dépôt proviennent les données lorsque vous travaillez avec des exports de plusieurs dépôts.
 
 ### Articles non standards
 
@@ -72,9 +89,9 @@ Dans ce cas :
 - L'article s'affiche maintenant dans votre liste d'articles
 - Vous pouvez émettre ce stock dans une livraison sortante ou une prescription
 
-Notez que l'article ne s'affichera que tant que vous avez du stock disponible — si vous émettez tout le stock, il n'apparaîtra plus dans votre liste d'articles.
+Notez que l'article ne s'affichera que tant que vous avez du stock disponible : si vous émettez tout le stock, il n'apparaîtra plus dans votre liste d'articles.
 
-Vous ne pouvez pas non plus commander davantage de cet article — il ne peut pas être ajouté à une livraison entrante manuelle ni à une commande interne.
+Vous ne pouvez pas non plus commander davantage de cet article : il ne peut pas être ajouté à une livraison entrante manuelle ni à une commande interne.
 
 ## Créer une nouvelle ligne de stock (ajustement positif)
 
@@ -98,13 +115,13 @@ Vous pouvez rechercher un article en :
 
 Cliquez sur le nom, ou utilisez les touches fléchées pour naviguer jusqu'à l'article souhaité et appuyez sur `Entrée`.
 
-Après avoir sélectionné un article, vous pouvez saisir les informations pour cette nouvelle ligne de stock. Les champs sont regroupés en sections `État des stocks`, `Lot & dates`, `Tarification`, `Rangement & conditionnement` et `Chaîne d'approvisionnement`. Vous devez au minimum fournir une quantité de paquets et une taille de paquet.
+Après avoir sélectionné un article, vous pouvez saisir les informations pour cette nouvelle ligne de stock. Les champs sont regroupés en sections `État des stocks`, `Lot & dates`, `Tarification`, `Rangement & conditionnement` et `Chaîne d'approvisionnement`. Vous devez au minimum fournir une quantité de conditionnements et une taille de conditionnement.
 
 ![Nouvelle ligne de stock : saisir les détails](images-fr/stock_new_details.png)
 
 Voir la page [Campagnes](/docs/manage/campaigns/) pour plus de détails sur la configuration des campagnes.
 
-<div class="tip">Lors de l'ajout d'un lot, la <code>Taille de conditionnement</code> et le <code>Prix de vente</code> auront par défaut la valeur spécifiée par la <a href="https://docs.msupply.org.nz/items:item_basics:tab_storage?s%5B%5D=preferred&s%5B%5D=pack&s%5B%5D=size#preferred_pack_size">Taille de conditionnement préférée</a> et le <a href="https://docs.msupply.org.nz/items:item_basics:tab_general#default_sell_price_of_preferred_pack_size">Prix de vente par défaut de la taille de conditionnement préférée</a> si ceux-ci ont été spécifiés pour l'article actuel.</div>
+<div class="tip">Lors de l'ajout d'un lot, les champs <code>Unités / Cond.</code> et <code>Prix de vente / Cond.</code> auront par défaut la valeur spécifiée par la <a href="https://docs.msupply.org.nz/items:item_basics:tab_storage?s%5B%5D=preferred&s%5B%5D=pack&s%5B%5D=size#preferred_pack_size">Taille de conditionnement préférée</a> et le <a href="https://docs.msupply.org.nz/items:item_basics:tab_general#default_sell_price_of_preferred_pack_size">Prix de vente par défaut de la taille de conditionnement préférée</a> si ceux-ci ont été spécifiés pour l'article actuel.</div>
 
 Certains champs ne s'affichent que s'ils sont activés :
 
@@ -118,9 +135,9 @@ Si c'est le cas, le champ `Raison` est obligatoire :
 
 ### Variante d'article
 
-Les [Variantes d'Articles](/docs/catalogue/items/#item-variants) seront disponibles pour la sélection si elles sont configurées dans votre système. Lorsque vous sélectionnez un article qui a des variantes, une fenêtre vous demande si le stock correspond à l'une d'elles. Elle affiche les variantes sous forme de cartes cliquables indiquant le nom de la variante, le fabricant, le type de stockage au froid et le type VVM (pour les vaccins). Cliquez sur une carte pour sélectionner cette variante, ou cliquez sur `Non, saisir les valeurs manuellement` pour saisir vous-même les détails.
+Les [Variantes d'Articles](/fr/docs/catalogue/items/#variantes-d-articles) seront disponibles pour la sélection si elles sont configurées dans votre système. Lorsque vous sélectionnez un article qui a des variantes, une fenêtre vous demande si le stock correspond à l'une d'elles. Elle affiche les variantes sous forme de cartes cliquables indiquant le nom de la variante, le fabricant, le type de stockage au froid et le type VVM (pour les vaccins). Cliquez sur une carte pour sélectionner cette variante, ou cliquez sur `Non, saisir les valeurs manuellement` pour saisir vous-même les détails.
 
-Les variantes d'articles incluent des informations de conditionnemnet — si votre nouvelle ligne de stock a une taille de conditionnement correspondante, le champ `Volume par conditionnement` sera automatiquement rempli.
+Les variantes d'articles incluent des informations de conditionnement : si votre nouvelle ligne de stock a une taille de conditionnement correspondante, le champ `Volume / Cond. (m³)` sera automatiquement rempli.
 
 ![Panneau variante d'article](images-fr/item-variant-slide.png)
 
@@ -130,9 +147,9 @@ Vous pouvez consulter et modifier le fabricant d'une ligne de stock. Le fabrican
 
 ### Volume par conditionnement
 
-Spécifiez le volume d'un seul conditionnement en mètres cubes. Cela est utilisé pour calculer l'espace de stockage disponible lorsque le stock est stocké dans un emplacement. Notez que vous devrez également enregistrer le volume de l'emplacement pour voir la [capacité restante](/docs/inventory/locations/#assigning-locations-to-stock) de l'emplacement.
+Spécifiez le volume d'un seul conditionnement en mètres cubes. Cela est utilisé pour calculer l'espace de stockage disponible lorsque le stock est stocké dans un emplacement. Notez que vous devrez également enregistrer le volume de l'emplacement pour voir la [capacité restante](/fr/docs/inventory/locations/#attribuer-des-emplacements-au-stock) de l'emplacement.
 
-Le champ `Volume total` ci-dessous affiche la valeur calculée du volume utilisé par cette ligne de stock, qui correspond au volume par paquet multiplié par le nombre de conditionnement (`Qté conditionnements`).
+Le champ `Volume total` ci-dessous affiche la valeur calculée du volume utilisé par cette ligne de stock, qui correspond au volume par conditionnement multiplié par le nombre de conditionnements (`Nombre d'emballages`).
 
 ### Donateur
 
@@ -140,7 +157,7 @@ Si la préférence globale [Permettre le suivi du stock par donateur](/docs/mana
 
 ### Doses
 
-Si la préférence de dépôt [Gérer les vaccins en doses](/docs/manage/facilities/#store-preferences) est activée, les détails de la ligne de stock d'un article vaccin affichent le nombre de doses à côté de la quantité de conditionnements et des chiffres de stock, par exemple `40 (1 200 doses)`.
+Si la préférence de dépôt [Gérer les vaccins en doses](/fr/docs/manage/facilities/#preferences-du-depot) est activée, les détails de la ligne de stock d'un article vaccin affichent le nombre de doses à côté de la quantité de conditionnements et des chiffres de stock, par exemple `40 (1 200 doses)`.
 
 ![Nouvelle ligne de stock : quantité de paquets avec doses](images-fr/pack_qty_with_doses.png)
 
@@ -156,9 +173,9 @@ Dans l'onglet principal `Détails`, vous pouvez consulter et modifier les propri
 
 ![Onglet détails du stock](images-fr/stock_detail_tab.png)
 
-Une fois satisfait de vos modifications, appuyez sur le bouton `Enregistrer` en bas à droite. Vous pouvez également utiliser le bouton `Annuler` pour réinitialiser vos modifications. Lorsqu'il n'y a aucune modification, le bouton affiche `Fermer` et vous ramène à la liste du stock.
+Une fois satisfait de vos modifications, appuyez sur le bouton `Sauvegarder` en bas à droite. Vous pouvez également utiliser le bouton `Annuler` pour réinitialiser vos modifications. Lorsqu'il n'y a aucune modification, le bouton affiche `Fermer` et vous ramène à la liste du stock.
 
-Notez que vous ne pouvez pas modifier `Qté conditionnements` ou `Taille de conditionnement` depuis cette vue ; ces valeurs sont affichées en lecture seule, avec `Cond. utilisable`, `Stock disponible` et `Stock total (unités)`. Vous pouvez le faire via les fonctions [Reconditionnement](#reconditionner-le-stock) et [Ajustements](#ajuster-le-niveau-de-stock).
+Notez que vous ne pouvez pas modifier `Nombre d'emballages` ou `Unités / Cond.` depuis cette vue ; ces valeurs sont affichées en lecture seule, avec `Cond. utilisable`, `Stock disponible` et `Stock total (unités)`. Vous pouvez le faire via les fonctions [Reconditionnements](#reconditionner-le-stock) et [Ajustements](#ajuster-le-niveau-de-stock).
 
 `Bloqué` : Pour mettre une ligne de stock en attente, cochez la case `Bloqué`. Une fois une ligne de stock mise en attente, elle ne peut plus être émise. Elle sera toujours incluse dans le calcul du stock disponible, mais les lignes de stock en attente ne sont pas disponibles pour l'émission dans les livraisons sortantes ni les prescriptions.
 
@@ -185,7 +202,7 @@ Pour voir les modifications apportées à cette ligne de stock, cliquez sur l'on
 
 ### Onglet Grand Livre
 
-L'onglet `Journal` affiche les modifications relatives au lot, telles que les changements d'emplacement ou de tarification. L'onglet `Grand Livre` affiche les mouvements de stock pour une ligne de stock particulière. Il peut s'agir de résultats d'Livraisons Entrantes/Sortantes, de Retours, de Reconditionnements ou d'Ajustements d'Inventaire. Pour chaque mouvement, vous pouvez voir le type et le numéro de la transaction, la quantité en unités (`Unités (total)`), la raison, le `Stock final` qui en résulte et l'utilisateur.
+L'onglet `Journal` affiche les modifications relatives au lot, telles que les changements d'emplacement ou de tarification. L'onglet `Grand livre` affiche les mouvements de stock pour une ligne de stock particulière. Il peut s'agir de résultats de Livraisons Entrantes/Sortantes, de Retours, de Reconditionnements ou d'Ajustements d'Inventaire. Pour chaque mouvement, vous pouvez voir le type et le numéro de la transaction, la quantité en unités (`Unités (total)`), la raison, le `Stock final` qui en résulte et l'utilisateur.
 
 <div class="imagetitle" style="margin-bottom: 40px;">Grand Livre, affichant les mouvements de stock de ce lot</div>
 
@@ -207,7 +224,7 @@ Pour mettre à jour le statut VVM de ce stock, cliquez sur le bouton `Nouveau st
 
 La fonctionnalité de reconditionnement permet de fractionner le stock en tailles de conditionnement plus petites, de le regrouper en tailles plus grandes ou de déplacer tout ou partie d'une ligne de stock vers un nouvel emplacement.
 
-Dans le coin supérieur droit de la page de détails de la ligne de stock, cliquez sur le bouton `Reconditionnement`.
+Dans le coin supérieur droit de la page de détails de la ligne de stock, cliquez sur le bouton `Reconditionner`.
 
 ![Bouton Reconditionner le stock](images-fr/stock_repack.png)
 
@@ -221,7 +238,8 @@ Cliquez sur le bouton `Nouveau` pour démarrer un reconditionnement :
 
 Depuis ici, vous pouvez saisir la `Quantité à reconditionner`, jusqu'à un maximum du nombre actuel de conditionnements en stock (affiché à côté de `Cond. utilisables`).
 
-Vous pouvez ensuite saisir `Nouvelles Unités / Cond.`, et choisir un `Nouvel emplacement` pour le nouveau stock (optionnel). Le `Nouveau nombre de conditionnements` est calculé automatiquement. Cliquez sur `Enregistrer` pour sauvegarder les modifications. Cliquer sur `Exporter ou imprimer` vous permettra d'imprimer les détails de cette opération de reconditionnement.
+Vous pouvez ensuite saisir `Nouvelles Unités / Cond.`, et choisir un `Nouvel emplacement` pour le nouveau stock (optionnel). Le `Nouveau nombre d'emballages` est calculé automatiquement.
+Cliquez sur `Sauvegarder` pour enregistrer les modifications. Cliquer sur `Exporter ou imprimer` vous permettra d'imprimer les détails de cette opération de reconditionnement.
 
 Les reconditionnements effectués depuis cet article de stock sont affichés dans une liste :
 
