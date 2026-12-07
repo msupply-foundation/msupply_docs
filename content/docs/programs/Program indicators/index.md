@@ -26,30 +26,30 @@ documentation
 
 1. Create a [program Internal
    Order](/docs/programs/requisitions/#creating-a-program-internal-order).
-2. Click on the Indicators tab
+2. Click on the `Indicators` tab
 
 ![Indicators tab](images/internal_order_indicator_tab.png)
 
 <div class='note'>
-HIV is only available on Programs where "HIV" has been enabled.
+The <code>Indicators</code> tab is only shown on a program Internal Order that is not an emergency order, whose supplier is an mSupply store, and whose program has indicators.
 </div>
 
-3. Click on one of the Program Indicator buttons (if more than one is available)
+3. Click on one of the indicators in the `Indicators` list on the left. The first indicator is selected when you open the tab. Each indicator is shown as its code and name, for example `Regimen Code1 - Patients on first-line regimen`.
 
 ![Indicators edit](images/internal_order_indicator_edit.png)
 
 From here you can enter in the data, as configured for each indicator of this
-program.
+program. Each value is saved automatically shortly after you stop typing; there is no save button. Once the Internal Order has been sent, the values can no longer be edited.
 
-If your store is a supplying store and the store preference `Use consumption &
-stock from customers for internal orders` is enabled
+If your store is a supplying store and the store preferences `Use consumption &
+stock from customers for internal orders` and `Show extra fields on requisitions` are enabled
 
 ![Use consumption & stock from customers for internal orders](images/consumption_data_pref.png)
 
-then you will also see a table showing summarised indicator data from your customer stores for the period.
+then you will also see a table showing summarised indicator data from your customer stores for the period. The table has a row for each customer store, with the customer's `Name`, a column for each value of the indicator (for example `Value` and `Comment`), and the `Date`.
 ![Indicator info](images/indicator_info_table.png)
 
-The previous and next buttons at the bottom allows you to navigate between the
+The `Previous` and `Next` buttons at the bottom allow you to navigate between the
 indicators.
 
 ## Manual Customer Requisitions
@@ -60,17 +60,20 @@ the tablet or laptop used by that store is no longer operational).
 The process of entering program indicators is as follows:
 
 1. Create a manual requisition to another store as described [here](/docs/distribution/requisitions/#manual-requisition)
-2. Click on the Indicators tab
+2. Click on the `Indicators` tab
 
 ![Indicators tab](images/indicators.png)
 
-3. Click on one of the Program Indicator buttons
+<div class='note'>
+As for Internal Orders, the <code>Indicators</code> tab is only shown on a program requisition that is not an emergency requisition, whose customer is an mSupply store, and whose program has indicators.
+</div>
+
+3. Click on one of the indicators in the `Indicators` list on the left
 
 ![Indicators edit](images/indicators_edit.png)
 
-From here you can enter in the data, as configured for each indicator of this program.
+From here you can enter in the data, as configured for each indicator of this program. As for Internal Orders, each value is saved automatically, and you can use the `Previous` and `Next` buttons to move between indicators. The values can be edited while the requisition is `New`. There is no table of customer data on a customer requisition.
 
 <div class='note'>
-    Only indicators which are set to active will show up for any requisition. This includes requisitions made with indicators which were previously active; they will no longer be displayed.
-    Indicator lines which don't have a value also not be displayed.
+    Indicator lines which don't have a value are not displayed. If an indicator has been made inactive after values were recorded for it, it is still shown on that requisition with the message <code>This indicator has been disabled by your administrator</code>, and its values can't be edited.
 </div>
