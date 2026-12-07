@@ -13,7 +13,7 @@ toc = true
 top = false
 +++
 
-On the central server you can import and export central data - such as items, stores, names, users and master lists - as Excel workbooks. You can set up a new system, or bring data in from somewhere else, without typing every record by hand.
+On the central server you can import and export central data - such as items, stores, names, users, master lists and program settings - as Excel workbooks. You can set up a new system, or bring data in from somewhere else, without typing every record by hand.
 
 The usual way to use it is:
 
@@ -97,7 +97,7 @@ When you edit the workbook:
 Some columns are only there to help you read the sheet, such as `item_name` beside `item_code`, or the date a record was created. These are **export-only columns**: you can edit or delete them, and the import ignores them.
 
 <div class="tip">
-Text columns are formatted as Text in Excel, so a code such as <code>007</code> keeps its leading zeros. If you paste in data from elsewhere, check codes haven't lost their leading zeros or been turned into dates.
+Text columns are formatted as Text in Excel, so a code such as <code>007</code> keeps its leading zeros. If you paste in data from elsewhere, check codes haven't lost their leading zeros or been turned into dates. A cell Excel holds as a date is imported as that date in any column, so a code Excel turned into a date imports as the date, not as what you typed. Format the column as Text and type the code again.
 </div>
 
 ### Cell values
@@ -107,6 +107,7 @@ Text columns are formatted as Text in Excel, so a code such as <code>007</code> 
 | **True or false** | `TRUE` or `FALSE` (any letter case), or `1` or `0`                                                                                                                           |
 | **Whole number**  | A whole number. `3.0` is read as 3; `3.5` is an error                                                                                                                        |
 | **Number**        | Any number, such as `-18.5`                                                                                                                                                  |
+| **Date**          | `YYYY-MM-DD`, such as `2027-01-31`, or a cell Excel holds as a date. A whole number, or a time with no date, is an error                                                     |
 | **Choice**        | One of the values listed for that column, in any letter case. If a new record leaves a required choice blank, or a choice is mistyped, the problem lists the values it takes |
 | **Blank cell**    | When changing a record: keeps the current value of a required column, and clears an optional one. When adding a record: required columns can't be blank                      |
 
@@ -117,7 +118,7 @@ A row finds the record it changes in one of two ways:
 - **By `id`.** A row with an id changes the record with that id. If no record has it, the row adds one with that id.
 - **By its lookup key**, such as an item's `code` or a user's `username`, when `id` is blank. If no record matches, the row adds a new one.
 
-If a row has both an id and a lookup key, they must belong to the same record. If you copy a row and change only its code, the import stops with an error rather than changing the wrong record's code. The exceptions are **units** and **master lists**: change the name on a row that keeps its id, and the import renames the record.
+If a row has both an id and a lookup key, they must belong to the same record. If you copy a row and change only its code, the import stops with an error rather than changing the wrong record's code. The exceptions are **units**, **master lists**, **name tags** and **period schedules**: change the name on a row that keeps its id, and the import renames the record.
 
 A row with a new id can't take a lookup key another record already has. If you copy a row and change only its id, the import stops with an error saying the code (or username) is already used, and by which record, such as `code CL9 is already used by New Clinic A (id …)`. If an earlier row of the same sheet added or changed that record, the error names that row instead: `code CL9 is already used by New Clinic A on row 3`. For a deleted user's username, it says the username is used by a deleted user. On a sheet whose lookup key is several columns, such as an item in a store, the error says the record already exists.
 
@@ -139,12 +140,15 @@ A sheet can refer to a record that an earlier sheet in the same file adds. For e
 
 Each table removes a record in one of two ways:
 
-- **By its active or disabled column.** Units, currencies, items and master lists are removed by setting `is_active` to `FALSE`. Stores are removed by setting `is_disabled` to `TRUE`. Nothing deletes them.
+- **By its active or disabled column.** Units, currencies, items and master lists are removed by setting `is_active` to `FALSE`. Stores are removed by setting `is_disabled` to `TRUE`. Nothing deletes them. Making a program's master list inactive does delete its program (see [Programs](#programs)).
+- **Not at all.** Period schedules and periods can't be removed by import, as requisitions refer to them.
 - **By a `delete` column.** Type `DELETE`, in capitals, in a row's `delete` cell to delete that record. Leave it blank to keep the record. Any other value stops the import, so a typo can't look like a delete that didn't happen.
 
 A `DELETE` row can keep the rest of the row as it was exported, but it can't change anything else at the same time. A `DELETE` row that finds no record is ignored.
 
 Some records can't be deleted while something else uses them. For example, you can't delete a location type that a location uses, or a name that appears on a shipment. The import tells you what's using it.
+
+Deleting some records deletes others with them. Deleting a name tag takes it off every name, so its rows on the `name_tag_join` sheet go too. Deleting a program setting deletes its order types.
 
 ## Importing data
 
@@ -215,22 +219,28 @@ Some problems stop the whole file before any row is checked:
 
 This section lists each table's columns. Tables import in this order:
 
-| Order | Sheet                   | What it holds                                                | Removed by      |
-| :---- | :---------------------- | :----------------------------------------------------------- | :-------------- |
-| 1     | `unit`                  | Units, such as tablet or bottle                              | `is_active`     |
-| 2     | `location_type`         | Location types, with their temperature range                 | `delete` column |
-| 3     | `currency`              | Currencies and their exchange rates                          | `is_active`     |
-| 4     | `name`                  | Facilities, suppliers, donors and other names (not patients) | `delete` column |
-| 5     | `store`                 | Stores                                                       | `is_disabled`   |
-| 6     | `user`                  | Users                                                        | `delete` column |
-| 7     | `item`                  | Items                                                        | `is_active`     |
-| 8     | `master_list`           | Master lists                                                 | `is_active`     |
-| 9     | `master_list_line`      | Items on master lists, with their prices                     | `delete` column |
-| 10    | `master_list_name_join` | Which names have which master lists                          | `delete` column |
-| 11    | `name_store_join`       | Which names each store can see                               | `delete` column |
-| 12    | `item_store_join`       | An item's price, margin and default location in a store      | `delete` column |
-| 13    | `user_store_join`       | Which stores each user can log in to                         | `delete` column |
-| 14    | `user_permission`       | Users' permissions in each store                             | `delete` column |
+| Order | Sheet                            | What it holds                                                | Removed by       |
+| :---- | :------------------------------- | :----------------------------------------------------------- | :--------------- |
+| 1     | `unit`                           | Units, such as tablet or bottle                              | `is_active`      |
+| 2     | `location_type`                  | Location types, with their temperature range                 | `delete` column  |
+| 3     | `currency`                       | Currencies and their exchange rates                          | `is_active`      |
+| 4     | `name`                           | Facilities, suppliers, donors and other names (not patients) | `delete` column  |
+| 5     | `store`                          | Stores                                                       | `is_disabled`    |
+| 6     | `user`                           | Users                                                        | `delete` column  |
+| 7     | `item`                           | Items                                                        | `is_active`      |
+| 8     | `master_list`                    | Master lists                                                 | `is_active`      |
+| 9     | `master_list_line`               | Items on master lists, with their prices                     | `delete` column  |
+| 10    | `master_list_name_join`          | Which names have which master lists                          | `delete` column  |
+| 11    | `name_store_join`                | Which names each store can see                               | `delete` column  |
+| 12    | `item_store_join`                | An item's price, margin and default location in a store      | `delete` column  |
+| 13    | `user_store_join`                | Which stores each user can log in to                         | `delete` column  |
+| 14    | `user_permission`                | Users' permissions in each store                             | `delete` column  |
+| 15    | `name_tag`                       | Name tags, which group names such as the stores of one level | `delete` column  |
+| 16    | `name_tag_join`                  | Which names have which tags                                  | `delete` column  |
+| 17    | `period_schedule`                | Period schedules                                             | Can't be removed |
+| 18    | `period`                         | The periods of each schedule                                 | Can't be removed |
+| 19    | `program_requisition_settings`   | Which stores order by each program, on which schedule        | `delete` column  |
+| 20    | `program_requisition_order_type` | The kinds of order a program's stores can place              | `delete` column  |
 
 In the tables below, **Required** means the column must have a value when a row adds a new record. "Or" means either column of a pair will do. Every table also has an `id` column, which is never required.
 
@@ -359,14 +369,31 @@ Found by `code`.
 
 Found by `name`.
 
-| Column                  | Required | Notes                                                                  |
-| :---------------------- | :------- | :--------------------------------------------------------------------- |
-| `name`                  | Yes      | Two active master lists can't share a name                             |
-| `code`                  |          | Must be unique when given                                              |
-| `description`           |          |                                                                        |
-| `is_active`             | Yes      | `FALSE` removes the master list from use                               |
-| `is_default_price_list` | Yes      | At most one master list can be the default price list                  |
-| `discount_percentage`   |          | The discount the list gives on its items, from 0 to 100. Blank is none |
+| Column                  | Required | Notes                                                                                 |
+| :---------------------- | :------- | :------------------------------------------------------------------------------------ |
+| `name`                  | Yes      | Two active master lists can't share a name                                            |
+| `code`                  |          | Must be unique when given                                                             |
+| `description`           |          |                                                                                       |
+| `is_active`             | Yes      | `FALSE` removes the master list from use                                              |
+| `is_default_price_list` | Yes      | At most one master list can be the default price list                                 |
+| `discount_percentage`   |          | The discount the list gives on its items, from 0 to 100. Blank is none                |
+| `is_program`            |          | `TRUE` makes the master list a program. A new master list isn't one unless you say so |
+| `is_immunisation`       |          | `TRUE` makes the program an immunisation program. Only for a program                  |
+| `elmis_code`            |          | The program's eLMIS code. Only for a program                                          |
+
+#### Programs
+
+A master list can be a program, so stores can order its items in program requisitions. The program has the master list's name. Its stores, schedule and order types are set on the [program settings](#program-settings) and [order types](#order-types) sheets.
+
+- **Renaming** a program's master list renames the program too, so permissions and program screens show the new name.
+- **Making the master list inactive** deletes its program, so stores can no longer order by it. Its program settings, order types, vaccine courses and permissions are kept, and making the master list active again brings the program back with them.
+- **`FALSE` in `is_program`** also deletes the program and keeps its settings, which no longer show in an export. The master list becomes an ordinary master list, and stays one if you make it inactive and active again. `TRUE` in `is_program` makes it a program again, with its settings.
+- An inactive master list can be made a program. Its program is deleted with it until you make the master list active.
+- The preview shows a master list that is a program as **_name_ (program)**, such as **Malaria (program)**.
+
+<div class="warning">
+Making a program's master list inactive, or setting <code>is_program</code> to <code>FALSE</code>, deletes the program without asking. Check the preview for rows marked <b>(program)</b> before you import.
+</div>
 
 ### Master list lines
 
@@ -456,6 +483,91 @@ A permission row is never updated: to change one, mark the old row `DELETE` and 
 
 You can't take away your own last **Server admin** permission, your last **Edit central data** permission, or your store access to your last store on this server.
 
+You can't give a new permission within a program whose master list is inactive or not a program, as it would do nothing. Permissions already within it are kept, and work again once the master list is an active program.
+
 <div class="tip">
 To see the permission names to use, export the <code>user_permission</code> table first. Each permission is written the way the import expects it.
+</div>
+
+### Name tags
+
+A tag groups names, such as the stores of one level, so a program's settings apply to the stores whose name has the tag. Found by `name`, in any letter case.
+
+| Column   | Required | Notes                                                                                                  |
+| :------- | :------- | :----------------------------------------------------------------------------------------------------- |
+| `name`   | Yes      | Two tags can't share a name, in any letter case. Change the name on a row with an id to rename the tag |
+| `delete` |          | `DELETE` deletes the tag and takes it off every name                                                   |
+
+You can't delete a tag that a program's settings use: delete the program's settings on the `program_requisition_settings` sheet first, then delete the tag in a later import. Settings kept by a master list that is no longer a program are deleted with the tag.
+
+### Names with tags
+
+Each row gives a tag to a name, such as a store's name. Found by the tag and name together.
+
+| Column                           | Required | Notes                                 |
+| :------------------------------- | :------- | :------------------------------------ |
+| `name_tag_name` or `name_tag_id` | Yes      |                                       |
+| `name_code` or `name_id`         | Yes      | The name's code, not the store's code |
+| `name_type`                      |          | The type of that name                 |
+| `delete`                         |          | `DELETE` takes the tag off the name   |
+| `name_name`                      |          | Export only                           |
+
+- Patients and the system's own names can't be given tags, and aren't exported.
+- A deleted name can't be given a tag.
+
+### Period schedules
+
+Found by `name`.
+
+| Column | Required | Notes                                                                                        |
+| :----- | :------- | :------------------------------------------------------------------------------------------- |
+| `name` | Yes      | Two schedules can't share a name. Change the name on a row with an id to rename the schedule |
+
+### Periods
+
+Each row is one period of a schedule, such as a month. Found by the schedule and the period's name together.
+
+| Column                                         | Required | Notes                                                         |
+| :--------------------------------------------- | :------- | :------------------------------------------------------------ |
+| `period_schedule_name` or `period_schedule_id` | Yes      |                                                               |
+| `name`                                         | Yes      | Such as `Jan 2027`. Can't be changed                          |
+| `start_date`                                   | Yes      | The period's first day, a date                                |
+| `end_date`                                     | Yes      | The period's last day, a date. Can't be before the start date |
+
+- A period's dates can't overlap another period of the same schedule.
+- You can change a period's dates, even if requisitions or R&R forms already use it. They keep the period and show its new dates. Moving an end date past today reopens the period, so no new R&R forms can be made for it until it ends.
+
+### Program settings
+
+Each row lets the stores whose name has a tag order by a program, in the periods of one schedule. Found by the program and tag together.
+
+| Column                                         | Required | Notes                                                       |
+| :--------------------------------------------- | :------- | :---------------------------------------------------------- |
+| `program_name` or `program_id`                 | Yes      | A master list that is a program (see [Programs](#programs)) |
+| `name_tag_name` or `name_tag_id`               | Yes      | A program has one setting for each tag                      |
+| `period_schedule_name` or `period_schedule_id` | Yes      | The schedule whose periods the stores order in              |
+| `delete`                                       |          | `DELETE` deletes the setting and its order types            |
+
+The settings of a master list that is no longer a program aren't exported, and a row naming that master list is an error. They're kept, and come back when the master list is made a program again.
+
+### Order types
+
+Each row is one kind of order a program setting's stores can place, such as a normal or an emergency order. Found by the program, tag and name together.
+
+| Column                           | Required | Notes                                                                                         |
+| :------------------------------- | :------- | :-------------------------------------------------------------------------------------------- |
+| `program_name` or `program_id`   | Yes      | With the tag, finds the program setting                                                       |
+| `name_tag_name` or `name_tag_id` | Yes      |                                                                                               |
+| `name`                           | Yes      | Matched in any letter case. Two order types of a setting can't share a name. Can't be changed |
+| `threshold_mos`                  | Yes      | Months of stock below which an item is ordered, 0 or more                                     |
+| `max_mos`                        | Yes      | Months of stock an order brings an item up to, 0 or more                                      |
+| `max_order_per_period`           | Yes      | How many orders of this type a store can place in a period, a whole number, 0 or more         |
+| `is_emergency`                   | Yes      | Whether it's an emergency order                                                               |
+| `max_items_in_emergency_order`   |          | How many items an emergency order can hold, a whole number, 0 or more. Blank is 0             |
+| `delete`                         |          | `DELETE` deletes the order type                                                               |
+
+An order type's name can't be changed, because requisitions keep their order type by its name.
+
+<div class="tip">
+To set up a program from scratch, use one workbook with these sheets: <code>master_list</code> (with <code>is_program</code> <code>TRUE</code>), <code>name_tag</code>, <code>name_tag_join</code> (giving the tag to each store's name), <code>period_schedule</code>, <code>period</code>, <code>program_requisition_settings</code> and <code>program_requisition_order_type</code>. Each sheet can refer to records the sheets before it add.
 </div>

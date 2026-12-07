@@ -26,6 +26,8 @@ The configuration changes needed when setting up a program are made on the centr
 
 - [Creating a program](https://docs.msupply.org.nz/items:programs#creating_a_program)
 
+On a [standalone Open mSupply Central Server](/docs/getting-started/central-server/), with no legacy mSupply central server, you set up a program by importing it: the master list, the name tags given to its stores, the period schedule and periods, its program settings and its order types. See [Import and export](/docs/manage/central-data/#programs).
+
 ## Creating a program Internal Order
 
 Let's create a program based Internal Order.
