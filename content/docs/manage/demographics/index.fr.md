@@ -2,7 +2,7 @@
 title = "Démographie"
 description = "Indicateurs démographiques"
 date = 2022-05-17T16:20:00+00:00
-updated = 2022-05-17T16:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 2
 sort_by = "weight"
@@ -13,7 +13,7 @@ toc = true
 top = false
 +++
 
-La section Démographie vous permet de consulter et de gérer les projections futures pour différents indicateurs démographiques. Ces données de population peuvent ensuite être utilisées pour estimer la capacité de stockage à froid requise pour les programmes de vaccination à venir.
+La section `Données démographiques` vous permet de consulter et de gérer les projections futures pour différents indicateurs démographiques. Ces données de population peuvent ensuite être utilisées pour estimer la capacité de stockage à froid requise pour les programmes de vaccination à venir.
 
 La gestion des données démographiques est uniquement disponible sur le [Serveur Central Open mSupply](/docs/getting-started/central-server).
 
@@ -25,35 +25,35 @@ Pour commencer, activez la préférence de dépôt `mobile : Utilise le module V
 
 ## Consulter les indicateurs démographiques
 
-Choisissez `Options` > `Données démographiques` dans le panneau de navigation.
+Choisissez `Gérer` > `Données démographiques` dans le panneau de navigation.
 
-![accéder à : démographie](images/goto_demographics.png)
+![accéder à : démographie](images-fr/goto_demographics.png)
 
 Une liste des indicateurs démographiques vous sera présentée :
 
-![indicateurs](images/indicators.png)
+![indicateurs](images-fr/indicators.png)
 
 Les colonnes suivantes sont affichées :
 
-| Colonne                | Description                                                                                     |
-| :--------------------- | :---------------------------------------------------------------------------------------------- |
-| **Nom**                | Le nom du indicateur démographique                                                              |
-| **Pourcentage**        | Pourcentage de la population générale inclus dans ce groupe démographique                       |
-| **Population**         | La population calculée pour ce groupe, basée sur le `Pourcentage`                               |
-| **Colonnes sur 5 ans** | Projections de population pour 5 années futures, basées sur les prévisions de `% de croissance` |
+| Colonne                      | Description                                                                                                       |
+| :--------------------------- | :---------------------------------------------------------------------------------------------------------------- |
+| **Nom**                      | Le nom de l'indicateur démographique                                                                              |
+| **Pourcentage**              | Pourcentage de la population générale inclus dans ce groupe démographique                                         |
+| **Population actuelle**      | La population calculée pour ce groupe, basée sur le `Pourcentage`                                                 |
+| **Année 1** à **Année 5**    | Projections de population pour 5 années futures, basées sur le pourcentage de croissance indiqué dans l'en-tête de chaque colonne |
 
 ## Pourcentage de croissance annuelle
 
-Pour chaque année, vous pouvez saisir le pourcentage de croissance démographique prévu. Il peut s'agir d'un nombre positif ou négatif. Au fur et à mesure que vous modifiez le pourcentage de croissance, les projections de population se mettent à jour.
+Pour chaque année, vous pouvez saisir le pourcentage de croissance démographique prévu dans la case de l'en-tête de la colonne de cette année (à côté de `Année 1`, `Année 2`, etc.). Il peut s'agir d'un nombre positif ou négatif. Au fur et à mesure que vous modifiez le pourcentage de croissance, les projections de population se mettent à jour.
 
-- Cliquez sur `Enregistrer` une fois satisfait de vos modifications
+- Cliquez sur `Sauvegarder` en bas de l'écran une fois satisfait de vos modifications
 - OU : Cliquez sur `Annuler` à tout moment pour annuler vos modifications
 
-## Population actuelle
+## Population générale
 
-Tous les calculs sont basés sur la `Population actuelle`. Pour commencer, saisissez la population actuelle :
+Tous les calculs sont basés sur la `Population générale` actuelle. Pour commencer, saisissez la population actuelle dans la colonne `Population actuelle` de la ligne `Population générale` :
 
-![population](images/population.png)
+![population](images-fr/population.png)
 
 ## Ajouter un nouvel indicateur
 
@@ -61,10 +61,10 @@ Pour ajouter un nouvel indicateur démographique, cliquez sur le bouton `Ajouter
 
 Cela ajoutera une nouvelle ligne au tableau. Vous pouvez maintenant saisir un nom pour le groupe démographique et le pourcentage de la population inclus.
 
-- Cliquez sur `Enregistrer` une fois satisfait de vos modifications
+- Cliquez sur `Sauvegarder` une fois satisfait de vos modifications
 - OU : Cliquez sur `Annuler` à tout moment pour annuler vos modifications
 
-![ajouter un nouvel indicateur](images/add_indicator.png)
+![ajouter un nouvel indicateur](images-fr/add_indicator.png)
 
 ## Permissions et restrictions
 

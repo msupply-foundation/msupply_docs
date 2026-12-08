@@ -2,7 +2,7 @@
 title = "Équipements"
 description = "Consulter les équipements."
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 52
 sort_by = "weight"
@@ -42,15 +42,15 @@ La liste des équipements est divisée en 7 colonnes :
 
 ![Page équipements](images-fr/assets_page.png)
 
-La liste peut afficher un nombre fixe d'équipements par page. Le nombre total d'équipements s'affiche sous la forme `N lignes` en haut à droite de la liste.
+La liste peut afficher un nombre fixe d'équipements par page. Le nombre total d'équipements est affiché sous la forme `N lignes` en haut à droite de la liste.
 
-Si vous avez plus d'équipements que la limite actuelle, vous pouvez naviguer vers d'autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche (coin inférieur droit).
+Si vous avez plus d'équipements que la limite actuelle, vous pouvez naviguer vers d'autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche (coin inférieur droit). Les numéros de page n'apparaissent que s'il y a plus d'une page.
 
-![Page](../../images/list_pagenumbers.png)
+![Page](../../images/list_pagenumbers-fr.png)
 
-Vous pouvez également sélectionner un nombre différent de lignes à afficher par page en utilisant l'option en bas à droite de la page.
+Vous pouvez également sélectionner un nombre différent de lignes à afficher par page à partir des paramètres du tableau (l'icône en forme d'engrenage en haut à droite de la liste).
 
-![Lignes par page](../../images/rows-per-page-select.png)
+![Lignes par page](../../images/rows-per-page-select-fr.png)
 
 #### Filtrer les équipements
 

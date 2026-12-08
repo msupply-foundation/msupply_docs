@@ -2,7 +2,7 @@
 title = "Emplacements"
 description = "Gérer vos emplacements"
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 1
 sort_by = "weight"
@@ -84,16 +84,18 @@ Le stock peut être attribué à un emplacement lors de la réception ou de l'aj
 
 Vous pouvez alors filtrer les emplacements selon le volume disponible, pour trouver facilement un emplacement ayant assez de place pour votre stock :
 
-![Sélecteur d'emplacement](images/location_picker.png)
+![Sélecteur d'emplacement](images-fr/location_picker.png)
 
-Vous pouvez filtrer la liste des emplacements affichés en saisissant du texte dans le champ en haut de cette fenêtre : les emplacements sont alors filtrés par nom et/ou par code.
-Les trois boutons en haut permettent de filtrer facilement par volume :
+Chaque emplacement de la liste indique la part de son volume déjà utilisée. Vous pouvez filtrer la liste des emplacements affichés en saisissant du texte dans le champ `Emplacement` : les emplacements sont alors filtrés par nom et/ou par code.
+Les trois onglets en haut de la liste permettent de filtrer facilement par volume :
 
-| Bouton     | Action                                                                                |
-| ---------- | ------------------------------------------------------------------------------------- |
-| Tout       | Affiche tous les emplacements                                                         |
-| Vide       | N'affiche que les emplacements qui ne contiennent aucun stock                         |
-| Disponible | Affiche les emplacements qui ont une capacité suffisante pour stocker la ligne de stock |
+| Onglet       | Action                                                                                                              |
+| ------------ | ------------------------------------------------------------------------------------------------------------------- |
+| `Tout`       | Affiche tous les emplacements                                                                                       |
+| `Vide`       | N'affiche que les emplacements qui ne contiennent aucun stock                                                       |
+| `Disponible` | Affiche les emplacements qui ont une capacité suffisante pour stocker la ligne de stock, et qui ne sont pas bloqués |
+
+Pour retirer l'emplacement du stock, cliquez sur le `x` dans le champ `Emplacement`.
 
 <div class="note">Le calcul de l'espace disponible nécessite que le volume correct de l'emplacement soit indiqué et que tout le stock de cet emplacement ait un <a href="/fr/docs/inventory/stock-view/#volume-par-conditionnement">volume enregistré</a></div>
 

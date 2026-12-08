@@ -2,7 +2,7 @@
 title = "Equipements"
 description = "Gestion des Equipements de la chaîne du froid"
 date = 2023-11-08T15:20:00+00:00
-updated = 2025-02-20
+updated = 2026-12-08
 draft = false
 weight = 10
 sort_by = "weight"
@@ -146,9 +146,9 @@ Cela se produit généralement lorsque votre fichier d'import contient un actif 
 
 #### Export
 
-Une liste des actifs existants peut être exportée au format CSV à l'aide du bouton `Exporter CSV`.
+Une liste des actifs existants peut être exportée au format CSV à l'aide du bouton `Exporter CSV`. La flèche à côté du bouton vous permet d'exporter plutôt vers Excel.
 
-![Bouton Exporter](images/export.png)
+![Bouton Exporter CSV, avec sa flèche pour exporter vers Excel](images-fr/export.png)
 
 ### Scanner un code QR
 
@@ -156,7 +156,7 @@ Un scanner de codes-barres connecté à Open mSupply est toujours à l'écoute t
 
 ![État du scanner](images-fr/equipment_scan.png)
 
-Si aucun scanner n'est connecté, référez-vous à la section [Scanners de code barre](/docs/settings/devices/#barcode-scanners) de la documentation `Paramètres` et configurez un scanner avant de continuer. Sur un appareil Android équipé d'un appareil photo, il existe également un bouton `Scanner`, qui utilise l'appareil photo pour un scan à chaque appui.
+Si aucun scanner n'est connecté, référez-vous à la section [Scanners de code barre](/fr/docs/settings/devices/#scanners-de-codes-barres) de la documentation `Paramètres` et configurez un scanner avant de continuer. Sur un appareil Android équipé d'un appareil photo, il existe également un bouton `Scanner`, qui utilise l'appareil photo pour un scan à chaque appui.
 
 Une fois que vous avez connecté un scanner, scannez un code QR.
 Si une correspondance est trouvée lors du scan, vous serez redirigé vers la page de détails de cet équipement de la chaîne du froid. Sinon, il pourra vous être proposé de créer un nouvel actif pour cette étiquette.
@@ -280,7 +280,7 @@ Pour vous aider à identifier les actifs, vous pouvez imprimer une étiquette av
 
 Cliquez simplement sur le bouton `Imprimer l'étiquette de l'équipement` et une étiquette avec un code QR sera imprimée, si vous avez configuré une imprimante d'étiquettes.
 
-Pour configurer une imprimante d'étiquettes, référez-vous à la section [Impression d'étiquettes](/docs/settings/devices/#label-printing) des pages Paramètres.
+Pour configurer une imprimante d'étiquettes, référez-vous à la section [Impression d'étiquettes](/fr/docs/settings/devices/#impression-d-etiquettes) des pages Paramètres.
 
 L'étiquette indiquera le code et le numéro de série, par exemple :
 

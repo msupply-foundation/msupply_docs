@@ -2,7 +2,7 @@
 title = "Livraisons sortantes"
 description = "Livrer du stock à vos clients."
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 3
 sort_by = "weight"
@@ -68,11 +68,11 @@ Tapez le nom d'un client dans le champ `Nom`. Toutes les livraisons de ce client
 
 ### Exporter les livraisons sortantes
 
-La liste des livraisons sortantes peut être exportée dans un fichier séparé par des virgules (csv). Cliquez simplement sur le bouton d'exportation (à droite, en haut de la page)
+La liste des livraisons sortantes peut être exportée dans un fichier séparé par des virgules (csv). Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page)
 
-![Export button](images/export.png)
+![Bouton Exporter](images-fr/export.png)
 
-et le fichier sera téléchargé. La fonction d'exportation télécharge toutes les livraisons sortantes, et pas seulement la page actuelle, si vous en avez plus de 20.
+et le fichier sera téléchargé. La flèche à côté du bouton vous permet d'exporter plutôt vers Excel. La fonction d'exportation télécharge toutes les livraisons sortantes, et pas seulement la page actuelle.
 
 ### Supprimer une livraison sortante
 
@@ -142,7 +142,7 @@ Dans l'exemple ci-dessous, nous livrons du stock à <b>Kamo Regional Warehouse</
 ![gif](images-fr/os_select_customer.png)
 
 <div class="conseil">
-Vous pouvez savoir si un client utilise également Open mSupply dans son dépôt s'il a une icône comme celle-ci <img src="images/is_msupplystoreicon.png" alt="Dépôt" style="width:auto"> à côté du code client. 
+Vous pouvez savoir si un client utilise également Open mSupply dans son dépôt s'il a une icône en forme de maison comme celle-ci <img src="images-fr/is_msupplystoreicon.png" alt="Dépôt" style="width:auto"> à côté du code client. Les clients qui n'utilisent pas Open mSupply ont une icône en forme de camion à la place.
 </div>
 
 2. Une fois que vous appuyez sur `Entrée` ou que vous cliquez sur un client, votre livraison sortante est automatiquement créée
@@ -291,7 +291,7 @@ Elle se trouve dans le coin inférieur gauche, à gauche de la séquence des sta
 
 Cocher la case `Bloqué` empêche la livraison sortante de passer au statut suivant.
 
-![Outbound checkbox](../../../images/holdcheckbox.png)
+![Outbound checkbox](../../../images/holdcheckbox-fr.png)
 
 ### Retour à la liste et bouton Confirmer
 
@@ -703,6 +703,6 @@ Chaque lot de la livraison est affiché sur sa propre ligne. (L'interrupteur `Gr
 
 Si vous manquez de place sur votre écran, ou si certaines des colonnes affichées ne vous intéressent pas, vous pouvez masquer des colonnes dans cette vue.
 
-Cliquez sur le bouton `Modifier les colonnes` en haut à droite du tableau. La liste des colonnes disponibles s'affiche : cochez les colonnes que vous voulez voir. Les options choisies sont enregistrées pour le navigateur actuel : la prochaine fois que vous consulterez une livraison sortante, vous ne verrez que les colonnes sélectionnées.
+Cliquez sur le bouton `Modifier les colonnes` (une icône) en haut à droite du tableau. La liste des colonnes disponibles s'affiche : cliquez sur l'icône en forme d'œil d'une colonne pour l'afficher ou la masquer. Vous pouvez également déplacer et épingler des colonnes, et utiliser `Afficher tout`, `Cacher tout` ou `Réinitialiser l'ordre`. Les options choisies sont enregistrées pour le navigateur actuel : la prochaine fois que vous consulterez une livraison sortante, vous ne verrez que les colonnes sélectionnées.
 
-![Hide column button](../../../images/table_filter_button.png)
+![Hide column button](../../../images/table_filter_button-fr.png)
