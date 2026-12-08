@@ -19,6 +19,8 @@ Base Immunization Programs are configured in the mSupply central server.
 
 For GAPS functionality, you will only need to configure a new Master List, and mark it as an Immunization Program.
 
+On a [standalone Open mSupply Central Server](/docs/getting-started/central-server/), with no legacy mSupply central server, import the master list instead, with `is_program` and `is_immunisation` set to `TRUE`. See [Import and export](/docs/manage/central-data/#programs).
+
 ![OG immunisation program](images/og_immunisation_program.png)
 
 For Immunization [Patient Programs](/docs/programs/patient-programs/), contact your administrator to get set up.
