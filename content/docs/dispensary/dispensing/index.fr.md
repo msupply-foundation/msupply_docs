@@ -2,7 +2,7 @@
 title = "Dispensation"
 description = "Dispenser des articles aux patients."
 date = 2022-03-19
-updated = 2026-09-14T00:00:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 3
 sort_by = "weight"
@@ -39,27 +39,28 @@ Depuis cet écran, vous pouvez :
 
 ### Liste des enregistrements de délivrance
 
-1. La liste des enregistrements de délivrance est divisée en 5 colonnes :
+1. La liste des enregistrements de délivrance est divisée en 6 colonnes :
 
-| Colonne              | Description                            |
-| :------------------- | :------------------------------------- |
-| **Nom**              | Nom du patient                         |
-| **Statut**           | Statut actuel de la prescription       |
-| **Numéro**           | Numéro de référence de la prescription |
-| **Date de création** | Date de création de la prescription    |
-| **Commentaire**      | Commentaire de la prescription         |
+| Colonne                | Description                                                          |
+| :--------------------- | :------------------------------------------------------------------- |
+| **Nom**                | Nom du patient                                                       |
+| **Statut**             | Statut actuel de la prescription                                     |
+| **Numéro**             | Numéro de la prescription                                            |
+| **Date de délivrance** | Date de la prescription (la date antidatée, si une date a été fixée) |
+| **Référence**          | Référence de la prescription                                         |
+| **Commentaire**        | Une icône de commentaire, si la prescription a un commentaire        |
 
-2. La liste peut afficher un nombre fixe de prescriptions par page. Dans le coin inférieur gauche, vous pouvez voir combien de prescriptions sont actuellement affichées sur votre écran.
+2. La liste peut afficher un nombre fixe de prescriptions par page. Le nombre total de prescriptions est affiché sous la forme `N lignes` en haut à droite de la liste.
 
-![Indicateur du nombre de prescriptions actuellement affichées sur la page](images/os_list_showing.png)
+![Nombre de lignes indiquant le nombre total de prescriptions de la liste](images-fr/os_list_showing.png)
 
-3. Si vous avez plus de prescriptions que la limite actuelle, vous pouvez naviguer vers les autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche (coin inférieur droit).
+3. Si vous avez plus de prescriptions que la limite actuelle, vous pouvez naviguer vers les autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche (coin inférieur droit). Les numéros de page ne s'affichent que s'il y a plus d'une page.
 
-![Commandes de navigation entre les pages de la liste des prescriptions, avec les numéros de page et les flèches](images/os_list_pagenumbers.png)
+![Commandes de navigation entre les pages de la liste des prescriptions, avec les numéros de page et les flèches](images-fr/os_list_pagenumbers.png)
 
-4. Vous pouvez également choisir un nombre différent de lignes à afficher par page en utilisant l'option en bas à droite de la page.
+4. Vous pouvez également choisir un nombre différent de lignes à afficher par page dans les paramètres du tableau (l'icône en forme d'engrenage en haut à droite de la liste).
 
-![Liste déroulante du nombre de lignes par page, en bas à droite de la liste des prescriptions](images/rows-per-page-select.png)
+![Paramètres du tableau ouverts depuis l'icône en forme d'engrenage, affichant le choix du nombre de lignes par page](images-fr/rows-per-page-select.png)
 
 ### Rechercher une prescription
 
@@ -73,9 +74,11 @@ Le filtre du numéro de facture nécessite une correspondance exacte : recherche
 
 ### Exporter les prescriptions
 
-La liste des prescriptions peut être exportée vers un fichier séparé par des virgules (csv). Cliquez simplement sur le bouton d'exportation (à droite, en haut de la page) et le fichier sera téléchargé.
-La fonction d'exportation téléchargera toutes les prescriptions, pas seulement la page actuelle, si vous en avez plus de 20. Les prescriptions sont exportées selon l'ordre de tri sélectionné dans le tableau, mais vous pouvez bien sûr facilement trier la liste dans Excel ou dans tout autre programme avec lequel vous ouvrez le fichier .csv.
-![Bouton d'exportation pour télécharger les prescriptions dans un fichier CSV](images/export.png)
+La liste des prescriptions peut être exportée vers un fichier séparé par des virgules (csv). Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page) et le fichier sera téléchargé. La flèche à côté du bouton vous permet d'exporter plutôt vers Excel.
+
+![Bouton Exporter CSV, avec sa flèche pour exporter vers Excel](images-fr/export.png)
+
+La fonction d'exportation téléchargera toutes les prescriptions, pas seulement la page actuelle. Les prescriptions sont exportées de la plus récente à la plus ancienne, quel que soit l'ordre de tri du tableau, mais vous pouvez bien sûr facilement trier la liste dans Excel ou dans tout autre programme avec lequel vous ouvrez le fichier .csv.
 
 ### Supprimer une prescription
 
@@ -593,9 +596,9 @@ Si une prescription a déjà été vérifiée, elle ne peut pas être supprimée
 Cela se fait avec le bouton `Annuler dispensation` dans le volet latéral.
 ![Bouton d'annulation dans la section Actions du volet latéral, pour annuler une prescription vérifiée](images-fr/prescriptions_cancel_button.png)
 
-Une fois annulée, une prescription reste affichée dans la liste des prescriptions, mais avec le statut `ANNULÉ`.
+Une fois annulée, une prescription reste affichée dans la liste des prescriptions, mais avec le statut `Annulé`, et la ligne est grisée.
 
-![Prescription de la liste affichant le statut Annulé](images/prescription_cancelled.png)
+![Prescription de la liste affichant le statut Annulé](images-fr/prescription_cancelled.png)
 
 ## Paiement
 

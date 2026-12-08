@@ -2,7 +2,7 @@
 title = "GAPS"
 description = "Système de planification de l'analyse des écarts"
 date = 2023-11-08T15:20:00+00:00
-updated = 2023-11-08T15:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 15
 sort_by = "weight"
@@ -89,7 +89,7 @@ La demande prévue de capacité des ECF du pays peut être déterminée en :
 
 Pour calculer la capacité d'ECF nécessaire au stockage des vaccins, il faut savoir combien d'espace chaque dose occupe dans les ECF.
 
-Le volume nécessaire pour stocker chaque type de vaccin peut être enregistré dans le [catalogue des articles](/docs/catalogue/items/#packaging-1).
+Le volume nécessaire pour stocker chaque type de vaccin peut être enregistré dans le [catalogue des articles](/docs/catalogue/items/#general).
 
 Les volumes des conditionnements primaire, secondaire et tertiaire peuvent être enregistrés, de sorte que le niveau de conditionnement approprié à chaque établissement soit utilisé pour calculer ses besoins en volume de stockage.
 
@@ -117,7 +117,7 @@ Chaque établissement peut soumettre un instantané de ses propres données de `
 
 Ces données de population sont ensuite agrégées au niveau central pour constituer un instantané de la population nationale.
 
-![Détail du dépôt de l'entrepôt régional de vaccins avec le champ Population desservie mis en évidence](images/store_population_served.png)
+![Propriétés du dépôt Hillside Health Centre avec le champ Population desservie mis en évidence](images-fr/store_population_served.png)
 
 <div class="note">Pour que les calculs de demande restent pertinents, les données de <span style="font-family: monospace;color: #e05434; background-color: #fafafa;">Population desservie</span> doivent être renouvelées périodiquement, par exemple chaque année.
 <br>
@@ -130,15 +130,15 @@ Les `indicateurs démographiques` servent à déterminer quel pourcentage de l'i
 
 Les `indicateurs démographiques` sont définis au niveau central dans la section [Données démographiques](/fr/docs/manage/demographics/#ajouter-un-nouvel-indicateur).
 
-![Page Données démographiques affichant les indicateurs démographiques avec les colonnes nom et pourcentage](images/demographics_population_indicators.png)
+![Page Données démographiques avec le pourcentage de chaque indicateur démographique mis en évidence](images-fr/demographics_population_indicators.png)
 
 #### Taux de croissance démographique
 
 Pour établir des prévisions au-delà de l'année en cours, il est nécessaire d'estimer la croissance démographique annuelle.
 
-La `croissance démographique` peut être indiquée pour les 5 prochaines années dans la section [Données démographiques](/fr/docs/manage/demographics/#pourcentage-de-croissance-annuelle).
+La `croissance démographique` peut être indiquée pour les 5 prochaines années dans la section [Données démographiques](/fr/docs/manage/demographics/#pourcentage-de-croissance-annuelle). Le taux de croissance de chaque année se saisit dans l'en-tête de sa colonne (`Année 1` à `Année 5`), et la population prévue pour cette année s'affiche en dessous.
 
-![Page Données démographiques affichant la croissance démographique avec des projections sur cinq ans](images/demographics_population_growth.png)
+![Page Données démographiques avec les taux de croissance mis en évidence dans les en-têtes des colonnes Année 1 à Année 5, et la population prévue pour chaque année](images-fr/demographics_population_growth.png)
 
 ### 3. Définir le programme national de vaccination
 
@@ -153,7 +153,7 @@ Pour cela, il faut :
 
 Les différents calendriers de vaccination qui font partie du programme national de vaccination sont définis au niveau central dans la section [Programmes > Vaccinations](/docs/programs/immunisations/#vaccine-courses).
 
-![Programme de vaccination affichant la liste des calendriers de vaccination avec des cases à cocher pour la sélection](images/program_vaccine_courses.png)
+![Programme de vaccination affichant la liste des calendriers de vaccination avec leur cible démographique et leur nombre de doses](images-fr/program_vaccine_courses.png)
 
 #### Définir les variables des calendriers de vaccination
 
@@ -166,7 +166,9 @@ Les variables à définir comprennent :
 - Le taux de déperdition
 - Le nombre de doses nécessaires pour compléter le calendrier de vaccination
 
-![Fenêtre de modification d'un calendrier de vaccination affichant la cible démographique, le taux de couverture, le taux de déperdition et le schéma des doses](images/program_vaccine_courses_detail.png)
+Ces variables se définissent dans l'onglet `Détails du schéma` de la fenêtre du calendrier de vaccination, et la case `Inclure dans les calculs des besoins (GAPS)` doit être cochée pour que le calendrier soit pris en compte dans la prévision. Les taux de couverture et de déperdition peuvent aussi être définis pour chaque dépôt dans l'onglet `Taux par dépôt`.
+
+![Fenêtre de modification d'un calendrier de vaccination, sur l'onglet Détails du schéma, affichant la cible démographique, le taux de couverture, le taux de déperdition et le schéma des doses](images-fr/program_vaccine_courses_detail.png)
 
 ### 4. Examiner la demande prévue
 

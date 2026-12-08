@@ -2,14 +2,14 @@
 title = "Diagnostic et résolution des problèmes"
 description = "Diagnostic et résolution des problèmes liés à une installation Open mSupply"
 date = 2023-11-10T16:20:00+00:00
-updated = 2023-11-10T16:20:00+00:00
+updated = 2026-12-08
 draft = false
 weight = 50
 sort_by = "weight"
 template = "docs/page.html"
 
 [extra]
-lead = "Si vous rencontrez des difficultés pour configurer ou utiliser une installation Open mSupply, voici quelques pistes de re."
+lead = "Si vous rencontrez des difficultés pour configurer ou utiliser une installation Open mSupply, envisagez ces mises à jour et correctifs."
 toc = true
 top = false
 +++
@@ -47,7 +47,7 @@ Voici quelques pistes :
 3. Vérifiez que les binaires postgreSQL sont disponibles, si utilisés
 4. Essayez de modifier le compte de connexion utilisé par le service
 
-Les erreurs rencontrées lors du démarrage du service sont enregistrées dans le journal des événements Windows — consultez le journal Application pour voir s'il y a des entrées provenant d'Open mSupply. Ensuite, la journalisation standard démarre ; configurez la journalisation au niveau fichier comme indiqué dans le fichier `example.yaml` et essayez de démarrer le service. Les erreurs y seront enregistrées.
+Les erreurs rencontrées lors du démarrage du service sont enregistrées dans le journal des événements Windows : consultez le journal Application pour voir s'il y a des entrées provenant d'Open mSupply. Ensuite, la journalisation standard démarre ; configurez la journalisation au niveau fichier comme indiqué dans le fichier `example.yaml` et essayez de démarrer le service. Les erreurs y seront enregistrées.
 
 **Observateur d'événements Windows :**
 
@@ -75,9 +75,9 @@ Si vous avez créé un utilisateur, configuré les permissions, et que vous obte
 
 <div class="note">Les noms d'utilisateur ne sont pas sensibles à la casse, mais les mots de passe le sont !</div>
 
-## Android : Les boutons de la barre inférieure ne répondent pas
+## **Android** : les boutons de la barre inférieure ne répondent pas
 
-Sur certains appareils Android, en particulier ceux fonctionnant avec des versions plus récentes d'Android (ex. Android 16), la barre de navigation système peut chevaucher la barre inférieure d'Open mSupply. Cela peut bloquer l'accès au bouton **Aide**, au **sélecteur de dépôt**, au bouton **utilisateur** et au **sélecteur de langue**.
+Sur certains appareils Android, en particulier ceux fonctionnant avec des versions plus récentes d'Android (ex. Android 16), la barre de navigation système peut chevaucher la barre inférieure d'Open mSupply. Cela peut bloquer l'accès au **sélecteur de dépôt**, au menu **utilisateur** et au **statut de synchronisation**.
 
 Ce problème survient lorsque la barre de navigation Android est configurée pour utiliser des **Boutons** (les trois boutons à l'écran pour retour, accueil et applications récentes) plutôt que les **Gestes de glissement**.
 

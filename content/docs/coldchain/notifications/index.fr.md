@@ -1,8 +1,8 @@
 +++
 title = "Notifications"
-description = "Temperature breach / excursion notifications"
+description = "Notifications de dépassement et d'écart de température"
 date = 2023-11-08T15:20:00+00:00
-updated = 2023-11-08T15:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 20
 sort_by = "weight"
@@ -13,40 +13,41 @@ toc = true
 top = false
 +++
 
-Open mSupply utilise un système de notifications pour vous alerter des variations de température enregistrées par les capteurs de la chaîne du froid.
+Open mSupply peut avertir les utilisateurs en temps réel lorsqu'un dépassement de température se produit.
 
-## Anomalies
+Une notification s'affiche en haut de chaque page d'Open mSupply pour vous inviter à vérifier le stock potentiellement concerné. Une fois le dépassement confirmé, la notification ne s'affiche plus.
 
-Une barre de notification apparaîtra en haut de toutes les pages si toutes les conditions suivantes sont remplies :
+Les notifications peuvent également être envoyées sur le téléphone des utilisateurs via l'application de messagerie instantanée Telegram.
 
-- Le module Vaccin est activé pour le depot actuel.
-- L'utilisateur actuellement connecté est autorisé à consulter les enregistrements de température.
-- Un ou plusieurs capteurs ont enregistré un dépassement de température.
-- Un ou plusieurs de ces dépassements n'ont pas été confirmés.
+## Dépassements
 
+Les utilisateurs peuvent être avertis lorsqu'un dépassement de température est enregistré par un capteur.
 
-Voici à quoi ressemble la barre de notification, affichée en haut de la page du tableau de bord :
+Une barre de notification apparaît sur toutes les pages si toutes les conditions suivantes sont remplies :
 
-![notification bar](images/notification_bar.png)
+- Le module Vaccin est activé pour le dépôt actuel
+- L'utilisateur actuellement connecté est autorisé à consulter les enregistrements de température
+- Un ou plusieurs capteurs ont enregistré un dépassement de température
+- Un ou plusieurs de ces dépassements n'ont pas été confirmés
 
-<div class="tip">ISi le module Vaccin est activé pour le site et que l'utilisateur n'est pas autorisé à consulter les enregistrements de température, ou si une autre erreur se produit, une notification s'affiche lors de la première connexion ou du changement de msite :</div>
+Voici à quoi ressemble la barre, affichée en haut de la page d'accueil :
 
-![Notification permission warning](images/notification_warning.png)
+![Barre de notification](images-fr/notification_bar.png)
 
-Cette notification a pour seul but d'informer l'utilisateur qu'il ne sera pas averti en cas de dépassement de température.
+<div class="tip">Si le module Vaccin est activé pour le dépôt mais que l'utilisateur n'est pas autorisé à consulter les enregistrements de température, aucune barre de notification n'est affichée. Si les notifications ne peuvent pas être récupérées pour une autre raison, une barre d'avertissement indiquant `Impossible d'afficher les notifications de la chaîne du froid` s'affiche à la place en haut de chaque page. Elle a pour seul but de vous informer que vous ne serez pas averti en cas de dépassement.
+</div>
 
-<br/>
+Le panneau de notification affiche :
 
-Le panneau de notification affiche les informations suivantes :
-1. Heure d'enregistrement du dépassement
-2. Valeur de la température enregistrée
-3. Nom du capteur ayant enregistré le dépassement
-4. Nom de l'emplacement auquel le capteur est attribué, s'il y en a un
-5. Un bouton permettant d'accéder à la page des dépassements, où vous pouvez consulter tous les détails du dépassement concerné, ainsi que d'autres dépassements.
+1. Depuis combien de temps le dépassement a été enregistré
+2. La température relevée
+3. Le nom du capteur ayant enregistré le dépassement
+4. Le nom de l'emplacement auquel le capteur est attribué, s'il y en a un
+5. Le nombre total de dépassements non confirmés, s'il y en a plus d'un
+6. Un bouton `Vue détaillée` qui vous amène à la page des dépassements, où vous pouvez consulter tous les détails du dépassement, ainsi que les autres dépassements
 
-Pour faire disparaître la barre de notification, vous devez confirmer le dépassement. Vous pouvez le faire à partir de la vue en [liste des dépassements](/docs/coldchain/monitoring/#acknowledging-breaches)
-
+Pour faire disparaître la barre de notification, vous devez confirmer le dépassement. Vous pouvez le faire depuis la [liste des dépassements](/fr/docs/coldchain/monitoring/#accepter-les-excursions)
 
 ## Écarts de température
 
-YVous pouvez également être averti lorsque la température dépasse un seuil configuré. C'est ce que l'on appelle un 'écart de température'. Une fois que la température est revenue dans la plage de tolérance, la notification ne s'affiche plus.
+Vous pouvez également être averti lorsque la température a temporairement dépassé un seuil configuré. C'est ce que l'on appelle un « écart de température ». Une fois que la température est revenue dans la plage du seuil, la notification ne s'affiche plus.

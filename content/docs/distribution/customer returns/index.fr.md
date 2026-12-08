@@ -2,7 +2,7 @@
 title = "Retours client"
 description = "Recevoir le stock retourné par vos clients"
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 44
 sort_by = "weight"
@@ -66,9 +66,9 @@ Par exemple : cliquez sur `Ajouter un filtre` et choisissez `Nom` pour filtrer p
 
 La liste des retours clients peut être exportée dans un fichier séparé par des virgules (csv). Il suffit de cliquer sur le bouton `Exporter CSV` (à droite, en haut de la page)
 
-![Export button](images/export.png)
+![Bouton Exporter CSV, avec sa flèche pour exporter vers Excel](images-fr/export.png)
 
-et le fichier sera téléchargé. La fonction d’exportation téléchargera tous les retours clients, et non seulement la page actuelle, si vous avez plus de retours que la limite de page actuelle.
+et le fichier sera téléchargé. La flèche à côté du bouton vous permet d’exporter plutôt vers Excel. La fonction d’exportation téléchargera tous les retours clients, et non seulement la page actuelle, si vous avez plus de retours que la limite de page actuelle.
 
 ### Supprimer un retour client
 
@@ -115,7 +115,7 @@ Dans l’exemple ci-dessous, nous souhaitons recevoir des articles retournés de
 ![Create Customer Return](images-fr/ir_create.png)
 
 <div class="conseil">
-Vous pouvez savoir si un client utilise également Open mSupply dans son dépôt. Si c’est le cas, vous verrez une icône comme celle-ci <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> à côté du code client.
+Vous pouvez savoir si un client utilise également Open mSupply dans son dépôt. Si c’est le cas, vous verrez une icône en forme de maison comme celle-ci <img src="images-fr/is_msupplystoreicon.png" alt="Dépôt" style="width:auto"> à côté du code client. Les clients qui n’utilisent pas Open mSupply ont une icône en forme de camion à la place.
 </div>
 
 2. Une fois que vous cliquez sur un client, votre retour client est automatiquement créé.
@@ -219,7 +219,7 @@ Situé dans le coin inférieur gauche, à gauche de la séquence de statut.
 
 Cocher la case `Bloqué` empêche le retour client de passer au statut suivant. Elle n’est plus affichée une fois que le retour ne peut plus être modifié.
 
-![Inbound checkbox](../../images/holdcheckbox.png)
+![Inbound checkbox](../../images/holdcheckbox-fr.png)
 
 ### Bouton Confirmer
 
@@ -392,7 +392,7 @@ Si vous n’avez pas assez de place sur votre écran, ou si certaines des colonn
 
 Cliquez sur le bouton `Modifier les colonnes` (une icône) qui se trouve en haut à droite du tableau. Cela donne une liste des colonnes disponibles : cliquez sur l’icône en forme d’œil d’une colonne pour l’afficher ou la masquer. Vous pouvez également déplacer et épingler des colonnes, et utiliser `Afficher tout`, `Cacher tout` ou `Réinitialiser l'ordre`. Les options choisies sont enregistrées pour le navigateur actuel, de sorte que la prochaine fois que vous afficherez un retour client, vous ne verrez que les colonnes sélectionnées.
 
-![Hide column button](../../images/table_filter_button.png)
+![Hide column button](../../images/table_filter_button-fr.png)
 
 <div class="imagetitle">
 Dans l’exemple ci-dessous, nous masquons les colonnes Lot, Date d’expiration et Unité

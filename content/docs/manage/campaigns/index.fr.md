@@ -1,8 +1,8 @@
 +++
 title = "Campagnes"
-description = "Gestion des campagnes"
+description = "Gestion des activités et des campagnes"
 date = 2025-06-11T16:20:00+00:00
-updated = 2025-06-11T16:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 6
 sort_by = "weight"
@@ -13,39 +13,46 @@ toc = true
 top = false
 +++
 
-La section Campagnes vous permet de consulter et de gérer les campagnes. Cela vous permet d'associer des lignes de stock à une campagne particulière et de les distinguer du stock ordinaire. Par exemple, dans une chaîne d'approvisionnement en vaccins, les vaccins peuvent être alloués au stock régulier ou faire partie d'une campagne de vaccination.
+La section `Campagnes` est l'endroit où vous pouvez consulter et gérer les activités. Cela vous permet d'associer des lignes de stock à une activité particulière et de les distinguer du stock ordinaire. Par exemple, dans une chaîne d'approvisionnement en vaccins, les vaccins peuvent être alloués au stock régulier ou faire partie d'une campagne de vaccination.
 
-## Consulter les campagnes
+Chaque activité a un type :
+
+- **Campagne** : une activité limitée dans le temps, comme une campagne de vaccination
+- **Routine** : une activité régulière et continue
+
+## Consulter les activités
 
 Choisissez `Gérer` > `Campagnes` dans le panneau de navigation.
 
-Une liste des campagnes vous sera présentée :
+Une liste des activités vous sera présentée :
 
-![liste des campagnes](images/campaign_list.png)
+![liste des activités](images-fr/campaign_list.png)
 
 Les colonnes suivantes sont affichées :
 
-| Colonne           | Description                               |
-| :---------------- | :---------------------------------------- |
-| **Nom**           | Le nom de la campagne                     |
-| **Date de début** | La date de début de la campagne           |
-| **Date de fin**   | La date à laquelle la campagne se termine |
+| Colonne  | Description                                       |
+| :------- | :------------------------------------------------ |
+| **Nom**  | Le nom de l'activité                              |
+| **Code** | Le code de l'activité                             |
+| **Type** | Le type d'activité : `Campagne` ou `Routine`      |
 
-<div class="note">Notez que les dates ne sont actuellement pas utilisées par le système</div>
+Cliquez sur une activité pour la modifier. Pour supprimer des activités, cochez leurs cases et cliquez sur `Supprimer`.
 
-## Ajouter une nouvelle campagne
+## Ajouter une nouvelle activité
 
-Pour ajouter une nouvelle campagne, cliquez sur le bouton `Ajouter une nouvelle campagne` en haut à droite.
+Pour ajouter une nouvelle activité, cliquez sur le bouton `Nouvelle campagne` en haut à droite.
 
-Vous pouvez maintenant saisir un nom et des dates de début et de fin optionnelles pour la campagne.
+Vous pouvez maintenant saisir un nom (obligatoire), un code facultatif et le type d'activité (`Campagne` ou `Routine`).
 
 Depuis cet écran, cliquez sur :
 
-- `Ok` pour enregistrer, ou
+- `Sauvegarder` pour enregistrer, ou
 - `Annuler` à tout moment pour annuler vos modifications
 
-![créer une campagne](images/create_campaign.png)
+![créer une activité](images-fr/create_campaign.png)
 
-## Assigner une campagne
+L'ajout, la modification et la suppression d'activités nécessitent la permission de modifier les données centrales.
 
-Vous pouvez assigner une campagne à une ligne de stock depuis la page [Stock](/docs/inventory/stock-view#creating-a-new-stock-line).
+## Assigner une activité
+
+Vous pouvez assigner une activité à une ligne de stock depuis la page [Stock](/fr/docs/inventory/stock-view/#creer-une-nouvelle-ligne-de-stock-ajustement-positif).

@@ -2,7 +2,7 @@
 title = "Scan de codes-barres"
 description = "Ajouter du stock à une livraison sortante avec un lecteur de codes-barres."
 date = 2023-05-03T18:20:00+00:00
-updated = 2026-06-08T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 111
 sort_by = "weight"
@@ -17,13 +17,13 @@ top = false
 
 Si vous utilisez l'application de bureau ou l'application Android, vous pouvez scanner des articles pour les ajouter à la livraison sortante. Open mSupply prend en charge plusieurs types de lecteurs :
 
-- **Les lecteurs de codes-barres USB** (application de bureau) : les lecteurs en mode série et en mode clavier sont pris en charge. Nous recommandons les lecteurs série, que nous avons trouvés plus fiables. Nous utilisons des lecteurs USB Zebra (DS-22). Tout lecteur de codes-barres portatif devrait fonctionner, mais nous devrons peut-être faire une mise à jour pour prendre en charge d'autres modèles : si vous avez un autre modèle, n'hésitez pas à nous contacter.
+- **Les lecteurs de codes-barres USB** (application de bureau) : les lecteurs en mode HID et en mode clavier sont pris en charge. Nous recommandons le mode HID, que nous avons trouvé plus fiable. Nous utilisons des lecteurs USB Zebra (DS-22). Tout lecteur de codes-barres portatif devrait fonctionner, mais nous devrons peut-être faire une mise à jour pour prendre en charge d'autres modèles : si vous avez un autre modèle, n'hésitez pas à nous contacter.
 - **L'appareil photo Android** (tablettes Android) : voir [Utiliser l'appareil photo Android pour scanner les codes-barres](#utiliser-l-appareil-photo-android-pour-scanner-les-codes-barres) ci-dessous
 - **Les lecteurs intégrés des appareils Android Honeywell** : si Open mSupply fonctionne sur un appareil Honeywell équipé d'un lecteur intégré, celui-ci est détecté automatiquement et utilisé à la place de l'appareil photo
 
 Nous vous recommandons de régler le lecteur en mode « scan continu » s'il le permet, afin de pouvoir scanner plusieurs articles à la suite sans redémarrer le lecteur.
 
-<div class="conseil">Un lecteur USB doit être détecté une première fois avant de pouvoir être utilisé. Cela se fait depuis <strong>Administrateur &gt; Paramètres &gt; Scanner code-barres</strong>. Voir <a href="/docs/settings/devices/#barcode-scanners">Paramètres des appareils</a> pour savoir comment détecter et connecter un lecteur.</div>
+<div class="conseil">Un lecteur USB doit être appairé une première fois avant de pouvoir être utilisé. Cela se fait depuis <strong>Paramètres &gt; Appareils</strong>. Voir <a href="/fr/docs/settings/devices/#scanners-de-codes-barres">Paramètres des appareils</a> pour savoir comment appairer un lecteur.</div>
 
 ## Utiliser l'appareil photo Android pour scanner les codes-barres
 
@@ -48,11 +48,11 @@ Dans Open mSupply :
 - Allez dans la section `Gestion des stocks` et dépliez-la
 - Cliquez sur `Stocks`
 - Affichez le détail d'une ligne de stock
-- Cliquez sur le bouton `[-]`
-- Scannez le code-barres avec l'appareil photo Android ou avec le lecteur
-- Vérifiez que le champ `Code-barre` contient maintenant le code.
+- Avec un lecteur, scannez simplement le code-barres pendant que la ligne de stock est ouverte. Sur une tablette Android, appuyez sur le bouton `Scanner` à côté du champ `Code-barre` et scannez le code-barres avec l'appareil photo
+- Vérifiez que le champ `Code-barre` contient maintenant le code. Si le code-barres contient aussi un numéro de lot ou une date d'expiration, ces champs sont également remplis
+- Cliquez sur `Sauvegarder`
 
-![Associer un code-barres à du stock](images/view_stock_adding_barcode.jpg)
+![Détail de la ligne de stock, avec le champ Code-barre mis en évidence](images-fr/view_stock_adding_barcode.jpg)
 
 ### Livrer du stock à l'aide du code-barres
 

@@ -30,7 +30,7 @@ Pour configurer l'intégration, vous devrez configurer un nouvel utilisateur mSu
 L'utilisateur est un utilisateur mSupply standard, avec la configuration suivante :
 
 - Le dépôt par défaut assigné à l'utilisateur est celui auquel les données de température seront associées.
-- Le dépôt devra faire partie du site avec lequel Open mSupply se synchronise. Consultez la section [Paramètres](/docs/settings/synchronisation/#viewing-the-synchronisation-settings) pour voir avec quel site Open Supply se synchronise, puis l'écran [Synchronisation](https://docs.msupply.org.nz/synchronisation:sync_sites#viewing_sync_sites) pour vérifier que votre site inclut le bon dépôt.
+- Le dépôt devra faire partie du site avec lequel Open mSupply se synchronise. Consultez la section [Paramètres](/fr/docs/settings/synchronisation/#voir-les-parametres-de-synchronisation) pour voir avec quel site Open Supply se synchronise, puis l'écran [Synchronisation](https://docs.msupply.org.nz/synchronisation:sync_sites#viewing_sync_sites) pour vérifier que votre site inclut le bon dépôt.
 - L'utilisateur doit avoir la permission Open Supply de `Accès API chaîne du froid` (voir ci-dessous)
 
 ![Permission API chaîne du froid](images/coldchain_permission.png)

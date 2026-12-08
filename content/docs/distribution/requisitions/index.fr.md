@@ -2,7 +2,7 @@
 title = "Réquisitions"
 description = "Gérer les commandes des clients."
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 22
 sort_by = "weight"
@@ -70,9 +70,9 @@ Toutes les réquisitions qui correspondent aux filtres apparaîtront dans la lis
 
 La liste des réquisitions peut être exportée dans un fichier séparé par des virgules (csv). Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page)
 
-![Bouton Exporter](images/export_fr.png)
+![Bouton Exporter CSV, avec sa flèche pour exporter vers Excel](images-fr/export.png)
 
-et le fichier sera téléchargé. La fonction d'exportation télécharge toutes les réquisitions, pas seulement la page affichée.
+et le fichier sera téléchargé. La flèche à côté du bouton vous permet d'exporter plutôt vers Excel. La fonction d'exportation télécharge toutes les réquisitions, pas seulement la page affichée.
 
 ### Supprimer une réquisition
 

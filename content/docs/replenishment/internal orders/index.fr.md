@@ -291,7 +291,7 @@ Les lignes d'articles auxiliaires de la liste de la commande affichent une icôn
 
 Lorsque vous consultez une Commande Interne spécifique, cliquez simplement sur le bouton `Exporter ou imprimer` en haut à droite de la page.
 
-![Bouton imprimer](../../images/print_button.png)
+![Bouton imprimer](../../images/print_button-fr.png)
 
 Une fenêtre `Sélectionner un formulaire` s'ouvre, listant les rapports définis pour le type de rapport `Réquisition`. Sélectionnez un formulaire, puis :
 
