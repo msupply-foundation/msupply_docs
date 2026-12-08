@@ -31,7 +31,7 @@ L'ensemble des préférences globales actuellement disponibles vous sera présen
 | :-------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Permettre le suivi du stock par donateur**                                | Ajoute une colonne donateur aux écrans de gestion du stock. Cela vous permet de suivre de quel donateur provient un article en stock.                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Options de genre**                                                        | Les options de genre disponibles pour les cliniciens et les patients. Définit les options affichées dans les filtres de genre et pouvant être assignées aux cliniciens et patients.                                                                                                                                                                                                                                                                                                                                      |
-| **Afficher le suivi des contacts**                                          | Active la fonctionnalité [Suivi des contacts](/docs/programs/program-module/#contact-tracing) pour les patients                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Afficher le suivi des contacts**                                          | Active la fonctionnalité [Suivi des contacts](/fr/docs/programs/patient-programs/#recherche-des-contacts) pour les patients                                                                                                                                                                                                                                                                                                                                                                                                          |
 | **Traductions personnalisées**                                              | Configurer des substitutions pour les termes utilisés dans l'application.                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | **Seuil d'affichage des enregistrements de synchronisation**                | Le nombre d'enregistrements de synchronisation en attente avant d'afficher un indicateur sur l'élément de menu Synchronisation                                                                                                                                                                                                                                                                                                                                                                                           |
 | **Autoriser les bons de commande**                                          | Si le processus de bon de commande inclut une étape d'autorisation                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -81,7 +81,7 @@ Pour modifier les traductions d'une autre langue :
 
 1. Fermez l'éditeur de traductions personnalisées.
 2. Changez la langue de l'application à l'aide du sélecteur de langue en bas de l'écran.
-3. Rouvrez l'éditeur — il modifiera désormais la langue nouvellement sélectionnée.
+3. Rouvrez l'éditeur – il modifiera désormais la langue nouvellement sélectionnée.
 
 <div class="warning">Si vous changez la langue de l'application alors que l'éditeur est encore ouvert, un avertissement s'affiche et l'enregistrement est désactivé, afin que vous ne puissiez pas écraser par erreur les traductions de la mauvaise langue. Fermez puis rouvrez l'éditeur pour continuer à modifier la nouvelle langue.</div>
 
@@ -113,7 +113,7 @@ Pour les traductions incluant des variables numériques, nous prenons également
 
 Vous avez effectué de nombreuses modifications aux traductions personnalisées et souhaitez les partager ou simplement les sauvegarder ?
 
-Pas de problème — cliquez sur le bouton `Télécharger` pour enregistrer toutes les traductions personnalisées au format JSON.
+Pas de problème – cliquez sur le bouton `Télécharger` pour enregistrer toutes les traductions personnalisées au format JSON.
 
 #### Importer
 
@@ -121,9 +121,9 @@ Si vous avez téléchargé des traductions et souhaitez maintenant les appliquer
 
 Les options de mode sont :
 
-- **Ajouter uniquement les nouvelles traductions** (par défaut) — les traductions du fichier d'import qui existent déjà comme traductions personnalisées sur votre serveur ne seront pas importées
-- **Ajouter les nouvelles et écraser les existantes** — les nouvelles traductions sont ajoutées et les traductions personnalisées existantes sont mises à jour
-- **Supprimer les existantes et tout remplacer** — table rase ! toutes les traductions personnalisées existantes sont supprimées et toutes les traductions du fichier d'import sont ajoutées.
+- **Ajouter uniquement les nouvelles traductions** (par défaut) – les traductions du fichier d'import qui existent déjà comme traductions personnalisées sur votre serveur ne seront pas importées
+- **Ajouter les nouvelles et écraser les existantes** – les nouvelles traductions sont ajoutées et les traductions personnalisées existantes sont mises à jour
+- **Supprimer les existantes et tout remplacer** – table rase ! toutes les traductions personnalisées existantes sont supprimées et toutes les traductions du fichier d'import sont ajoutées.
 
 ![import de traductions personnalisées](images/custom_translation_import.png)
 
@@ -154,14 +154,14 @@ Lorsque vous enregistrez une valeur par défaut globale, les paramètres suivant
 | Ordre des colonnes      | La séquence dans laquelle les colonnes apparaissent        |
 | Taille des colonnes     | La largeur de chaque colonne                               |
 | Épinglage des colonnes  | Quelles colonnes sont épinglées à gauche ou à droite       |
-| Densité des lignes      | La hauteur des lignes — compacte, confortable ou spacieuse |
+| Densité des lignes      | La hauteur des lignes – compacte, confortable ou spacieuse |
 
 Chaque tableau dans Open mSupply a sa propre valeur par défaut globale indépendante. Enregistrer une valeur par défaut sur le tableau _Articles_ n'affecte pas le tableau _Expéditions sortantes_ ni aucun autre tableau.
 
 ### Comment enregistrer une valeur par défaut globale
 
 1. Accédez au tableau que vous souhaitez configurer
-2. Ajustez le tableau selon votre disposition préférée — affichez ou masquez des colonnes, réorganisez-les, redimensionnez-les, épinglez des colonnes et définissez la densité des lignes
+2. Ajustez le tableau selon votre disposition préférée – affichez ou masquez des colonnes, réorganisez-les, redimensionnez-les, épinglez des colonnes et définissez la densité des lignes
 3. Cliquez sur l'icône **Paramètres** (engrenage) à l'extrémité droite de la barre d'outils du tableau. Un menu déroulant s'ouvre
 4. En bas du menu, cliquez sur **Enregistrer les modifications du tableau comme valeur par défaut globale**
 5. Une notification de succès confirme que la configuration a été enregistrée
@@ -176,9 +176,9 @@ La valeur par défaut globale est maintenant en vigueur pour tous les utilisateu
 
 Lorsqu'un utilisateur ouvre un tableau, Open mSupply détermine la configuration à afficher selon l'ordre de priorité suivant :
 
-1. **Personnalisation personnelle** — Si l'utilisateur a déjà ajusté ce tableau dans son navigateur, ces paramètres personnels sont utilisés
-2. **Valeur par défaut globale** — Si aucune personnalisation personnelle n'existe, la valeur par défaut globale définie par un administrateur est utilisée
-3. **Valeur par défaut intégrée** — Si ni personnalisation personnelle ni valeur par défaut globale n'existent, la valeur par défaut intégrée de l'application est utilisée
+1. **Personnalisation personnelle** – Si l'utilisateur a déjà ajusté ce tableau dans son navigateur, ces paramètres personnels sont utilisés
+2. **Valeur par défaut globale** – Si aucune personnalisation personnelle n'existe, la valeur par défaut globale définie par un administrateur est utilisée
+3. **Valeur par défaut intégrée** – Si ni personnalisation personnelle ni valeur par défaut globale n'existent, la valeur par défaut intégrée de l'application est utilisée
 
 Les personnalisations personnelles ont toujours la priorité. Cela signifie que les utilisateurs qui préfèrent une disposition différente peuvent toujours ajuster les tableaux selon leurs propres besoins sans être affectés par la valeur par défaut globale.
 
@@ -194,17 +194,17 @@ Cliquez sur l'icône **Paramètres** puis sur **Réinitialiser le tableau aux va
 
 Ce qui se passe lors de la confirmation dépend de votre rôle :
 
-- **Utilisateurs réguliers** — Le tableau est réinitialisé à la valeur par défaut globale (si une a été définie par un administrateur). Si aucune valeur par défaut globale n'existe, il est réinitialisé à la valeur par défaut intégrée.
-- **Administrateurs du serveur central** — Le tableau est réinitialisé à la valeur par défaut intégrée de l'application, ignorant toute valeur par défaut globale. Cela permet aux administrateurs de repartir de zéro avant d'enregistrer une nouvelle valeur par défaut globale.
+- **Utilisateurs réguliers** – Le tableau est réinitialisé à la valeur par défaut globale (si une a été définie par un administrateur). Si aucune valeur par défaut globale n'existe, il est réinitialisé à la valeur par défaut intégrée.
+- **Administrateurs du serveur central** – Le tableau est réinitialisé à la valeur par défaut intégrée de l'application, ignorant toute valeur par défaut globale. Cela permet aux administrateurs de repartir de zéro avant d'enregistrer une nouvelle valeur par défaut globale.
 
 #### Réinitialiser des paramètres individuels
 
 Le menu des paramètres inclut également des options pour réinitialiser des aspects spécifiques du tableau indépendamment :
 
-- **Réinitialiser l'ordre des colonnes** — restaure la séquence de colonnes par défaut
-- **Afficher toutes les colonnes** — rend toutes les colonnes disponibles visibles
-- **Réinitialiser la taille des colonnes** — restaure les largeurs de colonnes par défaut
-- **Réinitialiser les colonnes épinglées** — désépingle toutes les colonnes
+- **Réinitialiser l'ordre des colonnes** – restaure la séquence de colonnes par défaut
+- **Afficher toutes les colonnes** – rend toutes les colonnes disponibles visibles
+- **Réinitialiser la taille des colonnes** – restaure les largeurs de colonnes par défaut
+- **Réinitialiser les colonnes épinglées** – désépingle toutes les colonnes
 
 Chacune de ces réinitialisations individuelles suit la même priorité : elle restaure la valeur par défaut globale si elle existe, sinon la valeur par défaut intégrée.
 

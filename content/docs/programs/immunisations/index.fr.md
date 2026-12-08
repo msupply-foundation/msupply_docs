@@ -1,10 +1,10 @@
 +++
-title = "Vaccins"
-description = "Programmes Vaccin"
+title = "Vaccinations"
+description = "Programmes de vaccination"
 date = 2022-05-17T16:20:00+00:00
 updated = 2022-05-17T16:20:00+00:00
 draft = false
-weight = 62
+weight = 61
 sort_by = "weight"
 template = "docs/page.html"
 
@@ -13,131 +13,157 @@ toc = true
 top = false
 +++
 
-Remarque : Les programmes vaccins ne sont visibles que sur le [Serveur Central Open mSupply](/docs/getting-started/central-server).
+## Configuration
 
-Choisir `Programmes` > `Vaccins` dans le panneau de navigation.
+Les programmes de vaccination de base sont configurés sur le serveur central mSupply.
 
-![goto: immunizations](images/goto_immunizations.png)
+Pour la fonctionnalité GAPS, il vous suffit de configurer une nouvelle liste maîtresse et de la marquer comme programme de vaccination.
 
-Une liste de programmes de vaccin vous sera présentée :
+![OG immunisation program](images/og_immunisation_program.png)
 
-![immunizations list](images/immunizations.png)
+Pour les [programmes patients](/docs/programs/patient-programs/) de vaccination, contactez votre administrateur pour la mise en place.
 
-La liste des programmes de vaccin est divisée en 2 colonnes :
+Une fois le programme de vaccination de base créé, il peut être configuré plus en détail sur le [Serveur Central Open mSupply](/docs/getting-started/central-server). Voir la section <a href="#autorisations-et-restrictions">Autorisations et restrictions</a> pour plus de détails.
 
-| Colonne              | Description                                                      |
-| :------------------- | :--------------------------------------------------------------- |
-| **Nom du programme** | Le nom du Programme vaccin                                       |
-| **Vaccines courses** | The Vaccine Courses that are a part of that Immunization Program |
+## Consulter les programmes de vaccination
 
-## Ajout d’un nouveau programme de vaccin
+Choisissez `Programmes` > `Vaccinations` dans le panneau de navigation.
 
-Pour ajouter un nouveau programme de vaccin, cliquez sur le bouton `Nouveau Programme` en haut à droite.
+![goto: immunizations](images-fr/goto_immunizations.png)
 
-![immunizations: new program button](images/immunizations_new_program_button.png)
+Une liste de programmes de vaccination vous sera présentée :
 
-Cela ouvrira une nouvelle fenêtre dans laquelle vous pourrez entrer le nom du nouveau programme de vaccin. Notez que tous les programmes doivent avoir un nom unique.
+![immunizations list](images-fr/immunizations.png)
 
-![immunizations: new program modal](images/immunizations_new_program_modal.png)
+La liste des programmes de vaccination est divisée en 2 colonnes :
 
-- Cliquez sur `OK` une fois que vous êtes satisfait de vos modifications
-  - Vous serez redirigé vers la vue détaillée de votre nouveau programme de vaccin
-- OU : Cliquez sur `Annuler` pour fermer la fenêtre si vous avez changé d’avis
+| Colonne                         | Description                                                           |
+| :------------------------------ | :-------------------------------------------------------------------- |
+| **Nom du Programme**            | Le nom du programme de vaccination                                    |
+| **Calendriers de vaccination**  | Les calendriers de vaccination qui font partie de ce programme        |
 
-## Suppression d’un programme de vaccination
+Pour trouver un programme par son nom, cliquez sur `Ajouter un filtre` et choisissez `Nom du Programme`.
 
-Vous pouvez supprimer des programmes de vaccination à partir de la liste.
+## Consulter les détails d'un programme de vaccination
 
-Sélectionnez le programme de vaccination que vous souhaitez supprimer en cochant la case à l’extrémité droite de la liste. Vous pouvez sélectionner plus d’un programme de vaccination à supprimer à la fois. Vous pouvez même tous les sélectionner à l’aide de la case à cocher principale dans l’en-tête du tableau.
+Pour voir un programme de vaccination plus en détail, cliquez dessus. Cela vous amènera à la page de détails de ce programme.
 
-![immunizations: select to delete](images/immunizations_select.png)
+![immunizations: detail](images-fr/immunizations_detail.png)
 
-Ouvrez le menu déroulant `Actions` dans le coin supérieur droit, au-dessus de la liste, et sélectionnez `Supprimer les lignes selectionnées`.
+Pour revenir à la liste des programmes de vaccination, cliquez sur `Vaccinations` dans le fil d'Ariane en haut de la page.
 
-![immunizations: actions](images/immunizations_actions.png)
+### Calendriers de vaccination
 
-Il vous sera demandé de confirmer que vous souhaitez supprimer les programmes sélectionnés. Appuyez sur `Annuler` pour empêcher la suppression, ou sur `Ok` pour confirmer.
+La vue détaillée du programme de vaccination vous présente la liste des calendriers de vaccination qui font partie du programme.
 
-![immunizations: confirm delete](images/immunizations_confirm_delete.png)
+La liste des calendriers de vaccination est divisée en 3 colonnes :
 
-Une notification dans le coin inférieur gauche confirmera le nombre de programmes supprimés.
+| Colonne                 | Description                                              |
+| :---------------------- | :------------------------------------------------------- |
+| **Nom**                 | Le nom du calendrier de vaccination                      |
+| **Cible démographique** | La population qui doit recevoir le calendrier de vaccination |
+| **Doses (total)**       | Le nombre de doses comprises dans le calendrier          |
 
-![immunizations: delete success](images/immunizations_delete_success.png)
+### Ajouter un nouveau calendrier de vaccination
 
-## Consulter les détails du programme vaccin
+Pour ajouter un nouveau calendrier de vaccination, cliquez sur le bouton `Ajouter un calendrier de vaccination` en haut à droite.
 
-Pour voir un programme d’immunisation plus en détail, cliquez dessus. Cela vous amènera à la page de détails de ce programme.
+![vaccine course: add button](images-fr/vaccine_course_add_button.png)
 
-![immunizations: detail](images/immunizations_detail.png)
+Cela ouvrira la fenêtre `Ajouter une fiche vaccin`, dans laquelle vous pourrez saisir les détails du nouveau calendrier de vaccination. La fenêtre comporte deux onglets : `Détails du schéma` et `Taux par dépôt`.
 
-Vous pouvez utiliser le bouton `Fermer` en bas à droite pour fermer la vue détaillée et revenir à la liste des programmes de vaccin.
+![vaccine course: create modal](images-fr/vaccine_course_add.png)
 
-Si vous devez modifier le nom du programme de vaccin, faites-le en mettant à jour le champ de saisie en haut de l’écran de détail.
+Dans l'onglet `Détails du schéma`, les champs sont regroupés en sections :
 
-Une fois que vous êtes satisfait de vos modifications, utilisez le bouton `Enregistrer` en bas à droite pour les enregistrer.
+- **Fiche vaccin** : le `Nom de la fiche vaccin` et les `Articles vaccinaux`. Ces deux champs sont obligatoires.
+- **Prévisions** : la `Cible démographique`, le `Taux de couverture`, le `Taux de déperdition`, les `Doses moyennes par personne et par an` et `Inclure dans les calculs des besoins (GAPS)`. Les taux de couverture et de déperdition sont obligatoires.
+- **Calendrier des doses** : la case à cocher `Les doses peuvent être passées` et le tableau des doses (voir [Doses](#doses) ci-dessous).
 
-### Vaccine Courses
+`Doses moyennes par personne et par an` est le nombre moyen de doses qu'une personne de la population cible reçoit en un an ; il sert à prévoir la quantité à commander. Laissez ce champ vide pour compter chaque année toutes les doses du calendrier, ce qui convient à une population entièrement renouvelée chaque année, comme les naissances.
 
-La vue détaillée du programme de vaccination vous présente une liste des cours de vaccination qui font partie du programme.
+#### Taux par dépôt
 
-La liste des cours de vaccination est divisée en 3 colonnes :
+Par défaut, les taux de couverture et de déperdition d'un calendrier de vaccination s'appliquent à tous les dépôts qui l'administrent. Si vos dépôts ont des taux différents, vous pouvez toutefois remplacer les valeurs par défaut dépôt par dépôt.
 
-| Column                  | Description                                           |
-| :---------------------- | :---------------------------------------------------- |
-| **Nom**                 | Le nom du cours de vaccination                        |
-| **Cible démographique** | The demographic to receive the vaccine Vaccine Course |
-| **Doses**               | The number of doses included in the course            |
+Pour commencer, cliquez sur l'onglet `Taux par dépôt` en haut de la fenêtre du calendrier de vaccination :
 
-### Adding a new Vaccine Course
+![vaccine course: configure per-store button](images-fr/vaccine_course_configure_per_store_button.png)
 
-To add a new Vaccine Course, click the `Add vaccine course` button in the top right.
+Un tableau s'affiche, dans lequel vous pouvez définir un taux de déperdition et un taux de couverture pour chaque dépôt. Saisissez du texte dans le champ `Filtrer par nom de dépôt` pour trouver un dépôt. Tout dépôt laissé vide utilisera le taux global défini sur le calendrier de vaccination lui-même.
 
-![vaccine course: add button](images/vaccine_course_add_button.png)
+![vaccine course: per-store rates table](images-fr/vaccine_course_configure_per_store_table.png)
 
-This will open a new window, where you can enter the name of the new Vaccine Course.
+Les taux sont enregistrés avec le reste du calendrier de vaccination lorsque vous cliquez sur `Sauvegarder`.
 
-![vaccine course: create modal](images/vaccine_course_add.png)
+#### Doses
 
-- Click `OK` once you are happy with your changes
-  - You will be redirected to the detail view of your newly created Vaccine Course
-- OR: Click `Cancel` to close the window if you've changed your mind
+Pour ajouter des doses au calendrier de vaccination, cliquez sur le bouton `(+) Dose`. Cela ajoute une nouvelle ligne au tableau `Calendrier des doses`, où vous pouvez saisir les détails de la dose, notamment le moment où elle peut être administrée.
 
-### Deleting a Vaccine Course
+![vaccine course: dose edit table](images-fr/vaccine_course_dose_edit.png)
 
-You can delete Vaccine Course from the list.
+Le tableau du calendrier des doses est divisé en 7 colonnes :
 
-Select the Vaccine Course that you wish to delete by checking the box on the right end of the list. You can select more than one Vaccine Course to be deleted at once. You can even select them all using the master checkbox in the table header.
+| Colonne                                    | Description                                                                                                                                  |
+| :----------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dose #**                                 | Le numéro de la dose dans le calendrier                                                                                                      |
+| **Libellé**                                | Le libellé de la dose, qui apparaît sur la [carte de vaccination](/fr/docs/programs/patient-programs/#cartes-de-vaccination)                         |
+| **Depuis l'âge de**                        | Âge minimum recommandé pour recevoir la dose (en années et en mois)                                                                          |
+| **Jusqu'à l'âge de**                       | Âge maximum recommandé pour recevoir la dose (en années et en mois)                                                                          |
+| **Libellé d'âge personnalisé**             | Libellé d'âge personnalisé à afficher sur la carte de vaccination. S'il n'est pas défini, la valeur par défaut est `Depuis l'âge de` (par ex. `6 ans`) |
+| **Délai min avant dose suivante (jours)**  | Nombre minimum de jours avant que le patient ne reçoive la dose suivante                                                                     |
+| **Supprimer**                              | Cliquez sur l'icône de corbeille pour supprimer cette dose                                                                                   |
 
-![vaccine courses: select to delete](images/vaccine_courses_select.png)
+<div class="note">
+  Si vous utilisez des libellés d'âge personnalisés, assurez-vous que le libellé est le même pour toutes les doses du programme de vaccination ayant le même <code>Depuis l'âge de</code>. Par exemple, si vous voulez remplacer « 0 mois » par « Naissance », toutes les doses de tous les calendriers de vaccination dont le <code>Depuis l'âge de</code> est de 0 mois devront avoir le libellé d'âge personnalisé « Naissance ». Cela garantit le bon regroupement des doses sur la carte de vaccination.
+</div>
 
-Open the `Actions` dropdown in the top right corner, above the list, and select `Delete selected lines`.
+Une fois que vous êtes satisfait des détails du calendrier de vaccination, cliquez sur `Sauvegarder` pour enregistrer le nouveau calendrier de vaccination.
 
-![vaccine courses: actions](images/immunizations_actions.png)
+Cliquez sur `Annuler` à tout moment pour fermer la fenêtre et abandonner vos modifications.
 
-You will be asked to confirm that you wish to delete the selected Vaccine Courses. Press `Cancel` to prevent deleting, or `Ok` to confirm.
+<div class="note">Les articles ajoutés dans le champ <strong>Articles vaccinaux</strong> sont des articles alternatifs pouvant être dispensés. Cela ne signifie pas que chaque article sélectionné est dispensé pour une dose. Par exemple, si deux fabricants différents fournissent un même vaccin, vous pouvez ajouter les deux comme articles vaccinaux. Cela ne doublera pas le nombre de doses !</div>
 
-![vaccine courses: confirm delete](images/vaccine_courses_confirm_delete.png)
+### Modifier un calendrier de vaccination
 
-A notification in the bottom left corner will confirm how many courses were deleted.
+Pour consulter ou modifier les détails d'un calendrier de vaccination, cliquez sur sa ligne dans la liste. Cela ouvre la fenêtre `Modifier un calendrier vaccinal`, dans laquelle vous pouvez consulter ou modifier tous les détails. Le bouton `Sauvegarder` est disponible dès que vous avez fait une modification.
 
-## Viewing Vaccine Course Details
+![vaccine course: edit modal](images-fr/vaccine_course_detail.png)
 
-To view a Vaccine Course in more detail, click on it. This will take you to the detail page for that course.
+#### Passer des doses
 
-![vaccine course: detail](images/vaccine_course_detail.png)
+Pour certains calendriers de vaccination, chaque dose compte et l'ordre dans lequel elles sont administrées est important.
 
-You can use the `Close` button in the bottom right to close the detail view, and go back to the list of Vaccine Courses within this Immunization Program.
+En pratique, ce n'est cependant pas toujours possible. Par exemple : si un patient manque sa dose de naissance (VPOb0), il ne devrait pas avoir à la rattraper plus tard ; il peut simplement passer à la dose suivante (VPOb1) lors de sa prochaine visite. Pour permettre ce type de souplesse pour un calendrier de vaccination, cochez la case `Les doses peuvent être passées` au-dessus du tableau `Calendrier des doses`.
 
-From this view, you can edit all the relevant information for the Vaccine Course, including its name, details like its wastage rate, and the number of doses.
+Voici comment fonctionne le passage de doses :
 
-Once you are happy with your changes, you can use the `Save` button in the bottom right to save them.
+- Lorsque vous administrez une dose qui n'est pas la suivante dans la séquence, une fenêtre d'avertissement s'affiche pour confirmer votre choix
+- Toutes les doses passées sont automatiquement marquées comme **Non administré(e)**
+- Comme d'habitude, seule la dose enregistrée le plus récemment (qu'elle soit **Donné** ou **Non administré(e)**) peut être modifiée
+
+### Supprimer un calendrier de vaccination
+
+Vous pouvez supprimer des calendriers de vaccination à partir de la liste.
+
+Sélectionnez le calendrier de vaccination que vous souhaitez supprimer en cochant la case à l'extrémité gauche de la ligne. Vous pouvez sélectionner plusieurs calendriers de vaccination à supprimer en même temps. Vous pouvez même tous les sélectionner à l'aide de la case à cocher principale dans l'en-tête du tableau.
+
+![vaccine courses: select to delete](images-fr/master-checkbox-immunisations.png)
+
+Un pied de page s'affiche en bas de l'écran lorsqu'un calendrier de vaccination est sélectionné. Il indique le nombre de calendriers de vaccination sélectionnés (par exemple `3 Sélectionné`), un bouton `Supprimer` et un bouton `Désélectionner`. Cliquez sur `Supprimer`.
+
+Il vous sera demandé de confirmer que vous souhaitez supprimer les calendriers de vaccination sélectionnés. Appuyez sur `Annuler` pour empêcher la suppression, ou sur `OK` pour confirmer.
+
+![vaccine courses: confirm delete](images-fr/vaccine_courses_confirm_delete.png)
+
+La fenêtre se ferme et la liste des calendriers de vaccination est actualisée. Un calendrier de vaccination en cours d'utilisation ne peut pas être supprimé : si l'un des calendriers sélectionnés ne peut pas être supprimé, un message `Ne peut pas faire ça !` vous en informe.
 
 ## Autorisations et restrictions
 
-Les programmes de vaccination ne sont visibles que sur le [Serveur Central Open mSupply](/docs/getting-started/central-server) et nécessite la préférence du dépot [`mobile: Uses vaccine module`](https://docs.msupply.org.nz/cold_chain_equipment:mobile?s[]=vaccine#enable_the_vaccine_module_for_the_mobile_store).
+Les programmes de vaccination ne peuvent être gérés que sur le [Serveur Central Open mSupply](/docs/getting-started/central-server) et nécessitent la préférence du dépôt [`mobile: Utilise le module de vaccin`](https://docs.msupply.org.nz/cold_chain_equipment:mobile?s[]=vaccine#enable_the_vaccine_module_for_the_mobile_store).
 
 ![mSupply Store Preference Vaccine Module](images/vaccine_module.png)
 
-Pour créer, modifier ou supprimer des programmes de vaccination ou des cours de vaccination, vous devez disposer de l’autorisation `Peut modifier les données centrale` activée dans l’onglet [Autorisations omSupply](https://docs.msupply.org.nz/admin:managing_users?s[]=permission#open_msupply_permissions_tab) de votre dépot central.
+Pour configurer des programmes de vaccination ou des calendriers de vaccination, vous devez disposer de l'autorisation `Peut modifier les données centrales` activée dans l'[onglet Autorisations Open mSupply](https://docs.msupply.org.nz/admin:managing_users?s[]=permission#open_msupply_permissions_tab) de votre dépôt central.
 
 ![Can Modify Central Data Permission](images/can_modify_central.png)
