@@ -308,7 +308,7 @@ Située dans le coin inférieur gauche, à gauche de la séquence de statuts.
 
 Cocher la case `Bloqué` empêche la Livraison Entrante d'être mise à jour vers le statut suivant. Une confirmation vous est demandée lorsque vous cochez ou décochez la case.
 
-![Case à cocher Bloqué](../../../images/holdcheckbox.png)
+![Case à cocher Bloqué](../../../images/holdcheckbox-fr.png)
 
 ### Bouton Confirmer
 
@@ -688,7 +688,7 @@ Sélectionnez simplement le donateur de cette ligne de stock.
 
 ## Lier une commande interne
 
-Si la [préférence du dépôt](/docs/settings/configuration/#store-preferences) `Peut lier manuellement une réquisition à une facture fournisseur` est activée dans le dépôt actuel, il est possible de lier une Livraison Entrante créée manuellement à une commande interne.
+Si la [préférence du dépôt](/fr/docs/settings/configuration/#preferences-du-depot) `Peut lier manuellement une réquisition à une facture fournisseur` est activée dans le dépôt actuel, il est possible de lier une Livraison Entrante créée manuellement à une commande interne.
 
 Cela permet de créer un lien entre la commande interne et la Livraison Entrante, et d'ajouter facilement à cette Livraison Entrante tous les articles de la commande.
 

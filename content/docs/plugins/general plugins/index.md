@@ -2,7 +2,7 @@
 title = "General Plugins"
 description = "Plugins designed for any organization"
 date = 2024-06-27T18:20:00+00:00
-updated = 2024-06-27T18:20:00+00:00
+updated = 2026-12-08
 draft = false
 weight = 5
 sort_by = "weight"
@@ -17,12 +17,12 @@ This page details plugins which are suitable for use by any organization.
 ## Population-based forecasting for vaccines
 
 <div class="tip">
-The <b>Population-based forecasting for vaccines</b> plugin can be found in our <a href="https://github.com/msupply-foundation/open-msupply-forecasting-plugins" target="_blank">GitHub plugin repository</a>.
+Population-based forecasting for vaccines is now built into Open mSupply, so you no longer need to install a plugin for it. Turn on the global preference <a href="/docs/manage/global-preferences/">Display population based forecasting</a> to use it. The plugin is still available in our <a href="https://github.com/msupply-foundation/open-msupply-forecasting-plugins" target="_blank">GitHub plugin repository</a> for older versions.
 </div>
 
 #### Overview
 
-The **Population-based forecasting for vaccines** plugin does three things:
+**Population-based forecasting for vaccines** does three things:
 
 1. It calculates the `Forecast demand` for vaccines based on the population of each facility
 2. It calculates the `Target stock` that each facility should have to service their `Forecast demand`
@@ -89,7 +89,7 @@ The suggested quantity to order is given in doses:
 </math>
 <br/>
 
-The `Target stock` and `Suggested quantity` are then displayed to the facility user to assist with decision-making while making an order for new stock:
+The `Target stock` and `Suggested quantity` are then displayed to the facility user to assist with decision-making while making an order for new stock. In the internal order line editor, choose `Population` as the forecast `Method`: the `Forecast` section shows the `Population served`, the working for each vaccine course, the `Monthly demand` and the `Target stock` (see [Internal Orders](/docs/replenishment/internal-orders/)):
 
 ![Internal order item detail for BCG vial showing stock on hand, suggested quantity and target stock](images/io_pop_forecast.png)
 
@@ -125,7 +125,7 @@ The item to forecast must be designated as a 'vaccine'. See the note for 'Is a v
 
 #### Notes
 
-**Note 1**: Enabling the **Population-based forecasting for vaccines** plugin will replace the _AMC forecasting method_ with the _Population-based forecasting method_. The AMC value will still be displayed to the facility user but the `Suggested quantity` will not use the AMC value to make its calculations.
+**Note 1**: When a line uses the `Population` forecast method instead of `AMC`, the AMC value is still displayed to the facility user but the `Suggested quantity` does not use the AMC value to make its calculations. The `Population` method is only available when the preference is on, the store's facility has a population served, and a vaccine course covers the item.
 
 **Note 2**: The `Forecast demand` is calculated for the [`Vaccine course`](/docs/programs/immunisations/#vaccine-courses), not the [`Vaccine item`](/docs/catalogue/items/). This means that the `Target stock` and `Suggested quantity` values also apply to the `Vaccine course` and not to the `Vaccine item`.
 
@@ -133,6 +133,6 @@ This is important to note because multiple vaccines items may be associated with
 
 In other words, the system does not take into account stock on order for _other_ vaccine items when displaying a `Suggested quantity` for a vaccine item.
 
-**Note 3**: the `Forecast demand` is not displayed explicitly to the facility user, but the values can be reviewed in the [mSupply Dashboard](/dashboard/presentation)
+**Note 3**: the `Forecast demand` is shown as the `Monthly demand` in the `Forecast` section of the internal order line editor. The values can also be reviewed in the [mSupply Dashboard](/dashboard/presentation)
 
 ![Vaccine course forecast demand table showing doses per month by store, target demographic, coverage rate and wastage rate](images/forecast_demand_grafana.png)

@@ -2,7 +2,7 @@
 title = "GAPS"
 description = "Gap analysis planning system"
 date = 2023-11-08T15:20:00+00:00
-updated = 2023-11-08T15:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 15
 sort_by = "weight"
@@ -89,7 +89,7 @@ The forecast demand for CCE capacity for the country can be determined by:
 
 To calculate how much CCE capacity is required to store vaccines it is necessary to know how much space each dose occupies in the CCE.
 
-The volume required to store each type of vaccine can be recorded in the [Item Catalogue](/docs/catalogue/items/#packaging-1).
+The volume required to store each type of vaccine can be recorded in the [Item Catalogue](/docs/catalogue/items/#general).
 
 Volumes for primary, secondary and tertiary packaging can be recorded so that the appropriate packaging level for each facility is used when calculating their storage volume requirements.
 
@@ -117,7 +117,7 @@ Each facility can submit a snapshot of their own `Population served` data in the
 
 This population data is then aggregated centrally to build a national population snapshot.
 
-![Store detail for Regional vaccine warehouse with Population Served field highlighted](images/store_population_served.png)
+![Store properties for Hillside Health Centre with the Population Served field highlighted](images/store_population_served.png)
 
 <div class="note">For demand calculations to stay relevant it is necessary for the <span style="font-family: monospace;color: #e05434; background-color: #fafafa;">Population served</span> data to be renewed on a periodic basis, e.g. annually. 
 <br>
@@ -130,15 +130,15 @@ This requires the introduction of a robust SOP to ensure facilities maintain up-
 
 The `Population indicators` are set at the central level in the [Demographics](/docs/manage/demographics/#adding-a-new-indicator) section.
 
-![Demographics page showing population indicators with name and percentage columns](images/demographics_population_indicators.png)
+![Demographics page with the percentage of each population indicator highlighted](images/demographics_population_indicators.png)
 
 #### Population growth rate
 
 To forecast beyond the current year it is necessary to estimate the annual population growth.
 
-The `Population growth` may be specified for the next 5 years in the [Demographics](/docs/manage/demographics/#yearly-growth-percentage) section.
+The `Population growth` may be specified for the next 5 years in the [Demographics](/docs/manage/demographics/#yearly-growth-percentage) section. Each year's growth rate is entered in the header of its column (`Year 1` to `Year 5`), and the projected population for that year is shown below it.
 
-![Demographics page showing population growth with projections across five years](images/demographics_population_growth.png)
+![Demographics page with the growth rates highlighted in the Year 1 to Year 5 column headers, and the population projected for each year](images/demographics_population_growth.png)
 
 ### 3. Specifying the national immunization program
 
@@ -153,7 +153,7 @@ To do this requires:
 
 The different vaccine courses that form part of the national immunization program are specified at the central level in the [Programs > Immunizations](/docs/programs/immunisations/#vaccine-courses) section.
 
-![Immunizations program showing vaccine courses list with checkboxes for selection](images/program_vaccine_courses.png)
+![Immunizations program showing the list of vaccine courses with their target demographic and number of doses](images/program_vaccine_courses.png)
 
 #### Specifying vaccine course variables
 
@@ -166,7 +166,9 @@ The variables that must be specified include:
 - The wastage rate
 - The number of doses required to complete the vaccine course
 
-![Edit vaccine course details dialog showing target demographic, coverage rate, wastage rate and dose schedule](images/program_vaccine_courses_detail.png)
+These are set on the `Course details` tab of the vaccine course window, and `Include in GAPS calculations` must be ticked for the course to be included in the forecast. Coverage and wastage rates can also be set for individual stores on the `Rates per store` tab.
+
+![Edit vaccine course details window on the Course details tab, showing target demographic, coverage rate, wastage rate and dose schedule](images/program_vaccine_courses_detail.png)
 
 ### 4. Reviewing the forecast demand
 

@@ -2,7 +2,7 @@
 title = "Stock"
 description = "Stock"
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 62
 sort_by = "weight"
@@ -61,9 +61,9 @@ If you use [campaigns](/docs/manage/campaigns/), you can also filter the list by
 
 ### Group by item
 
-To reduce the number of rows displayed in the table you can click the `Group by item` icon in the toolbar at the top right of the table:
+To reduce the number of rows displayed in the table you can click the `Group by item` icon in the toolbar at the top right of the table, next to the row count. Click it again to show the stock lines ungrouped.
 
-![Stock: filter](images/stock_group_by_item.png)
+![Stock: Group by item icon in the table toolbar](images/stock_group_by_item.png)
 
 Doing so will group stock lines by the item. Each group row shows the item code and the number of stock lines in the group, and you can expand it to see the stock lines:
 
@@ -75,7 +75,7 @@ The list of Stock can be exported to a comma separated file (csv) or an Excel fi
 
 ![Export button](images/export.png)
 
-The export function will download all stock lines, not just the current page, if you have more than 20 of them.
+The export function will download all stock lines, not just the current page.
 
 The exported data includes the campaign (`Activity`) column, so you can report on stock by campaign in your spreadsheet. Exports also include the **store name and code** (in the data itself, in the download filename, and in the Excel sheet name), so it is clear which store the data came from when you are working with exports from several stores.
 

@@ -19,7 +19,7 @@ When you are receiving stock, you can scan the barcode on each product to add it
 
 You can scan using a USB scanner (desktop app), the camera on an Android tablet, or the integrated scanner on a Honeywell Android device. Open mSupply reads both 1D and 2D barcodes, and can parse a GS1 barcode to extract the GTIN-14 code, batch number and expiry date.
 
-<div class="tip">Scanner hardware needs to be set up before you can use it. See <a href="/docs/settings/devices/#barcode-scanners">Devices settings</a> for how to detect and connect a USB scanner, and the <a href="/docs/distribution/outbound-shipments/barcode-scanning/">Outbound Shipment barcode scanning</a> page for how to use the Android camera and what GS1 barcodes look like.</div>
+<div class="tip">Scanner hardware needs to be set up before you can use it. See <a href="/docs/settings/devices/#barcode-scanners">Devices settings</a> for how to pair a USB scanner, and the <a href="/docs/distribution/outbound-shipments/barcode-scanning/">Outbound Shipment barcode scanning</a> page for how to use the Android camera and what GS1 barcodes look like.</div>
 
 ## Scanning stock into an inbound shipment
 

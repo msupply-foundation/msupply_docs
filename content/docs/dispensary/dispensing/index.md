@@ -2,7 +2,7 @@
 title = "Dispensing"
 description = "Dispensing stock to patients."
 date = 2022-03-19
-updated = 2026-09-14T00:00:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 3
 sort_by = "weight"
@@ -39,27 +39,28 @@ From this screen you can:
 
 ### Dispensing Record List
 
-1. The list of dispensing records is divided into 5 columns:
+1. The list of dispensing records is divided into 6 columns:
 
-| Column      | Description                          |
-| :---------- | :----------------------------------- |
-| **Name**    | Name of the Patient                  |
-| **Status**  | Current Status of the prescription   |
-| **Number**  | Reference Number of the prescription |
-| **Created** | Creation date of the prescription    |
-| **Comment** | Comment for the prescription         |
+| Column             | Description                                                        |
+| :----------------- | :----------------------------------------------------------------- |
+| **Name**           | Name of the Patient                                                |
+| **Status**         | Current Status of the prescription                                 |
+| **Number**         | Number of the prescription                                         |
+| **Dispensed date** | Date of the prescription (the backdated date if one has been set) |
+| **Reference**      | Reference of the prescription                                      |
+| **Comment**        | A comment icon, if the prescription has a comment                  |
 
-2. The list can display a fixed number of prescriptions per page. On the bottom left corner, you can see how many prescriptions are currently displayed on your screen.
+2. The list can display a fixed number of prescriptions per page. The total number of prescriptions is shown as `N rows` at the top right of the list.
 
-![Indicator showing the number of prescriptions currently displayed on the page](images/os_list_showing.png)
+![Row count showing the total number of prescriptions in the list](images/os_list_showing.png)
 
-3. If you have more prescriptions than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+3. If you have more prescriptions than the current limit, you can navigate to the other pages by tapping on the page number or using the right or left arrows (bottom right corner). The page numbers only appear when there is more than one page.
 
 ![Page navigation controls with page numbers and arrows for the prescriptions list](images/os_list_pagenumbers.png)
 
-4. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+4. You can also select a different number of rows to show per page from the table settings (the gear icon at the top right of the list).
 
-![Rows per page selector dropdown at the bottom right of the prescriptions list](images/rows-per-page-select.png)
+![Table settings open from the gear icon, showing the rows per page selector](images/rows-per-page-select.png)
 
 ### Searching for a prescription
 
@@ -73,9 +74,11 @@ The invoice number filter requires an exact match so searching for "1" will not 
 
 ### Exporting Prescriptions
 
-The list of Prescriptions can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page) and the file will be downloaded.
-The export function will download all Prescriptions, not just the current page, if you have more than 20 of them. Prescriptions are exported using sort order selected in the table, though of course you could easily sort the list in Excel or whatever you open the .csv file with.
-![Export button for downloading prescriptions as a CSV file](images/export.png)
+The list of Prescriptions can be exported to a comma separated file (csv). Simply click the `Export CSV` button (on the right, at the top of the page) and the file will be downloaded. The arrow beside the button lets you export to Excel instead.
+
+![Export CSV button, with its arrow for exporting to Excel](images/export.png)
+
+The export function will download all Prescriptions, not just the current page. Prescriptions are exported newest first, whatever the sort order in the table, though of course you could easily sort the list in Excel or whatever you open the .csv file with.
 
 ### Delete a Prescription
 
@@ -593,9 +596,9 @@ If a prescription has already been verified it can't be deleted, but it can be c
 This is done with the `Cancel dispensing record` button in the side panel.
 ![Cancel button in the side panel Actions section for cancelling a verified prescription](images/prescriptions_cancel_button.png)
 
-Once a prescription is cancelled, it will still show in the list of prescriptions, but with a status of `CANCELLED`.
+Once a prescription is cancelled, it will still show in the list of prescriptions, but with a status of `Cancelled`, and the row is greyed out.
 
-![Prescription in the list showing a CANCELLED status](images/prescription_cancelled.png)
+![Prescription in the list showing a Cancelled status](images/prescription_cancelled.png)
 
 ## Payment
 

@@ -2,7 +2,7 @@
 title = "Equipment"
 description = "Management of cold chain equipment"
 date = 2023-11-08T15:20:00+00:00
-updated = 2025-02-20
+updated = 2026-12-08
 draft = false
 weight = 10
 sort_by = "weight"
@@ -147,9 +147,9 @@ This usually happens when you have an asset in your import file which has the sa
 
 #### Export
 
-A list of existing assets can be exported as a csv using the `Export CSV` button.
+A list of existing assets can be exported as a csv using the `Export CSV` button. The arrow beside the button lets you export to Excel instead.
 
-![Export button](images/export.png)
+![Export CSV button, with its arrow for exporting to Excel](images/export.png)
 
 ### QR code scanning
 

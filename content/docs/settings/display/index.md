@@ -2,7 +2,7 @@
 title = "Display Settings"
 description = "Customise how the site looks for you"
 date = 2022-05-17
-updated = 2022-05-17
+updated = 2026-12-08
 draft = false
 weight = 3
 sort_by = "weight"
@@ -31,9 +31,11 @@ You will see the `Display settings` at the top, click on this to view the option
 
 ![Location: list](images/display_settings.png)
 
+The `Custom theme` and `Custom logo` options are only shown to users with the `Access server administration` permission.
+
 ## Language
 
-To change the language, you simply have to select from the drop down list. The language selected will only affect you - each user can select the language which they want to view.
+To change the language, click the current language next to `Language` and select from the list. Languages which are written right to left are marked `RTL`. The language selected will only affect you - each user can select the language which they want to view.
 
 ![Language](images/change_language.png)
 
@@ -49,9 +51,11 @@ It is possible to use a custom logo for the site. The new logo will be shown for
 
 The logo will need to be in the `svg` format. To update, simply
 
-- enable the custom logo by clicking the toggle switch
+- enable the custom logo by clicking the `Custom logo` toggle switch
 - copy the text of the .svg file and paste it into the text area
-- click save
+- click `Save`
+
+To go back to the standard logo, turn the toggle switch off. This takes effect straight away, without saving.
 
 ![Edit custom logo](images/edit_logo.png)
 
@@ -60,8 +64,14 @@ The logo will need to be in the `svg` format. To update, simply
 You can also configure a custom look for your site by using a custom theme. This is an advanced configuration feature and the changes you make here are shown to all users of the site so be careful!
 To update the theme:
 
-- enable the custom theme by clicking the toggle switch
-- you'll see a sample of the current theme in the text area - this shows you what can be updated
-- edit the theme and click save to view the results
+- enable the custom theme by clicking the `Custom theme` toggle switch
+- the text area shows the saved theme or, if there isn't one, a one-line starting theme which sets the `brand` colour
+- edit the theme and click `Save` to view the results
 
 ![Edit custom logo](images/edit_theme.png)
+
+The theme sets the app's colours. Give a setting such as `brand` a hex colour, for example `{ "brand": "#0b6e99" }`: anything you leave out keeps its standard value, and separate `light` and `dark` blocks can set the colours for each mode. Hover over the information icon next to `Custom theme` for a reminder. To go back to the standard theme, turn the toggle switch off.
+
+## Dark mode
+
+Turn on the `Dark mode` toggle switch to show the site with a dark background. Like the language, this only affects you, on the device you are using.

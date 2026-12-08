@@ -189,7 +189,7 @@ S'il n'y a pas de lots avec du stock pour cet article, votre liste de lots sera 
 
 Lors de la consultation d'un inventaire spécifique, cliquez sur le bouton `Exporter ou imprimer` en haut à droite de la page.
 
-![Bouton imprimer](../../images/print_button.png)
+![Bouton imprimer](../../images/print_button-fr.png)
 
 Une fenêtre `Sélectionner un formulaire` apparaît. Choisissez le rapport souhaité (par exemple une feuille d'inventaire, avec ou sans les quantités théoriques, ou un rapport d'écarts d'inventaire), puis cliquez sur `Imprimer` pour l'imprimer, ou sur `Télechargement PDF` pour l'enregistrer en fichier PDF.
 

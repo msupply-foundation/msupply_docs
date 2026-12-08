@@ -2,7 +2,7 @@
 title = "Customer Returns"
 description = "Receiving returned stock from your customers"
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 44
 sort_by = "weight"
@@ -66,9 +66,9 @@ For example: click `Add filter` and choose `Name` to filter by the customer name
 
 The list of Customer Returns can be exported to a comma separated file (csv). Simply click the `Export CSV` button (on the right, at the top of the page)
 
-![Export button](images/export.png)
+![Export CSV button, with its arrow for exporting to Excel](images/export.png)
 
-and the file will be downloaded. The export function will download all Customer Returns, not just the current page, if you have more returns than the current page limit.
+and the file will be downloaded. The arrow beside the button lets you export to Excel instead. The export function will download all Customer Returns, not just the current page, if you have more returns than the current page limit.
 
 ### Delete a Customer Return
 
@@ -115,7 +115,7 @@ In the below example, we are wanting to receive returned stock from <b>Slytherin
 ![Create Customer Return](images/ir_create.png)
 
 <div class="tip">
-You can tell if a customer is also using Open mSupply in their store. If they do, you will see an icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> next to the customer code. 
+You can tell if a customer is also using Open mSupply in their store. If they do, you will see a house icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> next to the customer code. Customers who are not using Open mSupply have a truck icon instead.
 </div>
 
 2. Once you click on a customer, your Customer Return is automatically created

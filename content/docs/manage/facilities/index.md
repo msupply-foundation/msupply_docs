@@ -2,7 +2,7 @@
 title = "Stores"
 description = "Manage all stores"
 date = 2022-05-17T16:20:00+00:00
-updated = 2022-05-17T16:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 1
 sort_by = "weight"
@@ -33,19 +33,15 @@ The list of Stores is divided into 5 columns:
 | **Customer** | Whether this store is a customer |
 | **Donor**    | Whether this store is a donor    |
 
-<div class="tip">
-You can tell if a customer is also using Open mSupply in their store if they have an icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> next to the code. 
-</div>
-
-1. The list can display a fixed number of stores per page. On the bottom left corner, you can see how many stores are currently displayed on your screen.
-2. If you have more stores than the current limit, you can navigate to the other pages by clicking on the page number or using the right of left arrows (bottom right corner).
-3. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+1. The number of stores in the list is shown at the top right of the list (for example `11 rows`).
+2. If you have more stores than fit on one page, a pager appears at the bottom of the list. Navigate to the other pages by clicking on the page number or using the right or left arrows.
+3. You can select a different number of rows to show per page using `Rows per page` in the table settings menu (the cog icon at the top right of the list).
 
 ### Searching stores
 
 You can filter the list of stores by name or by code. This can be useful if you're looking for one particular store!
 
-In the search bar in the top left of your screen, type some (or all) of a store name or store code. The list will now contain all matching stores:
+In the `Code or name` filter at the top left of the list, type some (or all) of a store name or store code. The list will now contain all matching stores:
 
 ![Stores filter](images/facilities_filter.png)
 
@@ -53,11 +49,13 @@ In the search bar in the top left of your screen, type some (or all) of a store 
 
 Store preferences allow the configuration of Open mSupply for a specific store. A short description of each preference is given below, with further detail in their related areas of the documentation.
 
-To configure preferences for a store, select that store from the list - a new window will open.
+To configure preferences for a store, select that store from the list. The store editor will open: click the `Preferences` tab.
 
 ![Store preferences](images/store_preferences.png)
 
-Toggle the preferences on or off as required, and close when you are finished.
+You can type in the box at the top of the tab to filter the list of preferences. Toggle the preferences on or off as required. Some preferences are in collapsible groups (`Procurement` and `Dispensing`) below the other preferences: click a group to open it.
+
+When you are finished, click `Save` to save your changes, or `Cancel` to close the window without saving.
 
 ### Available Preferences
 
@@ -80,11 +78,6 @@ Toggle the preferences on or off as required, and close when you are finished.
         <tr>
             <td>Order in packs</td>
             <td>Defaults the Internal Order/Requisition representation to packs instead of units</td>
-        </tr>
-        <tr>
-            <td>Use procurement functionality</td>
-            <td>Enables procurement functionality including <code>Purchase Orders</code> and
-                <code>External inbound shipments</code></td>
         </tr>
         <tr>
             <td>Sort available batches by VVM status then expiry</td>
@@ -119,11 +112,11 @@ Toggle the preferences on or off as required, and close when you are finished.
             <td>View stock levels and transactions for vaccine items in doses, rather than units or packs</td>
         </tr>
         <tr>
-            <td>Can create Internal Order from a Requisition</td>
+            <td>Can create internal order from a requisition</td>
             <td>Allows users to create an Internal Order from a Requisition</td>
         </tr>
         <tr>
-            <td>Select destination store for an Internal Order</td>
+            <td>Select destination store for an internal order</td>
             <td>Allows users to select the destination store when creating an Internal Order from a Requisition to
                 change the destination of the supplier's Outbound Shipment</td>
         </tr>
@@ -136,7 +129,7 @@ Toggle the preferences on or off as required, and close when you are finished.
         </tr>
         <tr>
             <td>Inbound shipment (external) lines must be authorised</td>
-            <td>When this preference is enabled, lines on inbound shipments from external suppliers (i.e. suppliers who are not also Open mSupply stores) cannot be confirmed and added to your stock until they have been authorised by a user with the appropriate permission.</td>
+            <td>In the <code>Procurement</code> group. When this preference is enabled, lines on inbound shipments from external suppliers (i.e. suppliers who are not also Open mSupply stores) cannot be confirmed and added to your stock until they have been authorised by a user with the appropriate permission.</td>
         </tr>
         <tr>
             <td>Number of months to check for consumption when calculating out of stock products</td>
@@ -200,25 +193,25 @@ Most store preferences are still managed through the Legacy mSupply central serv
 
 ## Store Properties
 
-To edit the properties of a store in the list, click on it. This will open a new `Edit Store` window.
+To edit the properties of a store in the list, click on it. This will open the store editor on its `Properties` tab. If no store properties have been set up for your installation, the tab shows `No properties defined`.
 
 ![Facility Properties tab showing no properties defined](images/facilities-no-properties-defined.png)
 
-From this window, you can edit the store properties.
+From this window, you can edit the store properties. The store's GPS location is shown at the top right: click `Update live location` to record the current location of your device.
 
 ![Edit facility](images/edit_properties.png)
 
-- Click `OK` to save your changes and close the window
-- Click `OK & Next` to save your changes and start editing the next store
+- Click `Save` to save your changes and close the window
+- Click `Save & next` to save your changes and start editing the next store in the list
 - Click `Cancel` at any time to revert your changes and close the window
 
 ### Editing your store properties
 
-Any store can view and edit their own properties. If properties have been configured, an additional `Edit` button will be visible in the app footer, next to your store name:
+Any store can view and edit their own properties. Click your store name in the app footer to open the `Select a store` window, then click `Edit this store` at the top of the window:
 
 ![Footer: store edit](images/footer_store_edit.png)
 
-Click the `Edit` button to open a new window, where you can edit the properties for your store.
+This opens the store editor for your store, where you can edit its properties.
 
 <div class='note'>
 Some properties can be disabled here. This means they are only editable on the Open mSupply Central Server.
@@ -226,7 +219,7 @@ Some properties can be disabled here. This means they are only editable on the O
 
 ![Edit own store](images/edit_remote_store.png)
 
-Once you are happy with your changes, click `OK` to save and close the window.
+Once you are happy with your changes, click `Save` to save and close the window.
 
 Click `Cancel` at any time to revert your changes and close the window.
 

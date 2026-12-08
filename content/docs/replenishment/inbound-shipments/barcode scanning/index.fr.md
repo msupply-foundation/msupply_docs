@@ -19,7 +19,7 @@ Lorsque vous recevez du stock, vous pouvez scanner le code-barres de chaque prod
 
 Vous pouvez scanner avec un lecteur USB (application de bureau), l'appareil photo d'une tablette Android, ou le lecteur intégré d'un appareil Android Honeywell. Open mSupply lit les codes-barres 1D et 2D, et peut analyser un code-barres GS1 pour en extraire le code GTIN-14, le numéro de lot et la date d'expiration.
 
-<div class="tip">Le matériel de lecture doit être configuré avant de pouvoir être utilisé. Consultez <a href="/docs/settings/devices/#barcode-scanners">Paramètres des appareils</a> pour savoir comment détecter et connecter un lecteur USB, et la page <a href="/docs/distribution/outbound-shipments/barcode-scanning/">Lecture de codes-barres des livraisons sortantes</a> pour savoir comment utiliser l'appareil photo Android et à quoi ressemblent les codes-barres GS1.</div>
+<div class="tip">Le matériel de lecture doit être configuré avant de pouvoir être utilisé. Consultez <a href="/fr/docs/settings/devices/#scanners-de-codes-barres">Paramètres des appareils</a> pour savoir comment appairer un lecteur USB, et la page <a href="/docs/distribution/outbound-shipments/barcode-scanning/">Lecture de codes-barres des livraisons sortantes</a> pour savoir comment utiliser l'appareil photo Android et à quoi ressemblent les codes-barres GS1.</div>
 
 ## Scanner du stock dans une livraison entrante
 

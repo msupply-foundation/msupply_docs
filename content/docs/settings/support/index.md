@@ -2,7 +2,7 @@
 title = "Support"
 description = "Is something wrong? Here are some tools to help."
 date = 2022-05-17
-updated = 2022-05-17
+updated = 2026-12-08
 draft = false
 weight = 5
 sort_by = "weight"
@@ -27,9 +27,9 @@ You will see the `Support` section below the Synchronisation settings, click on 
 
 ![Support: server log](images/support_server_log.png)
 
-The Support section allows you to view the server log files and download your database for support purposes.
+The Support section allows you to view the server log files and download your database for support purposes. It also lists the plugins installed for this app under `Installed plugins`.
 
-Pressing the `View` button will open a new window which allows you to select the log file to view. The logs shown in the `Server log` drop down are all of the logs currently available on the server.
+Pressing the `View` button will open a new window which allows you to select the log file to view. The logs shown in the `Server log` drop down are all of the logs currently available on the server, including older, compressed (`.gz`) log files.
 
 ![Support: select log](images/support_select_log.png)
 
@@ -56,6 +56,8 @@ After selecting a log file to view, the contents of the log is loaded. This make
 When loaded, you'll see the text contents of the log:
 
 ![Support: select log](images/support_log_contents.png)
+
+If the log is too large to show in full, only its most recent entries are shown, with a notice above the text. Click `Save` to save the whole log file, or `Copy to clipboard` to copy the text that is shown. Click `OK` to close the window.
 
 To download the database, press the `Download` button. You can find this download in your download folder.
 

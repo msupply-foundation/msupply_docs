@@ -216,7 +216,7 @@ Située dans le coin inférieur gauche, à gauche de la séquence de statuts.
 
 Cocher la case `Bloqué` empêche le Retour fournisseur d'être mis à jour vers le statut suivant. Une confirmation vous est demandée avant d'activer ou de désactiver le blocage. La case n'est plus affichée une fois que le retour a été <code>EXPÉDIÉ</code>.
 
-![Case à cocher Bloqué](../../images/holdcheckbox.png)
+![Case à cocher Bloqué](../../images/holdcheckbox-fr.png)
 
 ### Bouton Confirmer
 

@@ -2,7 +2,7 @@
 title = "Outbound Shipments"
 description = "Issuing stock to your customers."
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 23
 sort_by = "weight"
@@ -68,11 +68,11 @@ Type the name of a customer in the `Name` field. All the shipments for this cust
 
 ### Exporting Outbound Shipments
 
-The list of Outbound Shipments can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page)
+The list of Outbound Shipments can be exported to a comma separated file (csv). Simply click the `Export CSV` button (on the right, at the top of the page)
 
 ![Export button](images/export.png)
 
-and the file will be downloaded. The export function will download all Outbound Shipments, not just the current page, if you have more than 20 of them.
+and the file will be downloaded. The arrow beside the button lets you export to Excel instead. The export function will download all Outbound Shipments, not just the current page.
 
 ### Delete an Outbound Shipment
 
@@ -101,14 +101,14 @@ You can do this from two places:
 
 <div class="note">You can only copy <b>one</b> shipment at a time. If you select more than one in the list, the <code>Make a copy</code> button is disabled. You also need permission to edit Outbound Shipments.</div>
 
-A confirmation appears — for example _"This will create a copy of Shipment #15 for Kamo Regional Warehouse."_ Click to confirm, and a new shipment is created and opened for you. A notification confirms the new shipment number, for example _"Shipment #28 created as a copy of #15."_
+A confirmation appears – for example _"This will create a copy of Shipment #15 for Kamo Regional Warehouse."_ Click to confirm, and a new shipment is created and opened for you. A notification confirms the new shipment number, for example _"Shipment #28 created as a copy of #15."_
 
 The copy is always created as a brand new shipment with the status `NEW`, so you can review and change it before processing it. The following is carried over from the original shipment:
 
 - the **customer**, and the customer reference
 - the **comment** (prefixed so you can see where it came from, for example _"Copied from shipment #15 (...)"_)
 - transport details, charges, tax and currency
-- the **lines** — each item and its quantity
+- the **lines** – each item and its quantity
 
 The following is **not** carried over, so that the copy behaves like a fresh shipment:
 
@@ -142,7 +142,7 @@ In the below example, we are issuing stock to <b>Kamo Regional Warehouse</b>.
 ![gif](images/os_select_customer.png)
 
 <div class="tip">
-You can tell if a customer is also using Open mSupply in their store if they have an icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> next to the customer code. 
+You can tell if a customer is also using Open mSupply in their store if they have a house icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> next to the customer code. Customers who are not using Open mSupply have a truck icon instead.
 </div>
 
 2. Once you tap or press `Enter`, or click on a customer, your Outbound Shipment is automatically created
@@ -703,6 +703,6 @@ Each batch on the shipment is listed as its own line. (The `Group by item` switc
 
 If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 
-Click on the `Show / hide columns` button which is at the top right of the table. This gives a list of the columns available - you can check the columns you want to see. The options chosen are stored for the current browser, so next time you view an Outbound Shipment, you will see the selected columns only.
+Click on the `Edit columns` button (an icon) which is at the top right of the table. This gives a list of the columns available: click the eye icon of a column to show or hide it. You can also move and pin columns, and `Show all`, `Hide all` or `Reset order`. The options chosen are stored for the current browser, so next time you view an Outbound Shipment, you will see the selected columns only.
 
 ![Hide column button](../../../images/table_filter_button.png)

@@ -2,7 +2,7 @@
 title = "GraphQL API"
 description = "Integrating with Open mSupply using the GraphQL API"
 date = 2024-06-27T18:20:00+00:00
-updated = 2024-06-27T18:20:00+00:00
+updated = 2026-12-08
 draft = false
 weight = 7
 sort_by = "weight"
@@ -28,7 +28,7 @@ For details about GraphQL itself, see the link above.
 
 Our API is internally documented. You can browse to your local server instance with the URL `/graphql` to view and interact with the API. Alternatively, the [demo server](https://demo-open.msupply.org/graphql) is available to explore if you do not have a local instance.
 
-To open the documentation panel, click the 'docs' button:
+To open the documentation panel, click the Docs button in the sidebar on the left of the GraphiQL playground:
 
 <p>
     <img alt="Docs button" src="images/api_docs_button_dark.png" class="d" />
@@ -42,11 +42,11 @@ This will open the panel, allowing you to explore further the available endpoint
     <img alt="Docs" src="images/api_docs.png" class="l" />
 </p>
 
-Using the local instance will use a bundled version of the GraphiQL playground. You can use alternative tools, such as the [online graphiql explorer](https://graphiql-online.com/) by entering in the server URL.
+Using the local instance will use a bundled version of the GraphiQL playground. GraphiQL has its own light and dark themes, which you can change in its settings dialog (the cog button at the bottom of the sidebar). You can use alternative tools, such as the [online graphiql explorer](https://graphiql-online.com/) by entering in the server URL.
 
 ## Getting started
 
-The API will require you to be logged in. This process has been simplified for you, in the test environment. You can click the login button:
+The API will require you to be logged in. This process has been simplified for you, in the test environment. You can click the Login button in the sidebar:
 
 <p>
     <img alt="Login button" src="images/api_login_button_dark.png" class="d" />
@@ -62,7 +62,7 @@ to show the login form:
 
 Once you've entered details and logged in, you are able to use other API methods - limited by the permissions of the user which you've logged in as.
 
-To help you, queries can be created using the _explorer_ function. Click the explorer button get started:
+To help you, queries can be created using the _explorer_ function. Click the Explorer button in the sidebar to get started:
 
 <p>
     <img alt="Explorer button" src="images/api_explorer_button_dark.png" class="d" />

@@ -2,7 +2,7 @@
 title = "Stock"
 description = "Stock"
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 62
 sort_by = "weight"
@@ -61,9 +61,9 @@ Si vous utilisez les [campagnes](/docs/manage/campaigns/), vous pouvez aussi fil
 
 ### Grouper par article
 
-Pour réduire le nombre de lignes affichées dans le tableau, vous pouvez cliquer sur l'icône `Grouper par article` dans la barre d'outils en haut à droite du tableau :
+Pour réduire le nombre de lignes affichées dans le tableau, vous pouvez cliquer sur l'icône `Grouper par article` dans la barre d'outils en haut à droite du tableau, à côté du nombre de lignes. Cliquez à nouveau dessus pour afficher les lignes de stock sans regroupement.
 
-![Stock : filtre](images/stock_group_by_item.png)
+![Stock : icône Grouper par article dans la barre d'outils du tableau](images-fr/stock_group_by_item.png)
 
 Les lignes de stock sont alors regroupées par article. Chaque ligne de groupe affiche le code de l'article et le nombre de lignes de stock du groupe, et vous pouvez la déplier pour voir les lignes de stock :
 
@@ -73,9 +73,9 @@ Les lignes de stock sont alors regroupées par article. Chaque ligne de groupe a
 
 La liste du stock peut être exportée en fichier CSV ou Excel. Cliquez simplement sur le bouton `Exporter CSV` (à droite, en haut de la page) pour télécharger le fichier, ou utilisez sa flèche pour exporter vers Excel :
 
-![Bouton d'export](images/export.png)
+![Bouton d'export](images-fr/export.png)
 
-La fonction d'export téléchargera toutes les lignes de stock, pas seulement la page actuelle, si vous en avez plus de 20.
+La fonction d'export téléchargera toutes les lignes de stock, pas seulement la page actuelle.
 
 Les données exportées incluent la colonne des campagnes (`Campagne`), pour que vous puissiez faire un rapport sur le stock par campagne dans votre tableur. Les exports incluent aussi le **nom et le code du dépôt** (dans les données elles-mêmes, dans le nom du fichier téléchargé et dans le nom de la feuille Excel), pour savoir clairement de quel dépôt proviennent les données lorsque vous travaillez avec des exports de plusieurs dépôts.
 

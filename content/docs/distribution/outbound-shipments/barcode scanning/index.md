@@ -2,7 +2,7 @@
 title = "Barcode scanning"
 description = "Adding stock to an Outbound Shipment with a barcode scanner."
 date = 2023-05-03T18:20:00+00:00
-updated = 2026-06-08T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 111
 sort_by = "weight"
@@ -17,13 +17,13 @@ top = false
 
 If using the desktop or Android apps, you have the option of scanning items in order to add them to the Outbound Shipment. Open mSupply supports several types of scanner:
 
-- **USB barcode scanners** (desktop app) - both serial-mode and keyboard-mode scanners are supported. Serial scanners are preferred as we have found them to be more reliable. We have been using Zebra USB scanners (DS-22). Any hand held barcode scanner should work, though we may need to update to support different models - if you have another model, please get in touch.
+- **USB barcode scanners** (desktop app) - both HID-mode and keyboard-mode scanners are supported. HID mode is preferred as we have found it to be more reliable. We have been using Zebra USB scanners (DS-22). Any hand held barcode scanner should work, though we may need to update to support different models - if you have another model, please get in touch.
 - **The Android camera** (Android tablets) - see [Using the Android camera for barcode scanning](#using-the-android-camera-for-barcode-scanning) below
 - **Integrated scanners on Honeywell Android devices** - if Open mSupply is running on a Honeywell device with a built-in scanner, it is detected automatically and used in place of the camera
 
 It is recommended to set the scanner to 'continuous scan' mode if it supports this, so you can scan several items one after another without restarting the scanner.
 
-<div class="tip">USB scanner hardware needs to be detected once before it can be used. This is done from <strong>Admin &gt; Settings &gt; Barcode Scanners</strong>. See <a href="/docs/settings/devices/#barcode-scanners">Devices settings</a> for how to detect and connect a scanner.</div>
+<div class="tip">A USB scanner needs to be paired once before it can be used. This is done from <strong>Settings &gt; Devices</strong>. See <a href="/docs/settings/devices/#barcode-scanners">Devices settings</a> for how to pair a scanner.</div>
 
 ## Using the android camera for barcode scanning
 
@@ -48,11 +48,11 @@ on OpenmSupply :
 - Navigate and expand the Inventory section
 - Click on `Stock`
 - View a stock in detail
-- Click the `[-]` button
-- Either using the android camera or the scanner, scan the barcode
-- See that the `Barcode` field now has the code.
+- With a scanner, simply scan the barcode while the stock line is open. On an android tablet, tap the `Scan` button beside the `Barcode` field and scan the barcode with the camera
+- See that the `Barcode` field now has the code. If the barcode also holds a batch number or expiry date, those fields are filled in too
+- Click `Save`
 
-![Introducing barcode to stock](images/view_stock_adding_barcode.jpg)
+![Stock line details with the Barcode field highlighted](images/view_stock_adding_barcode.jpg)
 
 ### Issuing stock out using the barcode
 

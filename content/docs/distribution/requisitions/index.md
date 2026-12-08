@@ -2,7 +2,7 @@
 title = "Requisitions"
 description = "Managing your customers orders."
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 22
 sort_by = "weight"
@@ -70,9 +70,9 @@ All the requisitions which match the filters will appear in the list.
 
 The list of Requisitions can be exported to a comma separated file (csv). Simply click the `Export CSV` button (on the right, at the top of the page)
 
-![Export button](images/export.png)
+![Export CSV button, with its arrow for exporting to Excel](images/export.png)
 
-and the file will be downloaded. The export function will download all
+and the file will be downloaded. The arrow beside the button lets you export to Excel instead. The export function will download all
 Requisitions, not just the current page.
 
 ### Delete a Requisition

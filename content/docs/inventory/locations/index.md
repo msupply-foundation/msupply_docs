@@ -2,7 +2,7 @@
 title = "Locations"
 description = "Manage your storage location"
 date = 2023-05-12T18:20:00+00:00
-updated = 2023-05-12T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 1
 sort_by = "weight"
@@ -86,14 +86,16 @@ When doing so, you'll be able to filter the locations based on available volume,
 
 ![Location picker](images/location_picker.png)
 
-You can filter the list of locations displayed by typing into the input at the top of this window; this will filter the locations by name and/or code.
-The three buttons across the top allow you to easily filter by volume:
+Each location in the list shows how much of its volume is already used. You can filter the list of locations displayed by typing into the `Location` field; this will filter the locations by name and/or code.
+The three tabs across the top of the list allow you to easily filter by volume:
 
-| Button    | Action                                                             |
-| --------- | ------------------------------------------------------------------ |
-| ALL       | Shows all locations                                                |
-| EMPTY     | Will only show locations which have no stock in them               |
-| AVAILABLE | Shows locations which have enough capacity to store the stock line |
+| Tab         | Action                                                                                  |
+| ----------- | --------------------------------------------------------------------------------------- |
+| `All`       | Shows all locations                                                                     |
+| `Empty`     | Will only show locations which have no stock in them                                    |
+| `Available` | Shows locations which have enough capacity to store the stock line, and are not on hold |
+
+To remove the location from the stock, click the `x` in the `Location` field.
 
 <div class="note">The calculation of the available space requires the correct volume of the location to be specified and that all of the stock in that location has a <a href="/docs/inventory/stock-view/#volume-per-pack">volume recorded</a></div>
 
