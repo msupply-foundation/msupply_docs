@@ -2,7 +2,7 @@
 title = "Introduction"
 description = "Open mSupply Introduction."
 date = 2024-10-17
-updated = 2025-02-19
+updated = 2026-12-08
 draft = false
 weight = 1
 sort_by = "weight"
@@ -125,9 +125,9 @@ Note that we are also currently working through testing the migration process an
 4. The store(s) will need to be added to the Open mSupply site in the Legacy mSupply central server as detailed in [Adding stores](https://docs.msupply.org.nz/synchronisation:sync_sites#adding_stores)
 5. Deploy Open mSupply to your device from the [Open mSupply GitHub repository](https://github.com/msupply-foundation/open-msupply). Consult with TMF support to make sure that you are deploying the correct version
 6. Initiate Open mSupply on the device. You should see something like the screen below.
-   - URL: This is the URL of your mSupply central server. Consult with TMF support to make sure that you have the correct URL
+   - Central server URL: This is the URL of your mSupply central server. Consult with TMF support to make sure that you have the correct URL
    - Site name: As entered in [Creating New Sync Sites](https://docs.msupply.org.nz/synchronisation:sync_sites#creating_new_sync_sites)
-   - Password: As entered in [Creating New Sync Sites](https://docs.msupply.org.nz/synchronisation:sync_sites#creating_new_sync_sites)
+   - Site password: As entered in [Creating New Sync Sites](https://docs.msupply.org.nz/synchronisation:sync_sites#creating_new_sync_sites)
 
 ![Initialisation](images/initialisation.png)
 

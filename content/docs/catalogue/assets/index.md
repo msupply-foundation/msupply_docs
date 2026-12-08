@@ -2,7 +2,7 @@
 title = "Assets"
 description = "Viewing assets."
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 52
 sort_by = "weight"
@@ -41,13 +41,13 @@ The asset list is divided into 7 columns:
 
 ![Assets page](images-en/assets_page.png)
 
-The list can display a fixed number of assets per page. The total number of assets shows as `N rows` at the top right of the list.
+The list can display a fixed number of assets per page. The total number of assets is shown as `N rows` at the top right of the list.
 
-If you have more assets than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+If you have more assets than the current limit, you can navigate to the other pages by tapping on the page number or using the right or left arrows (bottom right corner). The page numbers only appear when there is more than one page.
 
 ![Page](../../images/list_pagenumbers.png)
 
-You can also select a different number of rows to show per page using the option at the bottom right of the page.
+You can also select a different number of rows to show per page from the table settings (the gear icon at the top right of the list).
 
 ![Rows per page](../../images/rows-per-page-select.png)
 

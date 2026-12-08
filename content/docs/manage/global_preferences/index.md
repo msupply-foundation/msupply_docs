@@ -2,7 +2,7 @@
 title = "Global Preferences"
 description = "Global Preferences Configuration"
 date =  2025-05-21
-updated = 2025-05-21
+updated = 2026-12-08
 draft = false
 weight = 3
 sort_by = "weight"
@@ -21,12 +21,16 @@ To edit Global Preferences, including custom translations, your user needs the <
 
 ## Viewing Global Preferences
 
-To configure Global Preferences, go to the `Global Preferences` page under the `Manage` menu:
+To configure Global Preferences, go to the `Global preferences` page under the `Manage` menu:
 ![goto: global preferences](images/goto_global_preferences.png)
 
 You will be presented with the set of currently available Global Preferences:
 
 ![facility list](images/edit_global_preferences.png)
+
+Each change is saved as soon as you make it: there is no `Save` button on this page. The exceptions are `Custom translations` and `Global logo`, which open their own editor with its own `Save` button when you click `Edit`.
+
+Some preferences are in collapsible groups below the other preferences: `Procurement`, `Average monthly consumption`, `Expired stock`, `Backdating` and `Dispensing`. Click a group to open it. You can also type in the `Filter preferences` box at the top of the page to find a preference by name.
 
 ## Available Preferences
 
@@ -35,17 +39,21 @@ You will be presented with the set of currently available Global Preferences:
 | **Allow tracking of stock by donor**                              | Adds a donor column to stock management screens. This allows you to track which donor a stock item is from.                                                                                                                                                                                                                                                                                                                                                                           |
 | **Gender options**                                                | The gender options available for clinicians and patients. This defines the options shown in gender filters and which can be assigned to clinicians and patients.                                                                                                                                                                                                                                                                                                                      |
 | **Show contact tracing**                                          | Enables the [Contact Tracing](/docs/programs/patient-programs/#contact-tracing) feature for Patients                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Custom Translations**                                           | Configure overrides for terms used throughout the application.                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **Sync records display threshold**                                | The number of sync records that will need to be pending before showing an indicator over the Sync menu item                                                                                                                                                                                                                                                                                                                                                                           |
-| **Authorise purchase orders**.                                    | Whether the purchase order process includes an authorisation step                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Custom translations**                                           | Configure overrides for terms used throughout the application.                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| **Sync records display threshold**                                | The number of sync records that will need to be pending before their count is shown in the sync status in the app footer                                                                                                                                                                                                                                                                                                                                                                           |
+| **Authorise purchase orders**                                     | In the `Procurement` group. Whether the purchase order process includes an authorisation step                                                                                                                                                                                                                                                                                                                                                                                         |
 | **Prevent transfers from this many months before initialisation** | When migrating older mSupply Desktop & mobile sites to Open mSupply this preference can prevent the generation of hundreds of locked inbound shipments. Open mSupply will not create `Picked` status inbound shipments corresponding to outbound shipments from supplier's stores that were picked this many months before the date the site was initialised. Similarly, it will not make customer requisitions for internal orders finalised this many months before initialisation. |
-| **Authorise goods received**                                      | Whether the goods receiving process includes an authorisation step                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **Item margin overrides supplier margin**                         | Give priority to the item margin on the receiving store over the supplier's margin if both are configured when receiving an inbound shipment.                                                                                                                                                                                                                                                                                                                                         |
 | **Display population based forecasting**                          | Whether to show the population based forecasting calculation instead of the standard AMC calculation in internal orders and requisitions. This will also show the target stock (population) field in internal orders and requisitions.                                                                                                                                                                                                                                                |
+| **Warn when requested quantity exceeds suggested quantity in requisitions** | Marks requisition and internal order lines where the requested quantity is more than the suggested quantity.                                                                                                                                                                                                                                                                                                                                                                  |
+| **Transfer stock to internal customers at cost price**            | Outbound shipments to internal customers (other stores on this system) are priced at the supplying store's cost price instead of its sell price.                                                                                                                                                                                                                                                                                                                                      |
+| **Enable GAPS**                                                   | Turns on the [GAPS](/docs/coldchain/gaps/) features.                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **Global logo**                                                   | The logo printed on reports for any store that has no logo of its own. Click `Edit` to upload, replace or remove it.                                                                                                                                                                                                                                                                                                                                                                  |
+| **Decimal places to show for numbers**                            | How many decimal places numbers are shown with, from 0 to 10. The default is 2.                                                                                                                                                                                                                                                                                                                                                                                                       |
 
 ### Average Monthly Consumption (AMC)
 
-The `Average Monthly Consumption` preferences allow you to customise the item consumption calculation for your stores.
+The preferences in the `Average monthly consumption` group allow you to customise the item consumption calculation for your stores.
 
 ![amc preferences](images/amc_preferences.png)
 
@@ -68,7 +76,7 @@ Lookback days are calculated as `Days in a month * Lookback months`.
 
 ### Backdating
 
-The `Backdating` preference is where to enable and configure the backdating of shipments (inbound and outbound) and inventory adjustments.
+The `Backdating` group is where to enable and configure the backdating of shipments (inbound and outbound) and inventory adjustments.
 
 ![amc preferences](images/backdating_preference.png)
 
@@ -76,7 +84,7 @@ Shipments can be enabled separately to inventory adjustments. You can also defin
 
 ### Custom translations
 
-The `Custom translations` preference allows you to override specific terms used in the application. This is useful for localisation (or even localization!) or to adapt terminology to your specific context.
+The `Custom translations` preference allows you to override specific terms used in the application. Click `Edit` next to it to open the `Edit custom translations` editor. This is useful for localisation (or even localization!) or to adapt terminology to your specific context.
 
 <div class="note">
 Use this feature carefully. It can lead to confusion if terms do not match our documentation, or if they are not consistent across the application.
@@ -86,29 +94,30 @@ Use this feature carefully. It can lead to confusion if terms do not match our d
 
 From v2.20, custom translations are stored **separately for each language**. Overriding a term in one language (for example English) no longer affects the same term in any other language (such as French or Spanish), so you can tailor terminology language by language.
 
-The custom translations editor always edits **the language that is currently active in the app**. When you open the editor, a banner shows which language you are editing, for example: _"Editing custom translations for: English. Switch language using the selector at the bottom of the screen to edit another language."_
+The custom translations editor always edits **the language that is currently active in the app**. When you open the editor, a banner shows which language you are editing, for example: _"Editing custom translations for: English. Switch language to edit another language."_
 
 To edit a different language's translations:
 
 1. Close the custom translations editor.
-2. Change the app language using the language selector at the bottom of the screen.
-3. Reopen the editor — it will now edit the newly selected language.
+2. Change the app language in `Settings` > `Display settings` (see [Display settings](/docs/settings/display/)).
+3. Reopen the editor. It will now edit the newly selected language.
 
 <div class="warning">If you change the app language while the editor is still open, a warning appears and saving is disabled, so that you cannot accidentally overwrite the wrong language's translations. Close and reopen the editor to continue editing the new language.</div>
 
 #### Finding a translation
 
-Use the search box to find the translation you want to override. You can search by:
+Most terms are in the `common` namespace, which is selected when the editor opens. Use the `Namespace` selector to edit the terms of another namespace, such as `desktop` or a plugin.
 
-- any text you see within the application (the **default** text),
-- the translation key, if you know it, or
-- the **custom** text you have already entered for an existing override.
+The editor has two search boxes:
 
-Searching by your own custom content (new in v2.20) makes it much easier to find and maintain the overrides you have already set up. The search is case-insensitive and matches any part of the text.
+- **Add translation** finds a term you have not overridden yet. Type any text you see within the application (the **default** text), or the translation key if you know it.
+- **Filter translations** narrows the list of overrides you have already added. It matches the translation key, the **default** text or the **custom** text you have entered, which makes it much easier to find and maintain the overrides you have already set up.
+
+Both searches are case-insensitive and match any part of the text.
 
 ![custom translations search](images/custom_translation_search.png)
 
-Select the translation you want to change, and then enter the new text in the input field:
+Select the translation you want to change from the `Add translation` list. It is added to the list of overrides: enter the new text in its `Custom` field:
 
 ![custom translations edit](images/custom_translation_edit.png)
 
@@ -120,15 +129,19 @@ For translations that include number-based variables, we also support pluralisat
 
 ![custom translations pluralisation](images/custom_translation_count.png)
 
-#### Download
+To remove an override, click the delete icon in its `Delete` column. `Delete all` removes every custom translation.
+
+Click `Save` to save your changes and keep the editor open, or `Save and close` to save and close it. `Cancel` closes the editor without saving.
+
+#### Export
 
 You've made a lot of great changes to custom translations and you'd like to share them with someone? Or simply back them up?
 
-No problem - click the `Download` button to save all the custom translations in a JSON file format.
+No problem - click the `Export` button to save all the custom translations in a JSON file format.
 
 #### Import
 
-If you have downloaded some translations and now wish to apply them to your server, simply click the `Import` button. You'll be shown a new window where you can choose the mode and select a JSON formatted file to upload.
+If you have exported some translations and now wish to apply them to your server, simply click the `Import` button. You'll be shown a new window where you can choose the `Import mode` and select a JSON formatted file to upload. The file can hold translations for several languages and namespaces; a flat file of keys and values is imported into the language and namespace currently selected in the editor.
 
 The mode options are:
 
@@ -137,6 +150,8 @@ The mode options are:
 - **Delete existing and replace all** - a clean slate! all existing custom translations are removed, and all the translations in the import file are added.
 
 ![custom translations import](images/custom_translation_import.png)
+
+Click `OK` to load the translations into the editor, then click `Save` to apply them.
 
 ## Default settings for tables
 
@@ -165,31 +180,31 @@ When you save a global default, the following settings are captured for that tab
 | Column order      | The sequence in which columns appear               |
 | Column sizing     | The width of each column                           |
 | Column pinning    | Which columns are pinned to the left or right edge |
-| Row density       | The row height — compact, comfortable, or spacious |
+| Row density       | The row height – compact, comfortable, or spacious |
 
 Each table in Open mSupply has its own independent global default. Saving a default on the _Items_ table does not affect the _Outbound shipments_ or any other table.
 
 ### How to save a global default
 
 1. Navigate to the table you want to configure
-2. Adjust the table to your preferred layout — show or hide columns, reorder them, resize them, pin columns, and set the row density
+2. Adjust the table to your preferred layout – show or hide columns, reorder them, resize them, pin columns, and set the row density
 3. Click the **Settings** icon (the gear/cog) in the right hand end of the table toolbar. A dropdown menu opens
-4. At the bottom of the menu, click **Save table changes as global default**
-5. A success notification confirms the configuration has been saved
+4. Near the bottom of the menu, click **Save as default for all stores**
+5. `Saved` appears next to the option to confirm the configuration has been saved
 
 ![table administration menu](images/table_administration_menu.png)
 
 The global default is now in effect for all users who have not already made their own personal customisations to that table.
 
-<div class="note">The <b>Save table changes as global default</b> option only appears for administrators on the central server who have the Edit Central Data permission. If you do not see this option, check that you are logged in to the central server with the correct permissions.</div>
+<div class="note">The <b>Save as default for all stores</b> option only appears for administrators on the central server who have the Edit Central Data permission. If you do not see this option, check that you are logged in to the central server with the correct permissions.</div>
 
 ### How defaults are applied
 
 When any user opens a table, Open mSupply determines which configuration to display using the following priority order:
 
-1. **Personal customisation** — If the user has previously adjusted this table in their browser, those personal settings are used
-2. **Global default** — If no personal customisation exists, the global default set by an administrator is used
-3. **Built-in default** — If neither a personal customisation nor a global default exists, the application's built-in default is used
+1. **Personal customisation** – If the user has previously adjusted this table in their browser, those personal settings are used
+2. **Global default** – If no personal customisation exists, the global default set by an administrator is used
+3. **Built-in default** – If neither a personal customisation nor a global default exists, the application's built-in default is used
 
 Personal customisations always take priority. This means that users who prefer a different layout can still adjust tables to suit their own needs without being affected by the global default.
 
@@ -201,21 +216,21 @@ The settings menu provides several ways to reset a table back to its defaults.
 
 Click the **Settings** icon and then click **Reset table to defaults** (shown in red at the bottom of the menu). A confirmation message appears:
 
-`The column order, size, pinning & visibility will all be reset to their default settings for this table.`
+`The column order, size, pinning & visibility will all be reset to their default settings for this table`
 
 What happens when you confirm depends on your role:
 
-- **Regular users** — The table resets to the global default (if one has been set by an administrator). If no global default exists, it resets to the built-in default.
-- **Administrators on the central server** — The table resets to the application's built-in default, bypassing any global default. This allows administrators to start fresh before saving a new global default.
+- **Regular users** – The table resets to the global default (if one has been set by an administrator). If no global default exists, it resets to the built-in default.
+- **Administrators on the central server** – The table resets to the application's built-in default, bypassing any global default. This allows administrators to start fresh before saving a new global default.
 
 #### Reset individual settings
 
 The settings menu also includes options to reset specific aspects of the table independently:
 
-- **Reset column order** — restores the default column sequence
-- **Show all columns** — makes all available columns visible
-- **Reset column sizes** — restores the default column widths
-- **Reset pinned columns** — unpins all columns
+- **Reset column order** – restores the default column sequence
+- **Show all columns** – makes all available columns visible
+- **Reset column sizes** – restores the default column widths
+- **Reset pinned columns** – unpins all columns
 
 Each of these individual resets follows the same priority: it restores the global default if one exists, otherwise the built-in default.
 
