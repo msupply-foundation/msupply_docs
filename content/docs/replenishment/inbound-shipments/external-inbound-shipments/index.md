@@ -145,6 +145,8 @@ The `Totals` section shows the total value of the goods in the PO currency and i
 The currency rate can only be edited if the PO currency differs from your home currency (otherwise it is 1), and only while the shipment is <code>New</code>, <code>Delivered</code> or <code>Received</code>. Changes are saved when you leave the field.
 </div>
 
+A service charge carried over from the Purchase Order, such as freight, keeps the order's amount in the PO currency. When you change the currency rate, its local amount becomes the order's amount at the new rate, replacing any amount you edited on the shipment. Changing only the charges keeps an edited amount. If you change the shipment to another currency, the service charge keeps its local amount.
+
 ### Delivery status Tab
 
 The Delivery status tab provides an overview of how much of each item on the Purchase Order has been delivered, both by this shipment and any previous deliveries. This helps you track outstanding quantities.

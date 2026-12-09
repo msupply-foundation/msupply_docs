@@ -227,7 +227,9 @@ If your store is issuing in foreign currencies follow [these instructions](https
 The pencil icon next to `Currency` in the `Charges` section of the information panel will become active once the above instructions have been followed, and only if the supplier is not a store. Click on this icon and change to the currency of the shipment. The currency rate can also be edited if you and the supplier have agreed on a different rate.
 ![](images/is_change_foreign_currency.png)
 
-The information panel then also shows the `Foreign currency total`. You can see the foreign currency prices in the line details as well: in the `Pricing & additional info` section of a line, the `Pack cost price` and `Line total` are also shown in the foreign currency, with the currency code in brackets (for example `Line total (AUD)`).
+The `Charges` section also shows the `Foreign currency total`: the shipment's total in its currency, service charges included, each line with its own tax rate. It shows a dash while the shipment is in your home currency. When you change the currency or its rate, every line and service charge is converted again at the new rate.
+
+You can see the foreign currency prices in the line details as well: in the `Pricing & additional info` section of a line, the `Pack cost price` and `Line total` are also shown in the foreign currency, with the currency code in brackets (for example `Line total (AUD)`).
 
 ![Line with Foreign Currency Pricing](images/is_line_with_foreign_currency.png)
 

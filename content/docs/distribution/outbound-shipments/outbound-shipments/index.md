@@ -233,6 +233,8 @@ The pen icon will become active once the above instructions have been followed a
 
 ![change foreign currency exchange rate](images/os_change_exchange_rate.png)
 
+When you change the currency or its rate, every line and service charge is converted again at the new rate. The foreign currency total includes service charges, each line with its own tax rate.
+
 You can also see the foreign currency totals in the invoice line details as well.
 ![Line with Foreign Currency Pricing](images/os-line-with-foreign-currency.png)
 
