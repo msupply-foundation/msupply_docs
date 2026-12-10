@@ -45,25 +45,25 @@ From this screen you can:
 | **Status**    | Current Status of the return   |
 | **Number**    | Reference Number of the return |
 | **Created**   | Creation date of the return    |
+| **Comment**   | A comment icon, if the return has a comment |
 | **Reference** | Supplier reference             |
-| **Comment**   | Comment for the return         |
 
-1. The list can display a fixed number of returns per page. On the bottom left corner, you can see how many returns are currently displayed on your screen.
+1. The list can display a fixed number of returns per page. The total number of returns is shown as `N rows` at the top right of the list.
 
 ![Page](images/list_showing.png)
 
-3. If you have more returns than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+3. If you have more returns than the current limit, you can navigate to the other pages by tapping on the page number or using the right or left arrows (bottom right corner). The page numbers only appear when there is more than one page.
 
 ![Page](images/list_pagenumbers.png)
 
-4. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+4. You can also select a different number of rows to show per page from the table settings (the gear icon at the top right of the list).
 
 ![Rows per page](images/rows-per-page-select.png)
 
 ### Search by Supplier Name
 
 You can filter the list of returns by supplier name or by status. This can be useful if you're looking for one particular return!
-Select the `Name` filter from the list to filter by the supplier name:
+Click `Add filter` and choose `Name` to filter by the supplier name:
 
 ![Supplier Return filter](images/or_filter.png)
 
@@ -71,11 +71,11 @@ Type the name of a supplier in the `Name` field. All the returns for this suppli
 
 ### Exporting Supplier Returns
 
-The list of Supplier Returns can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page)
+The list of Supplier Returns can be exported to a comma separated file (csv). Simply click the `Export CSV` button (on the right, at the top of the page)
 
 ![Export button](images/export.png)
 
-and the file will be downloaded. The export function will download all Supplier Returns, not just the current page, if you have more than 20 of them.
+and the file will be downloaded. The export function will download all Supplier Returns, not just the current page, if you have more returns than the current page limit.
 
 ### Delete a Supplier Return
 
@@ -83,12 +83,12 @@ You can delete a return from the Supplier Return list.
 
 1. Select the return that you want to delete by checking the box on the left end of the list. You can select more than one return to be deleted. You can even select them all using the master checkbox in the list headers.
 
-2. The `Actions` footer will display at the bottom of the screen when a return is selected. It will display the number of returns selected and the actions which can be taken. Click `Delete`.
+2. A footer appears at the bottom of the screen when a return is selected. It shows the number of returns selected and the actions which can be taken. Click `Delete`. `Clear selection` deselects all returns.
 
-3. A notification confirms how many returns were deleted (bottom left corner).
+3. A confirmation window asks you to confirm the number of returns to be deleted. Click `Delete` to delete them, or `Cancel` to keep them.
 
 <div class="note">
-You can only delete Supplier Returns if they have not been <code>SHIPPED</code>.
+You can only delete Supplier Returns if they have not been <code>SHIPPED</code>. Deleting a return that has been <code>PICKED</code> returns its stock to your store.
 </div>
 
 ![Outbound list: delete](images/delete_supplier_return.png)
@@ -97,33 +97,33 @@ You can only delete Supplier Returns if they have not been <code>SHIPPED</code>.
 
 ### Create from Inbound Shipment
 
-Often, you will be returning goods that you received via an Inbound Shipment. In this case, you can [create a Supplier Return from the Inbound Shipment](../inbound-shipments/#returning-stock-from-an-inbound-shipment) itself.
+Often, you will be returning goods that you received via an Inbound Shipment. In this case, you can [create a Supplier Return from the Inbound Shipment](/docs/replenishment/inbound-shipments/inbound-shipments/#returning-stock-from-an-inbound-shipment) itself.
 
 ### Create manually
 
 1. Go to `Replenishment` > `Supplier Return`.
 
-2. Press the `New Return` button, in the top right corner
+2. Press the `New return` button, in the top right corner
 
 ![New Return](images/clicknewreturn.png)
 
-3. A new window `Suppliers` opens, inviting you to select a supplier.
+3. A new window `Supplier name` opens, inviting you to select a supplier.
 
 #### Select a Supplier
 
-1. In the `Suppliers` window, you will be presented with a list of available suppliers. You can select your supplier from the list or you can type as much of a supplier name as you want.
+1. In the `Supplier name` window, start typing the supplier's name in the `Supplier name` field. Matching suppliers are listed below it, and you can select your supplier from the list.
 
 <div class="imagetitle">
-In the below example, we are wanting to return stock to <b>Kamo Regional Warehouse</b>. 
+In the below example, we are wanting to return stock to <b>Ravenclaw District Store</b>. 
 </div>
 
 ![Search supplier list](images/or_select_supplier.png)
 
 <div class="tip">
-You can tell if a supplier is also using Open mSupply in their store. If they do, you will see icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> next to the supplier code. 
+You can tell if a supplier is also using Open mSupply in their store. If they do, you will see an icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> before the supplier code. 
 </div>
 
-2. Once you tap or press `Enter`, or click on a supplier, your Supplier Return is automatically created
+2. Once you click on a supplier, your Supplier Return is automatically created
 
 <div class=imagetitle>
 If everything went well, you should see the name of your supplier in the top left corner and the status should be <code>NEW</code> 
@@ -133,7 +133,7 @@ If everything went well, you should see the name of your supplier in the top lef
 
 ### Enter a Supplier Reference
 
-Once your Supplier Return has been created, you can enter a supplier reference in the `Reference` field, if they have one (eg. _PO#1234567_)
+Once your Supplier Return has been created, you can enter a supplier reference in the `Supplier reference` field, if they have one (eg. _PO#1234567_)
 
 ### View or edit the Supplier Return Information Panel
 
@@ -146,8 +146,6 @@ The Information Panel allows you to see or edit information about the Supplier R
 We are planning to add more sections in the future as Open mSupply grows.
 
 #### How to open and close the Information Panel?
-
-If you are using a large screen, the information panel will be automatically opened for you. However, on an average sized screen, the information panel will be closed by default.
 
 To open the Information Panel, you can tap on the `More` button, located in the top right corner of the Supplier Return view.
 
@@ -176,13 +174,13 @@ In this section, you can see or edit a transport reference number (eg. a booking
 #### Actions
 
 1. **Delete:** You can tap on the `Delete` button to delete the return. You can only delete Supplier Returns if they have not been <code>SHIPPED</code>.
-2. **Copy to Clipboard**: You can tap on the `Copy to Clipboard` button to copy the invoice details to the clipboard.
+2. **Copy to Clipboard**: You can tap on the `Copy to clipboard` button to copy the invoice details to the clipboard.
 
 ### Supplier Return Status Sequence
 
 The status sequence is located at the bottom left corner of the Supplier Return screen.
 
-Passed statuses are highlighted in blue, next statuses appear in grey.
+The current status is highlighted in orange, passed statuses are shown in black and next statuses appear in grey.
 
 <figure>
 <img src="images/or_statussequence2.png" alt="Supplier Return Status Sequence (New)" style="width:100%">
@@ -201,13 +199,13 @@ There are 5 status for the Supplier Return:
 | **New**       | This is the first status when you create a return. Goods are reserved (no longer available for other shipments) but are still part of your inventory. |
 | **Picked**    | Return is picked and is now ready to ship. Goods are no longer part of your inventory.                                                                |
 | **Shipped**   | Return has been shipped                                                                                                                               |
-| **Delivered** | Your supplier has received the return                                                                                                                 |
+| **Received**  | Your supplier has received the return                                                                                                                 |
 | **Verified**  | Your supplier has verified the quantity of the return. Goods are now part of their inventory.                                                         |
 
-If you hover over the status sequence, a return history window appears. You can see the date when a return was updated from one status to another.
+If you hover over the status sequence, a `Status history` window appears. You can see the date when a return was updated from one status to another.
 
 <div class="imagetitle">
-This return has been created on 03/03/2022, picked on 04/03/2022 and shipped on 07/03/2022
+The status history of a return that has been created, picked and shipped
 </div>
 
 ![Outbound status: hover](images/is_statussequence_hover.png)
@@ -216,15 +214,13 @@ This return has been created on 03/03/2022, picked on 04/03/2022 and shipped on 
 
 Located on the bottom left corner, on the left of the status sequence.
 
-Checking the `Hold` checkbox prevents the Supplier Return from being updated to the next status.
+Checking the `Hold` checkbox prevents the Supplier Return from being updated to the next status. You are asked to confirm before the hold is turned on or off. It isn't shown once the return has been <code>SHIPPED</code>.
 
 ![Outbound checkbox](../../images/holdcheckbox.png)
 
-### Close and Confirm button
+### Confirm button
 
-#### Close Button
-
-Tap on the `Close` button to quit the Supplier Return view and return to the Supplier Returns list.
+To return to the Supplier Returns list, use the breadcrumb at the top of the page.
 
 #### Confirm Button
 
@@ -239,42 +235,41 @@ When managing a Supplier Return, you can only confirm the Picked and Shipped sta
 
 You don't have to update a return to the next status in the sequence. You can choose to skip `Picked` to go directly to `Shipped` for example.
 
-As demonstrated below, tap on the down arrow of the `Confirm` button and select the status you want the return to be updated to.
+If the return is on hold, the button reads `Release hold & confirm` followed by the status.
+
+As demonstrated below, tap on the down arrow of the `Confirm` button and select the status you want the return to be updated to. Only the statuses the return can still move to are listed.
 
 ![Skip Status](images/or_confirm_skip_status.png)
 
 ## Adding lines to a Supplier Return
 
-Tap on the `Add Item` button (top right corner).
-
-A new `Add Item` window opens.
+Tap on the `Add item` button (top right corner).
 
 ![Add Item button](images/or_additembutton.png)
 
 ### Select an Item
 
-In the `Add Item` window, you can look up an item by:
+A new window opens, with an item search box at the top (`Enter item code or name`). You can look up an item by:
 
 - Reading through the list of available items
 - or by typing some or all of the item name
 - or by typing some or all of an item code
 
-Once your item is highlighted, tap on the name or press `Enter`.
+Once your item is highlighted, tap on the name or press `Enter`. The window also shows the supplier (`Return to`) and the `Supplier reference`.
 
 ![Select an item](images/or_additem.png)
 
 #### List of available batches:
 
-This is a list of batch numbers that you have in store for this item:
+In the `Select quantity` step, you see a list of batch numbers that you have in store for this item:
 
-- **Code**: Item code
-- **Name**: Item name
 - **Batch**: Batch number. It is a designation given to products made in the same manufacturing run.
-- **Expiry**: Expiry date of the batch (format: MM/YYYY)
-- **On Hold**: Indicates whether the stock line is on hold
-- **Pack**: Number of units per pack
-- **Quantity Available for Return**: Number of packs available (not already allocated to other shipments or returns)
-- **Quantity to Return**: Number of packs to be returned
+- **Expiry**: Expiry date of the batch (format: DD/MM/YYYY)
+- **Unit**: The unit of the item
+- **Pack size**: Number of units per pack
+- **Quantity available for return**: Number of packs available (not already allocated to other shipments or returns)
+- **On hold**: Indicates whether the stock line is on hold
+- **Quantity to return**: Number of packs to be returned
 
 <div class="note">
 Stock lines that are <b>on hold</b> will be shown in the list but are disabled and cannot be selected for return.
@@ -287,7 +282,7 @@ Stock lines that are <b>on hold</b> will be shown in the list but are disabled a
 As you can see above, initially the quantity of packs to return from each batch will be 0. You can adjust this to return some or all of the available stock in that batch.
 
 <div class="imagetitle">
-In the example below, we are returning all 17 packs of the first batch in the list, and just 5 packs from the second batch.
+In the example below, we are returning all 9 packs of the first batch in the list, and just 5 packs from the second batch.
 </div>
 
 ![Set quantities to return](images/or_addquantities.png)
@@ -298,9 +293,9 @@ You may see one or more warning messages on this screen:
 
 ![return quantity warning!](images/or_addquantities_warning.png)
 
-If you forget to enter a quantity to return for any batch and click `Next step`, you will see this warning message. You'll need to add a quantity to return from at least one batch. You can click `Cancel` if you no longer want to return any of this stock.
+If you forget to enter a quantity to return for any batch and click `Next step`, you will see this warning message at the bottom of the window. You'll need to add a quantity to return from at least one batch. You can click `Cancel` if you no longer want to return any of this stock.
 
-### Provide Reasons
+### Select reason
 
 <div class="note">
 
@@ -308,7 +303,7 @@ Return reasons are configured on the mSupply central server via **[options](http
 
 </div>
 
-When you are happy with the quantities, you can press the `Next step` button. The list of batches will be filtered to only include the batches you set a return quantity for. In this view, you can provide a reason for returning each batch, and an additional comment.
+When you are happy with the quantities, you can press the `Next step` button. The list of batches will be filtered to only include the batches you set a return quantity for. In this `Select reason` step, you can choose a `Reason` for returning each batch, and add a `Comment`.
 
 ![Provide return reasons](images/or_additem_returnstep.png)
 
@@ -316,13 +311,13 @@ When you are happy with the quantities, you can press the `Next step` button. Th
 
 When you are happy with the quantities and reasons, you can press on:
 
-- the `OK` button. Your item will be added to the Supplier Return. The quantities for each batch will be reserved for this return.
-- the `OK & Next` button to add another item right away
+- the `Save` button. Your item will be added to the Supplier Return. The quantities for each batch will be reserved for this return.
+- the `Save & next` button to add another item right away
 - the `Back` button, to go back to the `Select quantity` step
 
 ## Editing a Supplier Return Line
 
-To edit a return line, tap on it. You will be presented with the `Edit Item` window, which is identical to the `Add Item` window, except that the item is already chosen.
+To edit a return line, tap on it. The same window as for adding an item opens, except that the item is already chosen and can't be changed.
 
 ### Edit a Return Line
 
@@ -331,13 +326,13 @@ To edit a return line, tap on it. You will be presented with the `Edit Item` win
 </div>
 
 1. Open the Supplier Return you want to edit.
-2. Tap on the line you want to edit. An identical window to `Add Item` appears. At this stage you can:
+2. Tap on the line you want to edit. The same window as for adding an item appears. At this stage you can:
    - Edit quantity to return for each batch
    - Click `Next step` to view/adjust the reasons and comments
 
 If you set the Quantity to Return to `0`, that line will be removed from the return.
 
-If you set all return quantities to `0`, and click `Next step` you will see this warning message. It is informing you that no return quantities were provided; from here you can click `OK` again to confirm, in which case the window will close and all lines for that item will be removed.
+If you set all return quantities to `0`, and click `Next step` you will see this warning message. It is informing you that no return quantities were provided; from here you can click `Next step` again to confirm, in which case the window will close and all lines for that item will be removed.
 
 ![no quantities warning!](images/or_edit_noquantities.png)
 
@@ -349,7 +344,7 @@ If you set all return quantities to `0`, and click `Next step` you will see this
 
 1. Open the Supplier Return you want to edit.
 2. Select the line(s) you want to delete by checking the box(es) on the left of the list.
-3. Click the `Delete` button which appears at the bottom of the page.
+3. Click the `Delete` button which appears at the bottom of the page. `Clear selection` deselects all lines.
 
 <div class="tip">
  <b></b> You can delete multiple lines at once. Be sure to review what is selected before performing the Delete action. 
@@ -393,28 +388,25 @@ Once shipping has been confirmed:
 - Return status is now `SHIPPED`
 - You can no longer edit return lines
 - You can no longer delete the return
-- Your supplier is able to mark the return as `DELIVERED` once they receive the return
+- Your supplier is able to mark the return as `RECEIVED` once they receive the return
 
 ### Tracking Progress of Supplier Returns
 
 If your supplier is also using mSupply, you will be able to see when they receive your returns:
 
-- status will become `DELIVERED` when goods are received: your supplier confirmed that they received your return
+- status will become `RECEIVED` when goods are received: your supplier confirmed that they received your return
 - status will become `VERIFIED` when the return has been verified by your supplier. Goods are now a part of their inventory.
 
 ## Viewing a Supplier Return
 
-When viewing a specific return, you can view the batches on that return grouped by item or with each batch listed separately.
-To change the view mode, click the `Group by item` switch.
-
-When grouped by item, you can expand the item to see individual batches, or use the expand in the table header to expand all grouped rows. If you click on an item you will also see all selected batches.
+When viewing a specific return, each batch on the return is listed on its own row.
 
 If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 
-Click on the `Show / hide columns` button which is at the top right of the table. This gives a list of the columns available - you can check the columns you want to see. The options chosen are stored for the current browser, so next time you view a Supplier Return, you will see the selected columns only. If you have chosen which columns to show, then the button is shown in blue to remind you that there are more columns available.
+Click on the `Edit columns` button (an icon) which is at the top right of the table. This gives a list of the columns available: click the eye icon of a column to show or hide it. You can also move and pin columns, and `Show all`, `Hide all` or `Reset order`. The options chosen are stored for the current browser, so next time you view a Supplier Return, you will see the selected columns only.
 
 <div class="imagetitle">
-In the below example, we are hiding the pricing columns
+In the below example, we are hiding the pricing columns (`Pack cost price` and `Line total`)
 </div>
 
 ![Hide columns](images/or_filter_columns.png)

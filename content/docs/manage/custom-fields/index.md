@@ -2,7 +2,7 @@
 title = "Custom Fields"
 description = "Choose where each custom field appears on your records"
 date = 2026-09-08T09:00:00+00:00
-updated = 2026-09-08T09:00:00+00:00
+updated = 2026-12-08T09:00:00+00:00
 draft = false
 weight = 5
 sort_by = "weight"
@@ -72,13 +72,16 @@ The page has one tab per record type, in this order:
 - Inbound shipment
 - Outbound shipment
 - Dispensing
+- Prescriptions
+- Purchase orders
 - Supplier return
 - Customer return
-- Prescription requests
+- Tenders
 
 Each tab lists every custom field configured for that record type, in the order the fields are displayed on the record.
 
 ![Custom fields - item tab](images/items-tab.png)
+
 The following columns are shown:
 
 | Column        | Description                                                                                                                                                                                                 |
@@ -86,7 +89,9 @@ The following columns are shown:
 | **Name**      | The field's name, as set in mSupply. Read-only                                                                                                                                                              |
 | **Type**      | The field's type (see [Field types](#field-types)). Read-only                                                                                                                                               |
 | **Visible**   | Tick to show the field on this record type                                                                                                                                                                  |
-| **Prominent** | Tick to promote the field to the top of the record, next to its other key details. Only shown on the shipment, return, prescription and prescription request tabs - see [Display options](#display-options) |
+| **Prominent** | Tick to promote the field to the top of the record, next to its other key details. Only shown on the shipment, return, dispensing and prescription tabs - see [Display options](#display-options) |
+
+Changes are not applied until you click `Save` in the top right. Each tab is saved separately: if you switch tabs or leave the page with unsaved changes, you are asked whether to discard them.
 
 If a tab shows `No custom fields defined`, no custom fields have been set up in mSupply for that record type. Fields you have hidden still appear in this list, so an empty tab always means "nothing configured", rather than "everything hidden".
 

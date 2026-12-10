@@ -21,9 +21,13 @@ You will see a window like this:
 
 ![Master Lists page showing available master lists](images-en/cat_mllist.png)
 
-To view all the items of a master list, simply tap on one:
+The list shows each master list's name, description and number of items. To find a list, type part of its name in the `Name` filter. To export the lists, click `Export CSV`.
 
-![Master list detail showing items with codes, names and units](images-en/cat_mldetail.png)
+To view all the items of a master list, simply tap on one. The [Items](/docs/catalogue/items/) list opens, filtered to the items on that master list:
+
+![Items list filtered by a master list, showing items with codes, names and units](images-en/cat_mldetail.png)
+
+To see all items again, remove the `Master list` filter.
 
 ## Default price lists
 

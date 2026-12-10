@@ -4,7 +4,7 @@ description = "Open mSupply Reports."
 date = 2022-03-19T18:20:00+00:00
 updated = 2022-03-19T18:20:00+00:00
 draft = false
-weight = 31
+weight = 50
 sort_by = "weight"
 template = "docs/page.html"
 
@@ -16,18 +16,20 @@ The reports page gives you an overview of the reports available in Open mSupply.
 You can access the reports page by clicking on the `Reports` menu item.
 ![goto_report](images/goto_report.png)
 
-You will be presented with a list of reports that you can generate. The reports
-listed below are the standard reports and will already be set up for you. If
+You will be presented with the reports that you can generate, grouped by area: `Stock & Items`, `Distribution` and `Replenishment`. If your store uses the program module, a `Programs` group with the program reports is also shown. Each report is shown as a card: click a card to open that report. The reports
+listed are the standard reports and will already be set up for you. If
 you need a custom report, please contact mSupply support at [support@msupply.foundation](mailto:support@msupply.foundation).
 
 ![report list](images/report_list_view.png)
+
+If some reports are not shown to your store, the group has a `Show N more` button (for example `Show 2 more`) at the bottom. Click it to see the other reports in that group, and click `Show fewer` to hide them again.
 
 The reports are generated based on preferences which are set up in the mSupply
 central server. See [report
 preferences](https://docs.msupply.org.nz/other_stuff:virtual_stores?s[]=threshold&s[]=overstock#notification_preferences)
 for more information about what these preferences are and how to set them up.
 
-You can view these preferences by clicking on the `More` button.
+You can view these preferences by clicking on the `More` button. This opens the `Preferences` panel, which shows the `Notification preferences` (the thresholds for overstock and understock, and the expiring item period) and the `Custom` preferences (the stocktake frequency, the monthly consumption look back period and the months lead time). The values are shown for reference only: you can't change them here.
 
 ![report preferences](images/report_preferences.png)
 
@@ -37,9 +39,11 @@ Some reports display the store logo in their header. See the <a href="https://do
 
 ## Enabling and disabling reports
 
-Administrators can control which reports are available to users by turning them on or off from `Manage` > `Reports`.
+Administrators can control which reports are available to users by turning them on or off from `Manage` > `Reports` on the Open mSupply central server.
 
-Each report has a toggle. When a report is disabled it no longer appears in the reports list and cannot be generated; enable it again at any time to make it available. This lets you tailor the list to the reports your store actually uses, without permanently removing any report.
+Click a report in the list to open the `Edit report` window. Turn the `Enabled` switch off to disable the report, or on to enable it, then click `Save`. When a report is disabled it no longer appears in the reports list and cannot be generated; enable it again at any time to make it available. This lets you tailor the list to the reports your stores actually use, without permanently removing any report.
+
+In the same window, you can use `Show for store tags` to choose which stores see the report first. With no tags, every store sees the report. Otherwise only stores with one of the tags see it, and other stores find it under the `Show N more` button on the reports page.
 
 <div class="note">
 Enabling and disabling reports is an administrator task. Which users can manage reports is controlled by their <a href="/docs/settings/permissions/">permissions</a>.
@@ -53,40 +57,43 @@ Click on the report you want to generate. For this example, we will generate the
 Click on the `Stock Status` report.
 ![stock status](images/goto_stock_status.png)
 
-You will be presented with a form where you can edit the filter criteria used by the report. Leave unchanged to display all items for the report.
+A `Report filters` window opens, where you can edit the filter criteria used by the report. Leave unchanged to display all items for the report.
 
 For the `Stock Status` report, you can filter the report based on the following criteria:
 
-- `Item Name`
-- `Item Code`
+- `Item code`
+- `Item name`
 
 If you enter values for both the code and name, the items shown would have to match **both** criteria i.e. entering a code of `01` and a name of `am` would only show items with a code that contains `01` and a name that contains `am`.
 
-The form also display which preferences the report is based on.
+You can also choose how the report is sorted, using `Sort by` and `Sort direction` (`Ascending` or `Descending`).
+
+The window also displays which preferences the report is based on (for the `Stock Status` report, the `AMC lookback period`, `Target MOS` and `Reorder threshold MOS`). These are greyed out because you can't change them here.
 
 ![](images/report_filter.png)
 
-Click `Ok` to generate the report. If you find that you would like to narrow
-down the report while viewing it, you can click on the `Filter` button on the
-top right corner of the report which will open up the filter form again.
+Click `OK` to generate the report. If you click `Cancel` instead, you return to the reports page. If you find that you would like to narrow
+down the report while viewing it, you can click on the `Filters` button (the sliders icon) in the top right corner of the report, which will open up the `Report filters` window again.
 
 ![report detail](images/report_detail.png)
 
+Some reports have a `How to read this report?` link above the report. Click it to show an explanation of the report, and click it again to hide it.
+
 ### Printing a report
 
-To print a report, click on the `Print` button on the top right corner of the
+To print a report, click on the `Print` button (the printer icon) in the top right corner of the
 report.
 
 ![print button](images/print_button.png)
 
-A print preview window will open showing you what will be printed and allowing
+A print window will open showing you what will be printed and allowing
 you to select the printer. This can then be printed using your browser by clicking print or
 using `control`+`P` (if using windows) or `cmd`+`P` keys on your keyboard (if
 using a mac).
 
 ### Exporting a report
 
-To export a report to excel, click on the `Export` button on the top right corner of the report.
+To export a report to excel, click on the `Export` button (the download icon) in the top right corner of the report.
 
 ![export button](images/export_button.png)
 

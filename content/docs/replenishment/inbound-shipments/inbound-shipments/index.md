@@ -37,46 +37,45 @@ To access the **inbound shipment** menu:
 
 First thing you see is a list of existing inbound shipments.
 
-The inbound shipments list is divided into 7 columns:
+The inbound shipments list shows these columns:
 
-| Column        | Description                                                                   |
-| :------------ | :---------------------------------------------------------------------------- |
-| **Name**      | Name of the Supplier                                                          |
-| **Status**    | Current Status of the shipment                                                |
-| **Number**    | Reference Number of the shipment                                              |
-| **Created**   | Creation date of the shipment                                                 |
-| **Delivered** | Date when the shipment was delivered                                          |
-| **Comment**   | Comment for the shipment                                                      |
-| **Reference** | This will contain the supplier invoice number if it was created automatically |
-| **Total**     | Total value of the shipment                                                   |
+| Column           | Description                                                                                                  |
+| :--------------- | :----------------------------------------------------------------------------------------------------------- |
+| **Supplier**     | Name of the supplier, with the shipment colour and an icon showing whether it is a store or an external supplier |
+| **Status**       | Current status of the shipment                                                                               |
+| **#**            | Number of the shipment                                                                                       |
+| **Linked order** | The purchase order (PO) or internal order (IO) the shipment is linked to, if any                             |
+| **Created**      | Creation date of the shipment                                                                                |
+| **Delivered**    | Date when the shipment was delivered (hidden by default)                                                     |
+| **Comment**      | An icon shows if the shipment has a comment                                                                  |
+| **Reference**    | This will contain the supplier invoice number if it was created automatically (hidden by default)            |
+| **Total**        | Total value of the shipment (hidden by default)                                                              |
+
+You can show the hidden columns, or hide others, with the `Edit columns` button at the top of the table.
 
 <div class="note">
 Existing statuses will still show if you already have inbound shipments in your system before you configure invoice statuses for your store.
 </div>
 
-2. The list can display a fixed number of shipments per page. On the bottom left corner, you can see how many shipments are currently displayed on your screen.
-
-3. If you have more shipments than the current limit, you can navigate to the other pages by clicking on the page number or using the right of left arrows (bottom right corner).
-
-4. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+The list displays a fixed number of shipments per page. If you have more shipments than that, use the page controls at the bottom of the list to move between pages. To change the number of rows per page, open the table `Settings` at the top of the table and choose `Rows per page`. Your choice is remembered.
 
 ### Filter inbound shipments
 
-You can filter the list of shipments by supplier name, created date, status, or invoice number. This can be useful if you're looking for one particular shipment!
+You can filter the list of shipments by supplier, invoice number, type (manual, from internal order or from purchase order), status, reference, linked order, created date or delivered date. This can be useful if you're looking for one particular shipment!
 
 ![Inbound shipments filter](images/is_filter.png)
 
-For example, to filter by supplier name, click on `Filters`, select `Name` and start typing some or all of a supplier name in the `Name` field. All the shipments for this supplier will appear in the list.
+For example, to filter by supplier, click on `Add filter`, select `Supplier` and start typing some or all of a supplier name. All the shipments for this supplier will appear in the list.
 
 ![](images/is_filter_list.png)
 
 ### Exporting inbound shipments
 
-The list of inbound shipments can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page) and the file will be downloaded.
+The list of inbound shipments can be exported to a comma separated file (csv) or an Excel file. Click the arrow on the `Export` button (on the right, at the top of the page), choose `Export CSV` or `Export Excel`, and the file will be downloaded.
 
 ![Export button](images/export.png)
 
-The export function will download all inbound shipments, not just the current page, if you have more than 20 of them.
+The export includes all the inbound shipments that match your current filters, not just the current page.
 
 ### Delete an inbound shipment
 
@@ -86,10 +85,10 @@ You can delete a shipment from the inbound shipment list.
 
 2. The `Actions` footer will display at the bottom of the screen when a shipment is selected. It will display the number of shipments selected and the actions which can be taken. Click `Delete`.
 
-A notification confirms how many shipments were deleted (bottom left corner).
+3. Click `Delete` in the confirmation window. The deleted shipments disappear from the list.
 
 <div class="note">
-You can only delete inbound shipments with a status <code>New</code>.
+A verified shipment cannot be deleted. If a shipment has already been received, the confirmation warns you that deleting it also removes the stock it added. If some of the selected shipments cannot be deleted, a window tells you which.
 </div>
 
 ### Copy an inbound shipment
@@ -103,14 +102,14 @@ You can do this from two places:
 
 <div class="note">You can only copy <b>one</b> shipment at a time. If you select more than one in the list, the <code>Make a copy</code> button is disabled. You also need permission to edit inbound shipments.</div>
 
-A confirmation appears — for example _"This will create a copy of Shipment #15 from Central Medical Stores."_ Click to confirm, and a new shipment is created and opened for you. A notification confirms the new shipment number, for example _"Shipment #28 created as a copy of #15."_
+A confirmation appears, for example _"This will create a copy of Shipment #15 from Central Medical Stores."_ Click `Make a copy`, and a new shipment is created and opened for you.
 
 The copy is always created as a brand new shipment with the status `New`, so you can review and change it before receiving it. The following is carried over from the original shipment:
 
 - the **supplier**, and the supplier reference
 - the **comment** (prefixed so you can see where it came from, for example _"Copied from shipment #15 (...)"_)
 - transport details, charges, tax and currency
-- the **lines** — each item, along with its batch, expiry date, pack size, quantity, prices and location
+- the **lines**: each item, along with its batch, expiry date, pack size, quantity, prices and location
 
 The following is **not** carried over, so that the copy behaves like a fresh shipment:
 
@@ -119,17 +118,17 @@ The following is **not** carried over, so that the copy behaves like a fresh shi
 - the `On Hold` setting (the copy is not on hold)
 - any link to a purchase order or to the original shipment
 
-<div class="warning">If an item on the original shipment is no longer in your catalogue, it cannot be copied. The shipment is still created, and a notification tells you how many items were skipped, for example <i>"1 item was not copied because it is no longer in the catalogue."</i></div>
+<div class="warning">If an item on the original shipment is no longer in your catalogue, it cannot be copied. The shipment is still created, and a message tells you how many lines were skipped, for example <i>"2 lines were skipped because their items are no longer in the catalogue."</i></div>
 
 ## Creating a new manual inbound shipment
 
 1. Go to `Replenishment`> `Inbound shipment`
-2. Press the `New Shipment` button, in the top right corner
+2. Press the `New shipment` button, in the top right corner
 3. A new window `Suppliers` opens, inviting you to select a supplier
 
 ### Select a Supplier
 
-1. In the `Suppliers` window, you will be presented with a list of suppliers. You can select your supplier from the list or you can type as much of a supplier name as you want.
+1. In the `Suppliers` window, type as much of a supplier name as you want in the `Supplier name` field, then select your supplier from the list.
 
 <div class="tip">
 You can tell if a supplier is also using Open mSupply in their store. If they do, you will see icon like this <img src="images/is_msupplystoreicon.png" alt="Store" style="width:auto"> next to the supplier code. 
@@ -141,7 +140,7 @@ In the below example, we are receiving stock from <b>Tamaki Central Medical Stor
 
 ![](images/is_select_supplier.png)
 
-2. Once you have selected a supplier, your inbound shipment is created.
+2. Once you have selected a supplier, your inbound shipment is created and opened. (If your store can link internal orders, you may first be asked to choose one: see [Linking an internal order](#linking-an-internal-order).)
 
 <div class="imagetitle">
 If everything went well, you should see the name of your supplier in the top left corner and current status should be <code>New</code>.
@@ -151,22 +150,23 @@ If everything went well, you should see the name of your supplier in the top lef
 
 ### Edit the Supplier Name
 
-If you have selected the wrong supplier, you can change the supplier name in the `Supplier Name` field or select one the dropdown list:
+If you have selected the wrong supplier, you can change it in the `Supplier name` field by selecting another one from the dropdown list:
 
 ![](images/is_choose_supplier.png)
 
 ### Enter a Supplier Reference
 
-Once your inbound shipment has been created, you can capture a supplier reference in the `Supplier Ref` field, if they have one (eg. PO#1234567 \_)
+Once your inbound shipment has been created, you can capture a supplier reference in the `Reference` field, if they have one (eg. PO#1234567)
 
 ### View or edit the inbound shipment Information Panel
 
 The Information Panel allows you see or to edit information about the inbound shipment. It is divided in multiple sections:
 
-- Additional Info
-- Related Documents
-- Invoice Details
-- Transport Details
+- Additional info
+- Related documents
+- Charges
+- Transport details (only for shipments transferred from another store)
+- Actions
 
 <div class="omsupdate">
 We are planning to add more sections in the future as Open mSupply grows. 
@@ -176,52 +176,58 @@ We are planning to add more sections in the future as Open mSupply grows.
 
 To open the Information Panel, you can tap on the `More` button, located in the top right corner of the inbound shipment view.
 
-You can close by tapping on the `X Close` button, on the top right corner of the information panel.
+You can close it with the close button at the top right of the information panel.
 
-#### Additional Info
+#### Additional info
 
-In the **Additional Info** section, you can:
+In the **Additional info** section, you can:
 
-- Donor name (if you have [donor tracking](#track-stock-by-donor) enabled)
-- See who created the inbound shipment (name of the user)
-- View and edit the inbound shipment color. To edit the color, tap on the colored circle and select a color from the pop-up
+- See and change the donor (if you have [donor tracking](#track-stock-by-donor) enabled)
+- See who last edited the inbound shipment, and when it was created
+- View and edit the inbound shipment colour. To edit the colour, tap on the coloured circle and select a colour from the pop-up
 - Write or edit a comment
 
-#### Related Documents
+#### Related documents
 
-In the **Related Documents** section, you can see other related transaction document for the inbound shipment.
+In the **Related documents** section, you can see other related transaction documents for the inbound shipment.
 
-If your inbound shipment was created to fulfil a **Internal Order**, the reference number of your order would appear in this section.
+If your inbound shipment was created to fulfil an **Internal Order**, or is linked to a **Purchase Order**, a link to that order appears in this section.
 
 In the future, we would also include other documents such as temperature records, transportation documents or pickslips.
 
-#### Invoice Details
+#### Charges
 
-In this section, you will see by default the total cost price of the items listed in the inbound shipment.
+In this section, you will see the totals for the shipment:
 
-You can also add a **Service charges** if you wish to add other charges such as `Freight Costs`. Note: Service charges must be in your Master List for you to use them. To add a Service charges to the Invoice Details:
+- **Stock charges**: the sub total of the items on the shipment, the tax and the total. You can edit the tax rate (%) by clicking on the pencil icon
+- **Service charges**: the total of any service charges
+- **Currency**: the currency of the shipment and its rate (see [Foreign Currencies](#foreign-currencies) below)
+- **Grand total**
 
-1. Tap on the `Edit Service Charges` button. A new window opens.
+#### Service charges
+
+You can add **Service charges** if you wish to add other charges such as `Freight Costs`. Note: Service charges must be in your Master List for you to use them. To add Service charges:
+
+1. Open the `Service charges` tab of the inbound shipment, and tap on the `Add charge` button. A new window opens.
 2. Tap on the `Add charge` button on the new window. A new line appears in the list of charges. You tap on `Cancel` if you do not wish to add anything.
-3. **Name:** select a service charges in the dropdown list. You can customise the list of available charges. Contact your administrator.
+3. **Name:** select a service charge in the dropdown list. You can customise the list of available charges. Contact your administrator.
 4. **Comment:** You can add a comment to provide further details about the new charge
 5. **Amount:** Enter the amount of the charge
 6. **Tax:** Enter a % of tax for the charge
 7. **Total:** The total field is automatically calculated based on the Amount and the Tax percentage
 8. **Delete:** You can tap on the `Delete` icon to delete the charge
+9. Tap on `Save`
 
-The tax rate (%) for service charges and the items sell price can also be edited by clicking on the pencil icon. A pop-up window will appear for you to enter a value.
-
-##### Foreign Currencies
+#### Foreign Currencies
 
 If your store is issuing in foreign currencies follow [these instructions](https://docs.msupply.org.nz/other_stuff:currencies) in the central server documentation to set it up. You will also need to enable the store preference `Store: Able to issue in foreign currency`. This preference is compatible with Open mSupply `v1.7.0+`.
 
 ![Store preference](../../../images/store-pref-issue-in-foreign-currencies.png)
 
-The pen icon will become active once the above instructions have been followed and only if the customer is an external customer. Click on this icon and change to a currency that you would like to issue the shipment in. The currency rate can also be edited if you and the customer have agreed on a different rate.
+The pencil icon next to `Currency` in the `Charges` section of the information panel will become active once the above instructions have been followed, and only if the supplier is not a store. Click on this icon and change to the currency of the shipment. The currency rate can also be edited if you and the supplier have agreed on a different rate.
 ![](images/is_change_foreign_currency.png)
 
-You can also see the foreign currency totals in the invoice line details as well. In this screenshot you'll see the terms `FC cost price` and `FC line total`. `FC` here refer to `Foreign Currency` and show a read-only conversion of the price in the foreign currency.
+The information panel then also shows the `Foreign currency total`. You can see the foreign currency prices in the line details as well: in the `Pricing & additional info` section of a line, the `Pack cost price` and `Line total` are also shown in the foreign currency, with the currency code in brackets (for example `Line total (AUD)`).
 
 ![Line with Foreign Currency Pricing](images/is_line_with_foreign_currency.png)
 
@@ -229,18 +235,19 @@ You can also see the foreign currency totals in the invoice line details as well
 
 #### Transport Details
 
-In this section, you can see or edit a transport reference number (eg. a booking or a tracking reference number).
+This section is shown for shipments transferred from another store. You can see the shipping method, the expected delivery date and the transport reference number (eg. a booking or a tracking reference number).
 
 #### Actions
 
-1. **Delete:** You can tap on the `Delete` button to delete the invoice
-2. **Copy to Clipboard**: You can tap on the `Copy to Clipboard` button to copy the invoice details to the clipboard.
+1. **Delete:** You can tap on the `Delete` button to delete the shipment
+2. **Make a copy:** see [Copy an inbound shipment](#copy-an-inbound-shipment)
+3. **Copy to clipboard**: You can tap on the `Copy to clipboard` button to copy the shipment details to the clipboard.
 
 ### inbound shipment Status Sequence
 
 The status sequence is located at the bottom left corner of the inbound shipment screen.
 
-Passed statuses are highlighted in blue, next statuses appear in grey.
+The current status is highlighted in orange, passed statuses appear in black and next statuses in grey.
 
 <figure>
     <img src="images/is_statussequence1.png" alt="inbound shipment Status Sequence (New)" style="width:100%">
@@ -281,16 +288,16 @@ and you'll see that the status bar has only the status values which apply to thi
     <figcaption align="center">Status Sequence: current status is </i><code>New</code>.</figcaption>
 </figure>
 
-If you hover over the status sequence, a shipment history window appears. You can see the date when a shipment was updated from one status to another.
+If you hover over the status sequence, a `Status history` window appears. You can see the date when a shipment was updated from one status to another.
 
 <div class="imagetitle">
-This manual shipment has been created on 24/04/2025
+The status history of a manual shipment
 </div>
 
 ![Inbound status: hover 2](images/is_statussequence_hover1.png)
 
 <div class="imagetitle">
-This automatic shipment has been created on 10/04/2025, picked on 11/04/2025 and shipped on 12/04/2025
+The status history of an automatic shipment
 </div>
 
 ![Inbound status: hover](images/is_statussequence_hover2.png)
@@ -299,44 +306,41 @@ This automatic shipment has been created on 10/04/2025, picked on 11/04/2025 and
 
 Located on the bottom left corner, on the left of the status sequence.
 
-Check the `Hold` checkbox prevents the inbound shipment from being updated to the next status.
+Checking the `Hold` checkbox prevents the inbound shipment from being updated to the next status. You are asked to confirm when you check or uncheck it.
 
 ![Inbound hold checkbox](../../../images/holdcheckbox.png)
 
-### Close and Confirm button
+### Confirm button
 
-#### Close Button
-
-Click on the `Close` button to quit the inbound shipment view and return to the inbound shipments list.
-
-#### Confirm Button
+To return to the inbound shipments list, use the breadcrumb at the top of the screen or the navigation menu.
 
 The `Confirm` button is the button to update the status of a shipment. The status which you can confirm depends on the current status of the shipment and follows the sequence shown below.
 
-When managing an inbound shipment, you can only confirm it as Delivered or Verified.
+When managing an inbound shipment, you can confirm it as Delivered, Received or Verified.
 
-| Confirm...            | Current Status | Next Status |
-| :-------------------- | :------------- | :---------- |
-| **Confirm Delivered** | Shipped        | Delivered   |
-| **Confirm Verified**  | Delivered      | Verified    |
+| Confirm...            | Current Status        | Next Status |
+| :-------------------- | :-------------------- | :---------- |
+| **Confirm Delivered** | New (manual), Shipped | Delivered   |
+| **Confirm Received**  | Delivered             | Received    |
+| **Confirm Verified**  | Received              | Verified    |
 
 You don't have to update a shipment to next status in the sequence. You can choose to skip some of them to go directly to `Confirm Verified` for example.
 
-As demonstrated below, tap on the down arrow of the `Confirm` button and select the status you want the shipment to be updated to.
+As demonstrated below, tap on the down arrow of the `Confirm` button and select the status you want the shipment to be updated to. Only the statuses you can move to are listed.
 
 ![](images/is_skipstatus.png)
 
 ## Adding lines to an inbound shipment
 
-To add a line, tap on the `Add Item` button located in the top left corner of your screen.
+To add a line, tap on the `Add item` button located in the top right corner of your screen.
 
-A new `Add Item` window opens.
+A new `Add item` window opens.
 
 ![Inbound: add item button](images/is_additem_button.png)
 
 ### Select an Item
 
-In the `Add Item` window, you can look up an item by:
+At the top of the `Add item` window, you can look up an item by:
 
 - Reading through the list of available items
 - or by typing some or all of an item name
@@ -350,33 +354,38 @@ Once your item is highlighted, tap on the name or press `Enter`.
 
 If you are using the desktop client or Android app, you can also use [barcode scanning](../barcode-scanning) to add items by scanning the product barcode.
 
-### Quantities tab
+### Batch details
 
-In the `Quantities` tab, you can update the following fields:
+Each batch you receive is shown as a card. At the top of the card, type the **Batch** number. Leave it blank if the item is not managed with batch numbers.
 
-1. **Batch**: Type here the batch number. Leave blank if item is not managed with batch number.
-2. **Expiry**: The expiry date of the batch number. Leave blank is not applicable
-3. **Pack Size**: The number of units per pack (by default, pack size is 1)
-4. **Packs Received**: The number of packs you are receiving. This can be entered manually or calculated based on Unit Received / Pack Size
-5. **Packs Shipped** The number of packs sent by the supplier.
-6. **Units Received** The number of units you are receiving. This can be entered manually or calculated based on Packs x Pack Size (`[# Packs] x [Pack Size]`)
+In the card, you can update the following fields:
 
-<div class="note">The 'Units' heading above will be replaced with the name of the unit, as defined for this item. For example, if the unit is 'Tablet' then the heading will show 'Tablets Received'</div>
+1. **Packs received**: The number of packs you are receiving
+2. **Packs shipped**: The number of packs sent by the supplier (read-only on shipments transferred from another store)
+3. **Difference**: The difference between the packs shipped and the packs received
+4. **Received pack size**: The number of units per pack (by default, pack size is 1)
+5. **Shipped pack size**: The pack size sent by the supplier
+6. **Expiry**: The expiry date of the batch. Leave blank if not applicable
+7. **Location**: A storage location for the batch (see [Location](#location) below)
+
+<div class="note">If you switch the window to the table view, the number of units received is also shown, with its heading replaced by the name of the unit defined for this item. For example, if the unit is 'Tablet' then the heading will show 'Tablets received'.</div>
+
+If you save a batch without a batch number or expiry date, you are asked whether you want to enter it or continue without it.
 
 **Additional vaccine columns**
 
-The Quantities tab will have extra columns shown when certain preferences are enabled. These preferences are controlled in [Manage > Stores](/docs/manage/facilities/#editing-store-preferences).
+The batch card will have extra fields shown when certain preferences are enabled. These preferences are controlled in [Manage > Stores](/docs/manage/facilities/#store-preferences).
 
-The additional columns available with the `Display vaccine in doses` preference on are:
+The additional fields available with the `Display vaccine in doses` preference on are:
 
 1. **Doses per unit**: The number of doses per unit.
 2. **Doses Received**: The number of doses you are receiving. This can be entered manually or calculated based on Pack Size x Packs x Doses
 
 ![Doses columns](images/is_doses_columns.png)
 
-The additional column available with the `Manage Vvm Status For Stock` preference on is:
+The additional field available with the `Manage Vvm Status For Stock` preference on is:
 
-8. **VVM Status**: The current VVM Status for the batch.
+8. **VVM status**: The current VVM Status for the batch.
 
 ![VVM status column](images/is_vvm_status_column.png)
 
@@ -388,27 +397,24 @@ Selecting a VVM Status in an inbound shipment will generate a VVM Status log. On
 
 #### Adding Batches
 
-If you are receiving more than one batch number for the same item, you can tap on the `Add Batch` button
+If you are receiving more than one batch number for the same item, you can tap on the `Add batch` button at the top of the window. Each batch has its own card, with buttons to duplicate or delete the batch.
 
 <div class="imagetitle">
-In the below example, we are receiving 2 batch numbers for item <i>030063 - Acetylsalicylic Acid 100mg tabs</i> with a different pack size. 
+In the below example, we are receiving 2 batch numbers for the same item with a different pack size. 
 </div>
 
 ![Add Item quantities](images/is_additem_quantities.png)
 
-### Pricing tab
+### Pricing & additional info
 
-On the second tab, `Pricing`, you can update the following fields (all are optional):
+Each batch card has a `Pricing & additional info` section. Click on it to expand it. In the pricing fields, you can update the following (all are optional):
 
-- **Batch** (read-only): Batch number
-- **Pack Size** (read-only): The quantity of units per pack
-- **Pack Qty** (read-only): The quantity of packs you are receiving
 - **Pack cost price**: The purchasing price per pack of the item (default value is 0)
 - **Pack sell price**: The selling price per pack of the item (default value is 0)
-- **Line Total** (read-only): Total purchasing value for the batch number (`[Pack Qty] x [Pack cost price]`)
+- **Line total** (read-only): Total purchasing value for the batch (`[Packs received] x [Pack cost price]`)
 
 <div class="imagetitle">
-In the below example, the first line's cost price is $0.01 per unit and the sell price $0.10 per unit. 
+In the below example, the pricing section of a batch is expanded. 
 </div>
 
 ![Add Item pricing](images/is_additem_pricing.png)
@@ -434,19 +440,20 @@ The following logic is used to determine the sell price on inbound transfer invo
 
 These calculated prices are editable when receiving the inbound shipment, up until it is verified.
 
-### Other tab
+### Additional info
 
-In the third tab, `Other`, you can select the following:
+The `Pricing & additional info` section also has the following fields:
 
-- **Location**: A storage location to assign the batch number to a location in your storage facility.
-- **Comment**: This is a free text field that can be used to add a comment about the shipment line.
 - **Donor**: A donor, if configured to track donors. See [Track stock by donor](#track-stock-by-donor) for details.
-- **Campaign / Program**: If you have a campaign configured (see [Campaigns](/docs/manage/campaigns/)) or if the item is part of a program which is visible in this store then this column allows you to associate the stock line with a campaign or program.
-- **Manufacturer**: If [Item Variants](/docs/catalogue/items/#item-variants) are configured, you can view and edit the manufacturer for each line. If an item variant is selected, the manufacturer will be automatically set from the variant. Otherwise, you can manually enter a manufacturer.
+- **Program** and **Activity**: If you have a campaign configured (see [Campaigns](/docs/manage/campaigns/)) or if the item is part of a program which is visible in this store then you can associate the stock line with a campaign or program.
+- **Manufacture date**
+- **Item variant** and **Manufacturer**: If [Item Variants](/docs/catalogue/items/#item-variants) are configured, you can view and edit the manufacturer for each line. If an item variant is selected, the manufacturer will be automatically set from the variant. Otherwise, you can manually enter a manufacturer.
+- **Volume per pack**
+- **Note**: This is a free text field that can be used to add a comment about the shipment line.
 
 #### Location
 
-Simply select a storage location from the `Location` dropdown menu.
+Simply select a storage location from the `Location` field of the batch card.
 
 ![Add Item location](images/is_additem_location.png)
 
@@ -454,43 +461,38 @@ Simply select a storage location from the `Location` dropdown menu.
 Don't know the storage location yet? You don't have to capture it right away. You can update the storage location at any time if you haven't confirmed the verification yet. 
 </div>
 
-When editing a line on the shipment, the `Other` tab will have a `Donor` selection if you have the preference enabled:
-
 ### Confirm item and quantities
 
 When you're done, you can add the new line by tapping on:
 
-- `OK` if you don't want to add another line to your shipment
-- `OK & Next` if you have other lines to create
+- `Save` (or press `Alt`+`S`) if you don't want to add another line to your shipment
+- `Save & next` (or press `Enter`) if you have other lines to create
 
-Otherwise, you can tap on `Cancel` and your changes won't be saved.
+Otherwise, you can tap on `Cancel` (or press `Esc`) and your changes won't be saved.
 
 ## Adding lines to an inbound shipment using a Master List
 
-Tap on the `Add from master list` button (top right corner).
+Tap on the arrow beside the `Add item` button (top right corner) and select `Add from master list`.
 
 <div class="note">
-The button will be disabled if the status of the inbound shipment is anything other than <strong>New</strong>
+This option will be disabled if the status of the inbound shipment is anything other than <strong>New</strong>, or if the shipment is linked to a purchase order.
 </div>
 
 ![Add Item button](images/is_add_from_master_list_button.png)
 
-A new `Master Lists` window opens. This allows you to select the required master list. Simply click on one of the lists (if you have some available).
+A new `Add from master list` window opens. Select the required master list in the `Master list` field (if you have some available), then click `Add`.
 
 ![Add Item button](../../../images/add-item-master-lists.png)
-
-Click `OK` on the prompt:
-![Add Item button](../../../images/add-item-master-list-prompt.png)
 
 You will then have placeholder lines added to your shipment, which will then look like this:
 
 ![Add Item button](images/is-after-master-list.png)
 
-The imported rows will have zero for the number of packs value, and are therefore shown in a blue font with the batch, expiry, location etc not shown. You can follow the steps for editing these lines, as detailed above.
+The imported rows will have zero for the number of packs received, with no batch, expiry or location. You can follow the steps for editing these lines, as detailed above.
 
 ## Editing an inbound shipment line
 
-To edit an inbound shipment line, simply tap on it. You will be presented with the `Edit Item` window, which is identical to the `Add Item` window, except that the item is already chosen and cannot be modified.
+To edit an inbound shipment line, simply tap on it. The same window as for `Add item` opens, except that the item is already chosen and cannot be modified.
 
 ### Edit a Shipment Line
 
@@ -499,9 +501,7 @@ To edit an inbound shipment line, simply tap on it. You will be presented with t
 </div>
 
 1. Open the inbound shipment you want to edit
-2. Tap on the line you want to edit. An identical window to `Add Item` appears. At this stage:
-   - Edit the main `Issue Quantity` field
-   - or change the number of packs value at the batch number level
+2. Tap on the line you want to edit. An identical window to `Add item` appears. At this stage, you can change any of the batch details, for example the number of packs received
 
 <div class="note">
  <b></b> When editing a shipment line, you cannot change the item. You would need to delete the shipment line and to create a new one. 
@@ -513,6 +513,7 @@ To edit an inbound shipment line, simply tap on it. You will be presented with t
 2. Make sure that status is not yet `Verified`
 3. Select the line(s) you want to delete by checking the box(es) on the left of the list
 4. Click the `Delete` button which appears at the bottom of the page.
+5. Click `Delete` in the confirmation window.
 
 ![Delete inbound shipment line](images/is_delete_lines.png)
 
@@ -527,8 +528,9 @@ If you have selected some lines by checking the box on the left of the list ther
 | Action                     | Effect                                                                                                                                             |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Delete                     | As described above, this deletes the selected line(s)                                                                                              |
-| Change Campaign or Program | Opens a window which allows you to choose a program or campaign. This will be associated with all the selected lines                               |
 | Set quantities to 0        | This will set the `Packs received` value for all the selected lines to zero                                                                        |
+| Change location            | Opens a window which allows you to choose a storage location for all the selected lines                                                            |
+| Program / activity         | Opens a window which allows you to choose a program and activity (campaign). This will be associated with all the selected lines                   |
 | Return selected lines      | Opens a window which lets you return some or all of the selected lines. This is only possible if the status of the shipment is `Received` or later |
 | Clear selection            | Will clear the selection checkboxes                                                                                                                |
 
@@ -536,11 +538,11 @@ If you have selected some lines by checking the box on the left of the list ther
 
 You may have related documents you wish to upload and store with an inbound shipment. These could be delivery notes, transport documents, temperature records etc.
 
-The inbound shipment view includes a `Documents` tab. From here, select `Upload Document` at the top of the screen and select a file to upload:
+The inbound shipment view includes a `Documents` tab. From here, drag and drop files onto the upload area, or click `Browse files` and select the files to upload:
 
 ![Upload Document tab and button](images/is_upload_document.png)
 
-You can download or delete previously uploaded documents, by selecting the document in the list and then choosing the appropriate action at the bottom of the screen:
+Uploaded documents are listed below the upload area. Click on a file name to open or download it, or click the trash icon to remove it:
 
 ![Download or Delete Document](images/is_download_delete_document.png)
 
@@ -556,9 +558,7 @@ To confirm that an inbound shipment has been delivered, click on the `Confirm De
 
 Once you have done this:
 
-- Goods are now part of your inventory
 - Shipment status is now `Delivered`
-- You can no longer delete the shipment
 
 <div class="note">
 In case your inbound shipment is <b>automatic</b>, you cannot confirm its delivery unless the supplier has confirmed its shipment. In other words, your shipment status has to be <code>SHIPPED</code> before you can confirm that you have received the goods. 
@@ -591,7 +591,7 @@ You have the possibility to verify the following information:
 - Quantity of packs and pack size
 - Pricing information: cost and sell prices
 
-You can also capture where received goods are to be stored in the `Location` tab.
+You can also capture where received goods are to be stored in the `Location` field of each batch.
 
 Once all information have been captured or verified, you can confirm the Shipment as `Verified` by tapping on the `Confirm Verified` button.
 
@@ -602,7 +602,7 @@ Once you have done this:
 
 ## Returning stock from an inbound shipment
 
-Sometimes, you might need to return stock that you received via an inbound shipment. You can do this by creating an [Supplier Return](../supplier-returns).
+Sometimes, you might need to return stock that you received via an inbound shipment. You can do this by creating an [Supplier Return](/docs/replenishment/supplier-returns/).
 
 1. Open the inbound shipment for which you would like to return some or all of the stock
 2. Make sure that status is at least `Delivered`
@@ -613,7 +613,7 @@ Sometimes, you might need to return stock that you received via an inbound shipm
 
 #### Select quantity to return
 
-A modal will open, containing each line you selected to return:
+A `Return items` window will open, containing each line you selected to return. Above the list, it shows the supplier the stock is returned to, and a `Supplier reference` field you can edit:
 
 |              Column               | Description                                                                                                                                                                                      |
 | :-------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -621,16 +621,19 @@ A modal will open, containing each line you selected to return:
 |             **Name**              | Item name                                                                                                                                                                                        |
 |             **Batch**             | Batch number. It is a designation given to products made in the same manufacturing run.                                                                                                          |
 |            **Expiry**             | Expiry date of the batch (format: MM/YYYY)                                                                                                                                                       |
+|             **Unit**              | Unit of the item                                                                                                                                                                                 |
+|           **Pack size**           | Number of units per pack                                                                                                                                                                         |
 | **Quantity Available for Return** | Number of packs available. This means the number of packs not already allocated to other shipments or returns, so the quantity could be less than the quantity received in the inbound shipment. |
+|            **On hold**            | Whether the batch is on hold                                                                                                                                                                     |
 |      **Quantity to Return**       | Number of packs to be returned                                                                                                                                                                   |
 
 ![Alt Text](images/is_return_select_quantity.png)
 
-The `Quantity to Return` values will initially be `0` - you can adjust this to return some or all of the available stock.
+The `Quantity to Return` values will initially be `0`: you can adjust this to return some or all of the available stock.
 
 #### Warnings
 
-If you forget to enter a quantity to return for any batch and click `Next step`, you will see this warning message. You'll need to add a quantity to return from at least one batch. You can click `Cancel` if you no longer want to return any of this stock.
+If you forget to enter a quantity to return for any batch and click `Next step`, you will see the warning _"Please add some quantities to return before proceeding to the next step"_. You'll need to add a quantity to return from at least one batch. You can click `Cancel` if you no longer want to return any of this stock.
 ![Alt Text](images/is_selectquantity_warning.png)
 
 #### Provide reasons
@@ -643,19 +646,16 @@ Once you are happy with your quantities to return, you can click `Next step`. Th
 
 When you are happy with the quantities and reasons, you can press on:
 
-- the `OK` button. A Supplier Return will be created, and you will be redirected to view it. The quantities of stock selected to return will be reserved for the new return.
+- the `Save` button. A Supplier Return will be created, and you will be redirected to view it. The quantities of stock selected to return will be reserved for the new return.
 - the `Back` button, to go back to the `Select quantity` step
 
 ## Viewing an inbound shipment
 
-When viewing a specific shipment, you can view the batches on that shipment grouped by item or with each batch listed separately.
-To change the view mode, click the `Group by item` switch.
-
-When grouped by item, you can expand the item to see individual batches, or use the expand in the table header to expand all grouped rows.
+When viewing a specific shipment, each batch on the shipment is listed separately.
 
 If you do not have enough room on your screen, or simply aren't interested in some of the columns shown, you have the option of hiding which columns are shown in this view.
 
-Click on the `Show / hide columns` button which is at the top right of the table. This gives a list of the columns available - you can check the columns you want to see. The options chosen are stored for the current browser, so next time you view an inbound shipment, you will see the selected columns only. If you have chosen which columns to show, then the button is shown in blue to remind you that there are more columns available.
+Click on the `Edit columns` button which is at the top of the table. This gives a list of the columns available, where you can choose the columns you want to see. The options chosen are stored for the current browser, so next time you view an inbound shipment, you will see the selected columns only.
 
 ![Hide columns](images/is_show_hide_columns.png)
 
@@ -667,18 +667,20 @@ To begin, enable the [Global preference](/docs/manage/global-preferences/) for `
 
 Once you have enabled the preference and have some donors configured, open the [information panel](#view-or-edit-the-inbound-shipment-information-panel) of your inbound shipment
 
-Here you can view the currently allocated donor and add or change a donor. Click the pencil icon to show the edit window:
+Here you can view the currently allocated donor and add or change a donor. Click the pencil icon to show the `Donor` window:
 
 ![Edit donor](images/edit_donor.png)
 
 When selecting a donor you have the option to specify how this will affect lines on the shipment:
 
-- All lines - the selected donor is linked to every line on the shipment
-- Lines with existing donor - the selected donor replaces the existing donor if one is assigned to a line
-- Lines without a donor - only lines with no donor will be linked to this donor
-- None
+- `Assign to all lines`: the selected donor is linked to every line on the shipment
+- `Update lines that already have a donor`: the selected donor replaces the existing donor if one is assigned to a line
+- `Assign only to lines with no donor`: only lines with no donor will be linked to this donor
+- `Apply to new lines only`: existing lines are not changed
 
-When editing a line on the shipment, the `Other` tab will have a `Donor` selection if you have the preference enabled:
+Click `Save` to apply the donor.
+
+When editing a line on the shipment, the `Pricing & additional info` section of each batch will have a `Donor` selection if you have the preference enabled:
 
 ![Donor per line](images/edit_line_donor.png)
 
@@ -694,7 +696,7 @@ This allows you to create a link between the internal order and inbound shipment
 
 Ensure that the store preference mentioned above is enabled.
 
-Click the `New Shipment` button to create a new manual inbound shipment and select a supplier as usual. With the preference enabled you will then see a new screen showing all internal orders which this store has created for the selected supplier.
+Click the `New shipment` button to create a new manual inbound shipment and select a supplier as usual. With the preference enabled, if this store has internal orders for the selected supplier, you will then see a `Link internal order` window showing them.
 
 <div class="note">Only orders in the <i>Sent</i> status are shown in the list</div>
 
@@ -704,24 +706,24 @@ From this window you can
 
 - Click **Cancel** to stop creating the inbound shipment
 - Click **Next** to continue creating without linking an internal order
-- Click on one of the internal order lines in the table - this will link the order to the newly created inbound shipment
+- Click on one of the internal orders in the table: this will link the order to the newly created inbound shipment
 
 ### Working with a linked inbound shipment
 
-A link to the internal order is shown in the _Related documents_ section of the _More info_ panel:
+A link to the internal order is shown in the _Related documents_ section of the information panel:
 
 ![Related documents link](images/linked_related_docs.png)
 
 and a corresponding link is shown on the internal order, allowing you to quickly move between the two.
 
 Once the shipment and order are linked you are able to add lines from the internal order to the shipment.
-Click the arrow beside the **Add Item** button to expand it and view the other options:
+Click the arrow beside the **Add item** button to expand it and view the other options:
 
 ![Add from internal order](images/linked_add_from_order.png)
 
-Click the option **Add from Internal Order**.
+Click the option **Add from internal order**.
 
-A windows is shown which lists all of the item lines in the internal order. You can then click the checkboxes to select which lines to add to the shipment.
+An `Add lines from internal order` window is shown which lists all of the item lines in the internal order, with the quantity requested. You can then click the checkboxes to select which lines to add to the shipment.
 
 <div class="tip">You can click the top checkbox to select or deselect all lines</div>
 

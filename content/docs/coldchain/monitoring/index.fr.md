@@ -13,175 +13,188 @@ toc = true
 top = false
 +++
 
-La section Surveillance montre les données de surveillance de la chaîne du froid de trois manières:
+La section Surveillance affiche les données de surveillance des températures de la chaîne du froid de trois manières différentes :
 
-1. Un graphique montrant un résumé des données de tous les capteurs
-2. Une liste de toutes les anomalies enregistrées
+1. Un graphique qui affiche visuellement les données de température de tous les capteurs
+2. Une liste de toutes les excursions enregistrées
 3. Une liste de tous les journaux de température
 
-Pour toutes ces options, vous pouvez importer les données d'un fridge tag. Pour plus d'information, voir ci-dessous.
+<div class="note">
+Les données de température peuvent être importées dans Open mSupply par Bluetooth (par ex. les <a href="https://msupply.foundation/open-msupply/cold-chain/#mSupplySensor" target="_blank">capteurs de température mSupply</a>) ou par USB (par ex. les <a href="https://msupply.foundation/open-msupply/cold-chain/#BerlingerSensor" target="_blank">Fridge-tags / Q-tags Berlinger)</a> – voir <a href="https://docs.msupply.foundation/docs/coldchain/sensors/#connecting-sensors">Connexion des capteurs</a> pour plus d'informations.
+</div>
 
 ### Observer les données de surveillance
 
-Choisissez `Chaîne du froid` > `MSurveillance` dans le panneau de navigation.
+Choisissez `Chaîne du froid` > `Surveillance` dans le panneau de navigation.
 
-![goto monitoring](images/goto_monitoring.png)
+![Aller à la surveillance](images-fr/goto_monitoring.png)
 
-Cette page contient trois onglets, affichant différents apercus des données de controle des températures. L'onglet `Graphique` sera celui affiché par défaut.
+Cette page contient trois onglets, affichés dans l'en-tête de la page, qui présentent différentes vues des données de surveillance des températures. L'onglet affiché par défaut est l'onglet `Graphique`.
 
 ### Graphique
 
-![Apercu du graphique](images/chart_view.png)
+![Vue du graphique](images-fr/chart_view.png)
 
-L'onglet Graphique montre un graphique avec tous les capteurs configurés. Vous pouvez filtrer les données par:
+L'onglet Graphique, `Température par capteur`, affiche un graphique pour tous les capteurs configurés. Vous pouvez filtrer les données affichées par :
 
 - Nom du capteur
 - Emplacement
-- Date/Période
-- Type d'anomalie
+- Plage date/heure
+- Type d'excursion
+- En attente
 
-Pour ajouter un filtre à la page, choisissez le filtre désiré dans le menu déroulant. Le filtre périodique s'appliquera à tous les onglets de la section de surveillance.
+Les filtres `Plage date/heure` et `En attente` sont affichés par défaut. Pour ajouter un autre filtre, cliquez sur `Ajouter un filtre` et choisissez-le dans la liste. Pour supprimer tous les filtres, cliquez sur `Réinitialiser`.
 
-<div class="note">Par défaut, les données des dernieres 24 heures sont affichées. Utilisez les champs date/heure pour observer une période de temps plus longue.</div>
-
-![Filtre](images/chart_filter.png)
-
-Si le capteur a enregistré une breche ou une anomalie - une icone apparaitra sur le tableau. Cliquez sur l'icone pour faire apparaitre l'information sur l'anomalie avec un bouton vous amenant vers la liste de toutes les breches.
-
-![Graphique des anomalies](images/chart_breach.png)
-
-S'affichent également sur le graphique les depassements de seuil de temperature de 2°C (zone rouge) et 8°C (zone bleue).
-
-<div class="note">Si vous avez configuré différentes valeurs de seuil, il est possible que vous voyiez des anomalies en dehors de l'éventail standard.</div>
-
-Si vous sélectionnez une période de temps longue, il est possible que s'affiche le message d'alerte suivant:
-![Alerte de graphique de chaîne du froid contenant trop de données](images/chart_view_too_much_data.png)
-Pour éviter cela, sélectionnez une période plus courte ou choisissez un nombre de capteurs réduit.
-Seuls les premiers 8640 points de donnée s'affichent sur le graphique.
-
-### Anomalies
-
-L'onglet `Anomalies` montre les enregistrements de toutes les breches
-
-![Anomalies](images/breaches_list.png)
-
-La liste est divisée en 10 colonnes:
-
-| Colonne            | Description                                                                                                                    |
-| :----------------- | :----------------------------------------------------------------------------------------------------------------------------- |
-|                    | Une icone montrant une alerte si la breche est ignorée                                                                         |
-| **Statut**         | Le statut de la breche peut etre `Pris en compte` ou `Ignoré`                                                                  |
-| **Nom du capteur** | Nom du capteur                                                                                                                 |
-| **Emplacement**    | Emplacment actuel assigné au capteur                                                                                           |
-| **CCE**            | Nom de l'actif de la chaîne du froid auquel est rattaché le capteur                                                            |
-| **Début**          | Date et heure de début de l'anomalie                                                                                           |
-| **Fin**            | Date et heure de début de l'anomalie', si applicable                                                                           |
-| **Durée**          | La durée de l'anomalie, si elle s'est terminée. `En cours` s'affiche si la breche n'est pas terminée.                          |
-| **Type**           | Le type d'anomalie: ceci est une combinaison de Chaud ou Froid (voir la couleur du text et de l'icone) et Consécutif ou Cumulé |
-| **Max / Min**      | La température enregistrée quand l'anomalie a été mise a jour, c'est a dire le debut ou la fin de l'anomalie.                  |
-
-You can filter the data displayed by:
-
-- Sensor name
-- Location
-- Date/Time Range
-- Type
-- Unacknowledged
-
-To add a filter to the page, choose the required filter from the drop down. To remove any applied filters, click the `Remove all filters` option.
-
-![Filter](images/breach_filter.png)
-
-<div class="note">By default, the `Unacknowledged` filter is shown on the breach list view page.
+<div class="note">Par défaut, les données des dernières 24 heures sont affichées. Utilisez le filtre <code>Plage date/heure</code> pour observer une période plus longue.
+</br></br>
+Les filtres conservent également leurs valeurs lorsque vous passez d'un onglet à l'autre.
+</br></br>
+Le filtre de date et d'heure s'applique à tous les onglets de la section Surveillance.
 </div>
 
-**Berlinger Fridge-tags and breach events**
+![Filtre](images-fr/chart_filter.png)
 
-<div class="note"> Berlinger Fridge-tags record a separate breach event for each 24 hour period. If a breach event lasts longer than 24 hours these are reflected accordingly in Open mSupply as multiple, separate 24 hour breach events rather than one long breach event.  </div>
+Si le capteur a enregistré une excursion, une icône est affichée sur le graphique. Cliquer sur l'icône affiche les informations sur l'excursion, avec un bouton qui vous amène à la liste de toutes les excursions :
 
-#### Acknowledging breaches
+![Excursion sur le graphique](images-fr/chart_breach.png)
 
-From this list, you can choose to acknowledge a breach which then will stop the breach showing as a notification at the top of the page.
-If a breach has been unacknowledged you will see a red alert icon on the left of the row, like this:
+Pour fermer la fenêtre contextuelle, cliquez sur le x en haut à droite.
 
-![Breach acknowledge button](images/breach_acknowledge_button.png)
+Le graphique affiche également des zones ombrées orange (en haut) et bleue (en bas). Elles représentent les seuils de température standard de 8°C et 2°C.
 
-Clicking the button will show a window, in this you can enter a comment to acknowledge the breach:
+<div class="note">Si vous avez configuré des valeurs de seuil différentes, il est possible que vous voyiez des excursions en dehors de la plage standard.</div>
 
-![Breach acknowledge dialog](images/breach_acknowledge.png)
+Si vous sélectionnez une période longue, il est possible que s'affiche un message d'alerte comme celui-ci :
+![Alerte de graphique de chaîne du froid contenant trop de données](images-fr/chart_view_too_much_data.png)
+Pour éviter cela, vous devrez peut-être sélectionner une période plus courte ou filtrer les données pour n'afficher que les capteurs qui vous intéressent.
+Seuls les 8640 premiers points de données sont affichés sur le graphique.
 
-If a breach is ongoing, i.e. it has not ended yet, then you are unable to acknowledge it yet, and the window is disabled:
+### Excursions
 
-![Breach acknowledge ongoing](images/breach_acknowledge_ongoing.png)
+L'onglet `Excursions` affiche la liste de toutes les excursions enregistrées.
 
-Once a breach is acknowledged, the red alert icon is no longer shown for that breach row. Instead, a speech bubble icon is shown. Hovering over this (on the desktop / web version) or pressing it for a second (on tablets) will show the comment:
+![Excursions](images-fr/breaches_list.png)
 
-![Breach comment](images/breach_comment.png)
+La liste des excursions est divisée en 9 colonnes :
+
+| Colonne                  | Description                                                                                                                       |
+| :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------- |
+|                          | Une icône d'avertissement si l'excursion n'a pas été acceptée, ou une bulle avec le commentaire une fois qu'elle a été acceptée   |
+| **Statut**               | Le statut de l'excursion peut être `Accepté` ou `En attente`                                                                      |
+| **Nom du capteur**       | Nom du capteur                                                                                                                    |
+| **Emplacement**          | Emplacement actuel lié au capteur                                                                                                 |
+| **Début de l'excursion** | Date et heure de début de l'excursion                                                                                             |
+| **Fin de l'excursion**   | Date et heure de fin de l'excursion, le cas échéant                                                                               |
+| **Durée**                | La durée de l'excursion, si elle est terminée. Si l'excursion n'est pas terminée, `En cours` est affiché                          |
+| **Type**                 | Le type d'excursion : il s'agit d'une combinaison de Chaud ou Froid (indiqué par l'icône et la couleur du texte) et de Consécutif ou Cumulatif |
+| **Max / Min**            | La température enregistrée lors de la mise à jour de l'excursion, c'est-à-dire au début ou à la fin de l'excursion (si elle est terminée) |
+
+Vous pouvez filtrer les données affichées par :
+
+- Nom du capteur
+- Emplacement
+- Plage date/heure
+- Type d'excursion
+- En attente
+
+Pour ajouter un filtre à la page, cliquez sur `Ajouter un filtre` et choisissez-le dans la liste. Pour supprimer les filtres appliqués, cliquez sur `Réinitialiser`.
+
+<div class="note">Par défaut, les filtres `Plage date/heure` et `En attente` sont affichés sur la page de la liste des excursions.
+</div>
+
+![Filtre](images-fr/breach_filter.png)
+
+**Fridge-tags Berlinger et événements d'excursion**
+
+<div class="note"> Les Fridge-tags Berlinger enregistrent un événement d'excursion distinct pour chaque période de 24 heures. Si un événement d'excursion dure plus de 24 heures, il apparaît en conséquence dans Open mSupply sous la forme de plusieurs événements d'excursion distincts de 24 heures plutôt que d'un seul long événement.  </div>
+
+#### Accepter les excursions
+
+Depuis cette liste, vous pouvez choisir d'accepter une excursion, ce qui l'empêchera de s'afficher comme notification en haut de la page.
+Si une excursion n'a pas été acceptée, une icône d'avertissement est affichée à gauche de la ligne. Le survol de cette icône affiche l'indication `Cliquez pour accepter cette excursion` :
+
+![Bouton pour accepter une excursion](images-fr/breach_acknowledge_button.png)
+
+Cliquer sur l'icône affiche la fenêtre `Accepter l'excursion`, dans laquelle vous pouvez saisir un commentaire pour accepter l'excursion :
+
+![Fenêtre pour accepter une excursion](images-fr/breach_acknowledge.png)
+
+Si une excursion est en cours, c'est-à-dire qu'elle n'est pas encore terminée, vous ne pouvez pas encore l'accepter et la fenêtre est désactivée :
+
+![Excursion en cours ne pouvant pas être acceptée](images-fr/breach_acknowledge_ongoing.png)
+
+Une fois l'excursion acceptée, l'icône d'avertissement n'est plus affichée sur la ligne de cette excursion. Une icône de bulle est affichée à la place. Le survol de cette icône (sur la version de bureau / web) ou un appui d'une seconde (sur tablette) affiche le commentaire :
+
+![Commentaire de l'excursion](images-fr/breach_comment.png)
 
 ### Journal
 
-The log view shows a list of all temperature logs.
+L'onglet `Journal` affiche la liste de tous les journaux de température.
 
-![Logs](images/log_list.png)
+![Journaux](images-fr/log_list.png)
 
-The list of temperature logs is divided into 6 columns:
+La liste des journaux de température est divisée en 5 colonnes :
 
-| Column          | Description                                                                                                                                                                            |
-| :-------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Date time**   | Date and time of the most recent activity for this sensor                                                                                                                              |
-| **Sensor name** | Name of the Sensor                                                                                                                                                                     |
-| **Location**    | Current location assigned to the sensor                                                                                                                                                |
-| **CCE**         | Name of the cold chain equipment item which the sensor is associated with                                                                                                              |
-| **Temperature** | The most recent temperature reported by the sensor                                                                                                                                     |
-| **Breach type** | If the sensor has had a breach, this shows the type of the most recent breach. This is a combination of Hot or Cold (shown by the icon and text colour) and Consecutive or Cumulative. |
+| Colonne              | Description                                                                                                                                                                                   |
+| :------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Date heure**       | Date et heure de l'activité la plus récente de ce capteur                                                                                                                                     |
+| **Nom du capteur**   | Nom du capteur                                                                                                                                                                                |
+| **Emplacement**      | Emplacement actuel lié au capteur                                                                                                                                                             |
+| **Température**      | La température la plus récente transmise par le capteur                                                                                                                                       |
+| **Type d'excursion** | Si le capteur a connu une excursion, indique le type de l'excursion la plus récente. Il s'agit d'une combinaison de Chaud ou Froid (indiqué par l'icône et la couleur du texte) et de Consécutif ou Cumulatif. |
 
-You can filter the data displayed by:
+Vous pouvez filtrer les données affichées par :
 
-- Sensor name
-- Location
-- Date/Time Range
-- Breach type
+- Nom du capteur
+- Emplacement
+- Plage date/heure
+- Type d'excursion
+- En attente
 
-To add a filter to the page, choose the required filter from the drop down.
+Pour ajouter un filtre à la page, cliquez sur `Ajouter un filtre` et choisissez-le dans la liste.
 
-![Filter](images/log_filter.png)
+![Filtre](images-fr/log_filter.png)
 
-1. The list can display a fixed number of logs per page. On the bottom left corner, you can see how many logs are currently displayed on your screen.
+1. La liste peut afficher un nombre fixe de journaux par page. Le nombre total de journaux est affiché sous la forme `N lignes` en haut à droite de la liste.
 
-2. If you have more logs than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+2. Si vous disposez de plus de journaux que la limite actuelle, vous pouvez accéder aux autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche en bas de la page.
 
-3. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+3. Vous pouvez également sélectionner un nombre différent de lignes à afficher par page depuis les paramètres du tableau (l'icône d'engrenage).
 
-### Importing Fridge-tags
+### Importer des Fridge-tags
 
-If you are using Berlinger Fridge-tags, you can import the data directly into Open mSupply. To do this, insert the USB of the Fridge-tag into your computer.
-Then click the `Import Fridge-tag` button:
+Si vous utilisez des Fridge-tags Berlinger, vous pouvez importer les données directement dans Open mSupply. Pour cela, branchez la clé USB du Fridge-tag sur votre ordinateur.
+Cliquez ensuite sur le bouton `Importer les données des capteurs` :
 
-![Import fridge tag](images/import_fridge_tag_button.png)
+![Bouton Importer les données des capteurs](images-fr/import_fridge_tag_button.png)
 
-This will open a file browsing window, allowing you to select the `.txt` file of the Fridge-tag data. Simply click on the file and wait for the import to complete.
+Une fenêtre de navigation de fichiers s'ouvre, vous permettant de sélectionner le fichier `.txt` ou `.csv` des données du Fridge-tag. Cliquez simplement sur le fichier et attendez la fin de l'import.
 
-<div class="note">Currently supported devices are Fridge-tags and Q-Tags from Berlinger.</div>
+<div class="note">Les appareils actuellement pris en charge sont les Fridge-tags et les Q-Tags de Berlinger.</div>
 
-Here's how the process looks (this is the mac desktop version):
+Si l'opération a réussi, un message s'affiche sous les filtres, par exemple `Succès ! 120 journaux et 2 excursions importées.` Si l'import échoue, le message en indique la raison :
 
-![Import fridge tag](/docs/coldchain/sensors/images/import_fridge_tag.png)
+![Import de Fridge-tag réussi](images/import_fridge_tag_success.png)
 
-<div class="note">You may need to wait for the text file to be generated after connecting the Fridge-tag to your computer.</div>
+et si un nouveau capteur a été ajouté, la fenêtre `Nouveau capteur ajouté` vous demande si vous souhaitez lui attribuer un emplacement maintenant. Cliquez sur `OK` pour ouvrir les détails du capteur dans la page `Capteurs` :
 
-The following Berlinger devices are compatible with Open mSupply:
+![Nouveau capteur ajouté lors de l'import d'un Fridge-tag](images/import_fridge_tag_sensor_added.png)
 
-| Device                  | Breach data displayed | Temperature graph plotted |
-| :---------------------- | :-------------------- | :------------------------ |
-| **Q-tag CLm doc**       | Yes                   | Yes                       |
-| **Q-tag CLm doc D**     | Yes                   | Yes                       |
-| **Q-tag CLm doc Ice**   | Yes                   | Yes                       |
-| **Q-tag CLm doc Ice R** | Yes                   | Yes                       |
-| **Q-tag CLm doc L**     | Yes                   | Yes                       |
-| **Q-tag CLm doc LR**    | Yes                   | Yes                       |
-| **Fridge-tag 2**        | Yes                   | No\*                      |
-| **Fridge-tag 2E**       | Yes                   | No\*                      |
-| **Fridge-tag 2L**       | Yes                   | Yes                       |
-| **Fridge-tag UL**       | Yes                   | Yes                       |
+<div class="note">Vous devrez peut-être attendre que le fichier texte soit généré après avoir connecté le Fridge-tag à votre ordinateur.</div>
 
-\*Logger device does not capture individual temperature logs
+Les appareils Berlinger suivants sont compatibles avec Open mSupply :
+
+| Appareil                | Données d'excursion affichées | Graphique de température tracé |
+| :---------------------- | :---------------------------- | :----------------------------- |
+| **Q-tag CLm doc**       | Oui                           | Oui                            |
+| **Q-tag CLm doc D**     | Oui                           | Oui                            |
+| **Q-tag CLm doc Ice**   | Oui                           | Oui                            |
+| **Q-tag CLm doc Ice R** | Oui                           | Oui                            |
+| **Q-tag CLm doc L**     | Oui                           | Oui                            |
+| **Q-tag CLm doc LR**    | Oui                           | Oui                            |
+| **Fridge-tag 2**        | Oui                           | Non\*                          |
+| **Fridge-tag 2E**       | Oui                           | Non\*                          |
+| **Fridge-tag 2L**       | Oui                           | Oui                            |
+| **Fridge-tag UL**       | Oui                           | Oui                            |
+
+\*L'enregistreur ne capture pas les relevés de température individuels

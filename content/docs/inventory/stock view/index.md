@@ -2,7 +2,7 @@
 title = "Stock"
 description = "Stock"
 date = 2022-03-19T18:20:00+00:00
-updated = 2022-03-19T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 62
 sort_by = "weight"
@@ -31,48 +31,53 @@ A detailed list of your inventory appears:
 | **Name**             | This is the name by which mSupply will refer to the item                                                                                                                                       |
 | **Master lists**     | Displays the name of all master lists which this item belongs to                                                                                                                               |
 | **Batch**            | Batch number of the stock line                                                                                                                                                                 |
-| **Expiry**           | Expiry date of the batch. Note that the date shows in a red font if there is less than four months from now until the expiry date.                                                             |
+| **On hold**          | Shows whether the stock line is on hold                                                                                                                                                        |
+| **Expiry date**      | Expiry date of the batch. Note that the date shows in a red font if there is less than four months from now until the expiry date.                                                             |
 | **Manufacture date** | The manufacture date of the batch                                                                                                                                                              |
 | **VVM Status\***     | <p style="margin-bottom: 0">Indicates the vaccine's viability.</p> <small>\*Enabled via the [Manage VVM status for stock](/docs/manage/facilities/#store-preferences) store preference</small> |
-| **Location**         | Where the item is being stored in your facility                                                                                                                                                |
+| **Location code**    | The code of the location where the item is stored in your facility                                                                                                                             |
+| **Location name**    | The name of that location                                                                                                                                                                      |
 | **Unit**             | The unit of measure for the item                                                                                                                                                               |
-| **Pack Size**        | The pack size of the item                                                                                                                                                                      |
-| **Pack Qty**         | Total quantity of stock in your store, in packs                                                                                                                                                |
+| **Pack size**        | The pack size of the item                                                                                                                                                                      |
+| **Pack qty**         | Total quantity of stock in your store, in packs                                                                                                                                                |
 | **SOH**              | Total quantity of stock in your store, in units                                                                                                                                                |
 | **Available stock**  | Available stock on hand (not allocated for distribution), in units                                                                                                                             |
 | **Pack cost price**  | Cost price per pack                                                                                                                                                                            |
-| **Total**            | Total value of SOH (`Pack qty x Pack cost`)                                                                                                                                                    |
+| **Pack sell price**  | Sell price per pack                                                                                                                                                                            |
+| **Total**            | Total value of SOH (`Pack qty x Pack cost price`)                                                                                                                                                    |
 | **Manufacturer**     | The manufacturer of this stock item. Automatically set when an item variant is selected, or can be manually entered                                                                            |
 | **Supplier**         | Shows the source of this stock item                                                                                                                                                            |
-| **Campaign**         | The [campaign](/docs/manage/campaigns/) this stock is allocated to, if any                                                                                                                     |
+| **Activity**         | The [campaign](/docs/manage/campaigns/) this stock is allocated to, if any                                                                                                                     |
 
 ### Looking for a specific item
 
-There are a number of available filters, to help you find the stock you are looking for. You can also use the search box to filter by item name, code or batch.
+There are a number of available filters, to help you find the stock you are looking for. Click `Add filter` to filter by master list, location, expiry date, on hold or VVM status. You can also use the `Search` filter to filter by item name, code or batch.
 
 ![Stock: filter](images/stock_filter.png)
 
-If you use [campaigns](/docs/manage/campaigns/), you can also filter the list by `Campaign` to show only the stock allocated to a particular campaign, and sort the list by campaign using the `Campaign` column header.
+By default, the list has an `Expiry status: Not expired` filter, so expired stock is hidden. Remove the filter, or use `Clear all`, to see all of your stock.
+
+If you use [campaigns](/docs/manage/campaigns/), you can also filter the list by `Activity` to show only the stock allocated to a particular campaign, and sort the list by campaign using the `Activity` column header.
 
 ### Group by item
 
-To reduce the number of rows displayed in the table you can click the `Group by item button` which is located at the top right of the table:
+To reduce the number of rows displayed in the table you can click the `Group by item` icon in the toolbar at the top right of the table, next to the row count. Click it again to show the stock lines ungrouped.
 
-![Stock: filter](images/stock_group_by_item.png)
+![Stock: Group by item icon in the table toolbar](images/stock_group_by_item.png)
 
-Doing so will group stock lines by the item, such as _Artemether/Lumefantrine 20/120mg Tablet_ in this example:
+Doing so will group stock lines by the item. Each group row shows the item code and the number of stock lines in the group, and you can expand it to see the stock lines:
 
 ![Stock: filter](images/stock_grouped_by_item.png)
 
 ### Exporting Stock
 
-The list of Stock can be exported to a comma separated file (csv) or an Excel file. Simply click the export button (on the right, at the top of the page) to download the file:
+The list of Stock can be exported to a comma separated file (csv) or an Excel file. Simply click the `Export CSV` button (on the right, at the top of the page) to download the file, or use its arrow to export to Excel:
 
 ![Export button](images/export.png)
 
-The export function will download all stock lines, not just the current page, if you have more than 20 of them.
+The export function will download all stock lines, not just the current page.
 
-The exported data includes the `Campaign` column, so you can report on stock by campaign in your spreadsheet. Exports also include the **store name and code** — in the data itself, in the download filename, and in the Excel sheet name — so it is clear which store the data came from when you are working with exports from several stores.
+The exported data includes the campaign (`Activity`) column, so you can report on stock by campaign in your spreadsheet. Exports also include the **store name and code** (in the data itself, in the download filename, and in the Excel sheet name), so it is clear which store the data came from when you are working with exports from several stores.
 
 ### Non standard items
 
@@ -94,11 +99,11 @@ You also cannot order more of this item - it cannot be added the item to a manua
 It's rare that you should need to create a new Stock line in this way. Your stock should be introduced by Inbound Shipments, or adjusted via a Stocktake.
 </div>
 
-To create a new stock line (i.e., positive adjustement), click the `New Stock` button in the top right of your screen.
+To create a new stock line (i.e., positive adjustment), click the `New stock` button in the top right of your screen.
 
 ![Stock: new](images/stock_new.png)
 
-The `Stock Line Details` window will appear, where you can select the item you are creating this new stock line for.
+The `Stock line details` window will appear, where you can select the item you are creating this new stock line for.
 
 ![New stock line: select item](images/stock_new_item.png)
 
@@ -110,7 +115,7 @@ You can look up an item by:
 
 Click on the name, or use the arrow keys to navigate to your desired item and press `Enter`.
 
-After selecting an item, you can enter the information for this new stock line. You must at least provide a pack quantity and pack size.
+After selecting an item, you can enter the information for this new stock line. The fields are grouped into `Stock levels`, `Batch & dates`, `Pricing`, `Storage & pack` and `Supply chain` sections. You must at least provide a pack quantity and pack size.
 
 ![New stock line: enter details](images/stock_new_details.png)
 
@@ -124,13 +129,13 @@ There are some fields which only show if enabled:
 
 If you have [inventory adjustment reasons](https://docs.msupply.org.nz/preferences:options?s[]=reasons) configured on your mSupply central server, then you are also required to enter a reason when creating a new stock line.
 
-If this is the case, the reason input will be enabled as below:
+If this is the case, the `Reason` field is required:
 
 ![New stock line: enter reason](images/stock_new_reason.png)
 
 ### Item Variant
 
-[Item Variants](/docs/catalogue/items/#item-variants) will be available for selection if they are configured in your system. When selecting a variant, a slide-out panel displays the available variants as clickable cards showing the variant name, manufacturer, and VVM type (for vaccines). You can also choose `Manual input` to enter details manually.
+[Item Variants](/docs/catalogue/items/#item-variants) will be available for selection if they are configured in your system. When you select an item that has variants, a window asks whether the stock is one of them. It shows the variants as clickable cards with the variant name, manufacturer, cold storage type and VVM type (for vaccines). Click a card to select that variant, or click `No, enter values manually` to enter the details yourself.
 
 Item variants include packaging information - if your new stock line has a
 matching pack size, the `Volume per pack` field will be automatically populated.
@@ -153,7 +158,7 @@ If the [Allow tracking of stock by donor](/docs/manage/global-preferences/) glob
 
 ### Doses
 
-If the [Manage vaccines in doses](/docs/manage/facilities/#store-preferences) store preference is enabled, you'll see a total doses field beneath any pack quantity fields when working with Vaccine items.
+If the [Manage vaccines in doses](/docs/manage/facilities/#store-preferences) store preference is enabled, the stock line details of a vaccine item show the number of doses next to the pack quantity and stock figures, for example `40 (1,200 Doses)`.
 
 ![New stock line: pack quantity with doses](images/pack_qty_with_doses.png)
 
@@ -165,27 +170,24 @@ To view the details on a specific batch, click that line from the `Stock` list v
 
 ### Details tab
 
-On the main `Details` tab, you can view and change the properties of this batch.
+On the main `Details` tab, you can view and change the properties of this batch. The fields are grouped into the same sections as when creating a stock line.
 
 ![Stock detail tab](images/stock_detail_tab.png)
 
-Once you are happy with your changes, press the `Save` button in the bottom right. You can also use the `Cancel` button to reset your changes.
+Once you are happy with your changes, press the `Save` button in the bottom right. You can also use the `Cancel` button to reset your changes. When there are no changes, the button reads `Close` and returns you to the stock list.
 
-You'll note that you can't edit `Pack Qty` or `Pack Size` from this view. You can do this via [Repacks](#repacking-stock) and [Adjustments](#adjusting-stock-level).
+You'll note that you can't edit `Pack qty` or `Pack size` from this view; they are shown as read-only values along with `Available packs`, `Available stock` and `SOH`. You can do this via [Repacks](#repacking-stock) and [Adjustments](#adjusting-stock-level).
 
-`Hold checkbox`: To hold a stock line, check the Hold check-box. Once an stock line is held, it cannot be issued. It will still be included when calculating available stock, but held stock lines are unavailable for issue in both outbound shipments and prescriptions.
+`On hold`: To hold a stock line, check the `On hold` checkbox. Once an stock line is held, it cannot be issued. It will still be included when calculating available stock, but held stock lines are unavailable for issue in both outbound shipments and prescriptions.
 
 #### Updating barcode
 
-This feature is available when running either the android or desktop versions of Open mSupply.
-There is an additional button shown when editing a stock line:
+When running the Android version of Open mSupply with a camera, there is an additional button shown next to the barcode field when editing a stock line:
 
 ![Scan button](images/stock-line-edit-scan.png)
 
-Clicking this will start the barcode scanner - if one is attached, when running desktop. If running on android, the camera on the device is used.
+Clicking this will start the camera to scan a barcode. With a hardware barcode scanner connected, there is no button: the scanner is always listening, so you can scan straight into the barcode field.
 If a barcode is scanned successfully, then the barcode field is populated with the scanned value. If a QR code which has a batch and expiry information is scanned, then these fields on the stock edit window are also populated from the scanned code.
-
-<div class="tip">You can also press the 'control (ctrl)' and 's' keys at the same time to start the barcode scanner</div>
 
 Once you have updated the barcode, this code is associated with the item, for this particular pack size. This item will now be automatically detected when adding items to an Outbound Shipment using a barcode scanner.
 
@@ -193,7 +195,7 @@ Barcodes updated in this way will also synchronised with other stores, which mea
 
 ### Log tab
 
-To see changes made to this stock line, you can click the `Log` tab. The list shows details of each change, along with the date and time of the change and the user that made the change.
+To see changes made to this stock line, you can click the `Log` tab. The list shows each event (for example `Inventory adjustment`, `Stock line edited` or `Repacked`) with the details of what changed, along with the date and time of the change and the user that made the change.
 
 <div class="imagetitle" style="margin-bottom: 40px;">Log, showing changes made to this batch</div>
 
@@ -201,19 +203,19 @@ To see changes made to this stock line, you can click the `Log` tab. The list sh
 
 ### Ledger tab
 
-The `Log` tab shows changes relating to the batch, such as changes in location or pricing. The `Ledger` tab shows the stock movements for a particular stock line. These could be the result of Inbound/Outbound Shipments, Returns, Repacks or Inventory Adjustments.
+The `Log` tab shows changes relating to the batch, such as changes in location or pricing. The `Ledger` tab shows the stock movements for a particular stock line. These could be the result of Inbound/Outbound Shipments, Returns, Repacks or Inventory Adjustments. For each movement you can see the type and number of the transaction, the quantity in units (`Unit qty`), the reason, the resulting `Balance` and the user.
 
 <div class="imagetitle" style="margin-bottom: 40px;">Ledger, showing stock movements of this batch</div>
 
 ![Stock line ledger](images/stock_ledger.png)
 
-### VVM History tab
+### VVM status tab
 
-When viewing a stock line for a vaccine item you will see, in addition to the tabs listed above, a tab labelled `VVM History`. Here you can view the list of VVM status entries for this stock line.
+When viewing a stock line for a vaccine item you will see, in addition to the tabs listed above, a tab labelled `VVM status`. Here you can view the list of VVM status entries for this stock line.
 
 ![VVM History tab](images/vvm_history_tab.png)
 
-To update the VVM status of this stock click on the `Add status entry` button. A window is opened which allows you to choose the status level and optionally enter a comment.
+To update the VVM status of this stock click on the `New status entry` button. A `New VVM status` window opens, which allows you to choose the status level and optionally enter a comment.
 
 ![VVM History tab](images/vvm_history_add_status.png)
 
@@ -227,7 +229,7 @@ In the top right corner of the stock line detail page, click the `Repack` button
 
 ![Stock repack button](images/stock_repack.png)
 
-To begin with, the stock line won't have any repacks showing, so you'll see a window like this:
+A `Repack details` window opens. To begin with, the stock line won't have any repacks showing, so you'll see a window like this:
 
 ![Repack window with no repacks](images/repack-no-repacks.png)
 
@@ -235,16 +237,16 @@ Click the `New` button to start a repack:
 
 ![Repack entry form](images/repack-enter.png)
 
-From here, you can enter the number of packs which you'd like to repack, up to a maximum of the current number of packs in stock (represented by the number next to `Packs available`) - in this case there are 5779 packs available.
+From here, you can enter the `Number of packs to repack`, up to a maximum of the current number of packs in stock (shown next to `Packs available`).
 
-You can then enter a new pack size, and optionally, enter a location for the new stock. The `New number of packs` is calculated automatically.
-Click `Save` to save the changes. Clicking `Print` will allow you to print details of this repack action.
+You can then enter a `New pack size`, and optionally, choose a `New location` for the new stock. The `New number of packs` is calculated automatically.
+Click `Save` to save the changes. Clicking `Export/Print` will allow you to print details of this repack action.
 
 The repacks made from this stock item are shown in a list:
 
 ![Repack list](images/repack-list.png)
 
-Clicking on one of the lines will show details of the repack, and allow printing of it:
+Clicking on one of the lines will show details of the repack, including the original pack size and location next to the new ones, and allow printing of it with `Export/Print`:
 
 ![View an existing repack](images/repack-view.png)
 
@@ -262,15 +264,11 @@ In the top right corner of the stock line detail page, click the `Adjust` button
 
 ![Stock adjust button](images/stock_adjust.png)
 
-A new window will open, where you can enter whether you would like to increase or decrease the quantity of packs, and by how many.
+A `Stock adjustment` window will open. Under `Adjust packs`, choose whether you would like to `Increase` or `Decrease` the quantity of packs, and enter by how many. The window shows the current number of packs and what it will be after the adjustment. You can also change the `Date` of the adjustment, to record one that happened earlier.
 
 ![Stock adjust form](images/stock_adjust_form.png)
 
-If you have [inventory adjustment reasons](https://docs.msupply.org.nz/preferences:options?s[]=reasons) configured in your central server, then you are also required to enter a reason when adjusting the pack quantity.
-
-If this is the case, the reason input will be enabled as below:
-
-![New stock line: enter reason](images/stock_new_reason.png)
+If you have [inventory adjustment reasons](https://docs.msupply.org.nz/preferences:options?s[]=reasons) configured in your central server, then you are also required to select a `Reason` once you have entered the number of packs.
 
 When you are ready to adjust the stock level, click the `OK` button. You will then see your updated pack quantity in the [Details tab](#details-tab), and can review the adjustment in the [Ledger tab](#ledger-tab).
 

@@ -2,7 +2,7 @@
 title = "Patients"
 description = "Introduction to the Patients"
 date = 2023-01-27T00:00:00+00:00
-updated = 2023-01-27T00:00:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 1
 sort_by = "weight"
@@ -45,17 +45,17 @@ You will be presented with a list of patients visible to your store.
 | **Date of Birth** | The patient's date of birth      |
 | **Deceased**      | Whether the patient is deceased  |
 
-2. The list can display a fixed number of patients per page. On the bottom left corner, you can see how many patients are currently displayed on your screen.
+2. The list can display a fixed number of patients per page. The total number of patients is shown as `N rows` at the top right of the list.
 
-![Indicator showing the number of patients currently displayed on the page](images/list_showing.png)
+![Row count showing the total number of patients in the list](images/list_showing.png)
 
-3. If you have more patients than the current limit, you can navigate to the other pages by tapping on the page number or using the right of left arrows (bottom right corner).
+3. If you have more patients than the current limit, you can navigate to the other pages by tapping on the page number or using the right or left arrows (bottom right corner). The page numbers only appear when there is more than one page.
 
 ![Page navigation controls with page numbers and arrows](images/list_pagenumbers.png)
 
-4. You can also select a different number of rows to show per page using the option at the bottom right of the page.
+4. You can also select a different number of rows to show per page from the table settings (the gear icon at the top right of the list).
 
-![Rows per page selector dropdown at the bottom right of the list](images/rows-per-page-select.png)
+![Table settings open from the gear icon, showing the rows per page selector](images/rows-per-page-select.png)
 
 ### Filter Patients
 
@@ -67,50 +67,33 @@ For example, to filter by gender, click on the `Filters`, select `Gender`, and t
 
 ### Exporting Patients
 
-The list of Patients can be exported to a comma separated file (csv). Simply click the export button (on the right, at the top of the page), and the file will be downloaded. The export function will download all Patients, not just the current page.
+The list of Patients can be exported to a comma separated file (csv). Simply click the `Export CSV` button (on the right, at the top of the page) and the file will be downloaded. The arrow beside the button lets you export to Excel instead. The export function will download all Patients, not just the current page.
 
 ### Creating a New Patient
 
-Click on the `New Patient` button in the top right corner.
+Click on the `New patient` button in the top right corner.
 
-A new window will appear for you to enter the patient's details. You must enter the patient's first name and last name to enable the `Search` button. If you do not wish to enter the patient's real name, you can use a pseudonym.
+A `New patient` window opens to search for the patient first, so that you don't create a duplicate. Enter any of `First name`, `Last name`, `Date of birth` or `Patient ID`, and the patients at your store which match are shown as you type. Clicking on a matching patient will take you to the patient's details page.
 
-![New Patient dialog with fields for first name and last name](images/patient_new.png)
+If the patient isn't at your store, click `New patient` at the top of the window, or `Create a new one` if nothing matched. The `New patient` form opens with the names you searched for already filled in, and a patient code already generated (click `Generate` for a different one). You must enter the patient's first name and last name. If you do not wish to enter the patient's real name, you can use a pseudonym.
 
-If you have a patient or patients matching the name you have entered, you will be prompted to select the patient in the new window.
+![New patient form with Identifiers, Patient details, Contact and Status sections](images/patient_creation_detail.png)
 
-![Patient search results showing matching patients to select from](images/patient_search.png)
+While you fill in the form, the bottom of the window shows whether there are existing patients with the same name. If there are, click `Review` to see them: you can choose one of them instead, or click `Back to form` to carry on with the new patient.
 
-Clicking on the matching patient will re-direct you to the patient's details page.
-
-If no matching patients are found, or if you want to create a new patient using similar details to an existing one, click the `Create new patient` button to continue to the patient details page and complete the setup.
-Then, click the `Save` button at the bottom of the page to create the patient.
-
-![New patient creation form with fields for entering patient details](images/patient_creation_detail.png)
+Click the `Save` button to create the patient.
 
 ### Lookup a Patient
 
-If you have followed the process above, you may see a different icon to the right of a patient's details on the patient search results screen:
+Sometimes the record for the patient you are searching for has already been created at another site. When nothing matches at your store, the `New patient` search window also searches the other stores and shows any matches under `At other stores`. If there are matches at your store too, click `Search other stores` to look there as well.
 
-![Download icon indicating a patient record available from another site](images/fetch_patient_button.png)
-
-Sometimes the record for the patient you are searching for has already been created at another site. This 'download' icon indicates that a patient matches your current search criteria, and you can download all their existing patient data to your site.
-
-To use this patient record, you must first fetch the patient details. Click the patient row, you'll then be prompted to confirm the action:
-
-![Confirmation dialog asking to confirm fetching the patient record](images/fetch_patient_confirmation.png)
-
-and if successful, you'll then get a further message:
-
-![Success message after fetching patient data with a View patient button](images/fetch_patient_done.png)
-
-Clicking the `View patient` button here will take you to the screen which displays the patient details. The patient is now available for prescribing to, enrolling in a program and for creating encounters. You can update the patient details and have them synchronise back to the store which originally created the patient record.
+Click on a patient under `At other stores` to add them to your store. Open mSupply fetches the patient's details (you'll see `Getting patient…` while it does) and then opens the patient. The patient is now available for prescribing to, enrolling in a program and for creating encounters. You can update the patient details and have them synchronise back to the store which originally created the patient record.
 
 ### Edit a Patient
 
 To edit a patient, click on the patient's name in the list of patients.
 
-If there is more data in your Patient view, it's likely due to Patient Programs being configured. You can find out more in the [Patient Programs](/docs/programs/program-module) documentation.
+If there is more data in your Patient view, it's likely due to Patient Programs being configured. You can find out more in the [Patient Programs](/docs/programs/patient-programs/) documentation.
 
 ## Insurance
 
@@ -136,11 +119,7 @@ Select any patient and click on the `Insurance` tab. Here you can see the list o
 
 <div class="note">Policies will be considered expired from the start of the day specified in the <b>Expiry date</b> field</div>
 
-3. After filling out the form, click the `Save` button. Your newly created insurance will show in the list, and a confirmation message will appear.
-
-![Success confirmation message after adding insurance policy](images/insurance_success.png)
-
-4. If you forget to fill out a section of the form, the system will alert you and the details won't be saved.
+3. If you forget to fill out a section of the form, the system will alert you and the details won't be saved.
 
 ![Error alert shown when insurance form is submitted with missing required fields](images/insurance_failed_to_save.png)
 
@@ -156,8 +135,4 @@ Select any patient and click on the `Insurance` tab. Here you can see the list o
 
 3. Update the insurance information as needed.
 
-![Insurance edit modal showing updated fields ready to be saved](images/insurance_edit_modal.png)
-
 4. Once done with the updates, click the `Save` button. When successful, a confirmation message will appear, and your changes will be reflected immediately.
-
-![Success confirmation message after saving updated insurance information](images/insurance_success.png)

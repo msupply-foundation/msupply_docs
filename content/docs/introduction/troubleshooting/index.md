@@ -2,7 +2,7 @@
 title = "Troubleshooting"
 description = "Troubleshooting an Open mSupply Installation"
 date = 2023-11-10T16:20:00+00:00
-updated = 2023-11-10T16:20:00+00:00
+updated = 2026-12-08
 draft = false
 weight = 50
 sort_by = "weight"
@@ -77,7 +77,7 @@ If you have created a user, configured permissions, and are still getting an err
 
 ## **Android**: Bottom bar buttons not responding
 
-On some Android devices, particularly those running newer versions of Android (e.g. Android 16), the system navigation bar can overlap with Open mSupply's bottom bar. This can block access to the **Help** button, **store switcher**, **user** button, and **language selector**.
+On some Android devices, particularly those running newer versions of Android (e.g. Android 16), the system navigation bar can overlap with Open mSupply's bottom bar. This can block access to the **store switcher**, the **user** menu and the **sync status**.
 
 This issue occurs when the Android navigation bar is set to use **Buttons** (the three on-screen buttons for back, home, and recent apps) instead of **Swipe gestures**.
 

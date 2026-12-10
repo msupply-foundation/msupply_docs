@@ -2,7 +2,7 @@
 title = "Locations"
 description = "Manage your storage location"
 date = 2023-05-12T18:20:00+00:00
-updated = 2023-05-12T18:20:00+00:00
+updated = 2026-12-08T18:20:00+00:00
 draft = false
 weight = 1
 sort_by = "weight"
@@ -28,27 +28,29 @@ You will see a list of your storage locations:
 
 ![Location: list](images/loc_loclist.png)
 
+For each location, the list shows its code, name, location type, volume, the volume used by the stock in it, and whether it is on hold. The `Export CSV` button exports the list.
+
 ## Looking for a specific location
 
-You can filter the list by location name or on hold status.
+Click `Add filter` to filter the list by location name, code or on hold status.
 
 ![Location: filter](images/location_filter.png)
 
 ## Creating a new location
 
-To create a new location, tap on the `New Location` button in the top right corner of the screen:
+To create a new location, click the `New location` button in the top right corner of the screen:
 
 ![Location: new location button](images/loc_newlocbutton.png)
 
-A window like this opens:
+A `Create location` window opens:
 
 ![Location: create location](images/loc_createloc.png)
 
-1. **Name**: Enter the name of the new location
-2. **Code**: Enter a code for the new location
+1. **Name** (required): Enter the name of the new location
+2. **Code** (required): Enter a code for the new location
 3. **Location type** (optional): Select the location type. These [location types](https://docs.msupply.org.nz/items:item_locations?s[]=location&s[]=type#location_types) are configured on the mSupply Central Server.
 4. **Volume** (optional): Storage volume of the location in m³. `Volume used` shows the total volume of stock currently in the location.
-5. **On Hold** (checkbox): If you check this box, then goods in this location cannot be selected for issue to customers. Goods can be moved in to, and out, of the location but they cannot be issued from that location.
+5. **On hold** (checkbox): If you check this box, then goods in this location cannot be selected for issue to customers. Goods can be moved in to, and out, of the location but they cannot be issued from that location.
 
 <div class="tip">
 Putting a location on hold can be useful if:
@@ -58,18 +60,23 @@ Putting a location on hold can be useful if:
 - The stock is a bulk quantity with the same expiry date as another stock line in another location from which you want stock issued. You can use this feature to force mSupply to always suggest issuing stock of this item from the 'issue' location rather than this 'bulk' location. When you have finished issuing stock from the 'issue' location, and you want to issue the stock that is in the 'bulk' location, you will need to either take the 'bulk' location off hold, move all stock or some of it (split) from the 'bulk' location into another location.
 </div>
 
-## Editing a new location
+Click `Save` to create the location, or `Save & next` to create it and start on another one.
 
-To edit a location, simply tap on one in the location list.
+## Editing a location
+
+To edit a location, simply click on one in the location list. The same window opens, titled `Edit location`.
 
 ## Deleting a location
 
 To delete a location:
 
 1. Select location that you want to delete using the checkbox on the left hand side of the list
-2. The `Actions` footer will display at the bottom of the screen when a location is selected. It will display the number of locations selected and the actions which can be taken. Click `Delete`
+2. A footer will display at the bottom of the screen when a location is selected. It shows the number of locations selected, a `Delete` button and a `Clear selection` button. Click `Delete`
+3. Confirm the deletion with `OK`
 
 ![Delete location](images/delete-location.png)
+
+A location that is in use (it holds stock, or is used on a transaction) can't be deleted. If you select one, you'll see a message saying which location is in use.
 
 ## Assigning locations to stock
 
@@ -79,14 +86,16 @@ When doing so, you'll be able to filter the locations based on available volume,
 
 ![Location picker](images/location_picker.png)
 
-You can filter the list of locations displayed by typing into the input at the top of this window; this will filter the locations by name and/or code.
-The three buttons across the top allow you to easily filter by volume:
+Each location in the list shows how much of its volume is already used. You can filter the list of locations displayed by typing into the `Location` field; this will filter the locations by name and/or code.
+The three tabs across the top of the list allow you to easily filter by volume:
 
-| Button    | Action                                                             |
-| --------- | ------------------------------------------------------------------ |
-| ALL       | Shows all locations                                                |
-| EMPTY     | Will only show locations which have no stock in them               |
-| AVAILABLE | Shows locations which have enough capacity to store the stock line |
+| Tab         | Action                                                                                  |
+| ----------- | --------------------------------------------------------------------------------------- |
+| `All`       | Shows all locations                                                                     |
+| `Empty`     | Will only show locations which have no stock in them                                    |
+| `Available` | Shows locations which have enough capacity to store the stock line, and are not on hold |
+
+To remove the location from the stock, click the `x` in the `Location` field.
 
 <div class="note">The calculation of the available space requires the correct volume of the location to be specified and that all of the stock in that location has a <a href="/docs/inventory/stock-view/#volume-per-pack">volume recorded</a></div>
 

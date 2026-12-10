@@ -2,7 +2,7 @@
 title = "Notifications"
 description = "Temperature breach / excursion notifications"
 date = 2023-11-08T15:20:00+00:00
-updated = 2023-11-08T15:20:00+00:00
+updated = 2026-12-08T00:00:00+00:00
 draft = false
 weight = 20
 sort_by = "weight"
@@ -34,12 +34,8 @@ Here's how the bar appears, shown at the top of the home page:
 
 ![notification bar](images/notification_bar.png)
 
-<div class="tip">If the store has the vaccine module enabled, and the user does not have permission to view logs, or some other error occurs, then you will see a notification when you first login or change stores: 
+<div class="tip">If the store has the vaccine module enabled but the user does not have permission to view temperature logs, no notification bar is shown. If the notifications can't be fetched for some other reason, a warning bar saying `Unable to display cold chain notifications` is shown at the top of every page instead. This is just to let you know that you won't be notified if a breach occurs.
 </div>
-
-![Warning notification: Unable to display cold chain notifications: Forbidden](images/notification_warning.png)
-
-This is just to let you know that this user won't be notified if a breach occurs.
 
 The notification panel shows:
 
@@ -47,7 +43,8 @@ The notification panel shows:
 2. The temperature reading
 3. The name of the sensor which recorded the breach
 4. The name of the Location which the sensor is assigned to, if one is assigned
-5. A button which takes you to the breaches page, where you can see all the details of the breach, along with other breaches
+5. The total number of unacknowledged breaches, if there is more than one
+6. A `View details` button which takes you to the breaches page, where you can see all the details of the breach, along with other breaches
 
 If you want to dismiss the notification bar - you'll need to acknowledge the breach. You can do this from the [breach list view](/docs/coldchain/monitoring/#acknowledging-breaches)
 

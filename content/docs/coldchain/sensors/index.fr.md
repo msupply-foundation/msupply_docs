@@ -30,7 +30,7 @@ Pour configurer l'intégration, vous devrez configurer un nouvel utilisateur mSu
 L'utilisateur est un utilisateur mSupply standard, avec la configuration suivante :
 
 - Le dépôt par défaut assigné à l'utilisateur est celui auquel les données de température seront associées.
-- Le dépôt devra faire partie du site avec lequel Open mSupply se synchronise. Consultez la section [Paramètres](/docs/settings/synchronisation/#viewing-the-synchronisation-settings) pour voir avec quel site Open Supply se synchronise, puis l'écran [Synchronisation](https://docs.msupply.org.nz/synchronisation:sync_sites#viewing_sync_sites) pour vérifier que votre site inclut le bon dépôt.
+- Le dépôt devra faire partie du site avec lequel Open mSupply se synchronise. Consultez la section [Paramètres](/fr/docs/settings/synchronisation/#voir-les-parametres-de-synchronisation) pour voir avec quel site Open Supply se synchronise, puis l'écran [Synchronisation](https://docs.msupply.org.nz/synchronisation:sync_sites#viewing_sync_sites) pour vérifier que votre site inclut le bon dépôt.
 - L'utilisateur doit avoir la permission Open Supply de `Accès API chaîne du froid` (voir ci-dessous)
 
 ![Permission API chaîne du froid](images/coldchain_permission.png)
@@ -41,32 +41,32 @@ L'utilisateur est un utilisateur mSupply standard, avec la configuration suivant
 
 <div class="warning">Lors de l'importation de Fridge-tags sur une tablette, Android 12 ou ultérieur est requis</div>
 
-Si vous utilisez des Fridge-tags Berlinger, vous pouvez importer les données directement dans Open mSupply. Pour ce faire, insérez l'USB du Fridge-tag dans votre ordinateur.
-Cliquez ensuite sur le bouton `Importer Fridge-tag` :
+Si vous utilisez des Fridge-tags Berlinger, vous pouvez importer les données directement dans Open mSupply. Pour ce faire, branchez la clé USB du Fridge-tag dans votre ordinateur.
+Cliquez ensuite sur le bouton `Importer les données des capteurs` de la page `Surveillance` :
 
-![Importer fridge tag](images/import_fridge_tag.png)
+![Importer fridge tag](images-fr/import_fridge_tag.png)
 
-Cela ouvrira une fenêtre de navigation de fichiers, vous permettant de sélectionner le fichier `.txt` des données Fridge-tag. Cliquez simplement sur le fichier et attendez que l'importation se termine.
+Cela ouvrira une fenêtre de navigation de fichiers, vous permettant de sélectionner le fichier `.txt` ou `.csv` des données Fridge-tag. Cliquez simplement sur le fichier et attendez que l'importation se termine.
 
 Voici comment se déroule le processus (il s'agit de la version de bureau mac) :
 
 ![Importer fridge tag : sélectionner fichier](images/import_fridge_tag_1_select.png)
 
-Vous devriez ensuite voir un message de confirmation en bas à gauche de l'écran indiquant que l'importation a réussi:
+Vous devriez ensuite voir un message de confirmation sous les filtres indiquant que l'importation a réussi :
 
 ![Importer fridge tag : succès](images/import_fridge_tag_2_success.png)
 
-Si le capteur n'a pas encore été ajouté à votre système, il vous sera demandé si vous souhaitez l'ajouter maintenant :
+Si le capteur n'a pas encore été ajouté à votre système, la fenêtre `Nouveau capteur ajouté` vous demande si vous souhaitez lui attribuer un emplacement maintenant :
 
 ![Importer fridge tag : nouveau capteur](images/import_fridge_tag_3_new_sensor.png)
 
-Depuis cette fenêtre, sélectionnez un emplacement pour le capteur, cliquez sur `OK`
+Cliquez sur `OK` pour ouvrir la fenêtre `Détails du capteur`. Sélectionnez un emplacement pour le capteur et cliquez sur `OK`
 
-![Importer fridge tag : détail capteur](images/import_fridge_tag_4_sensor_detail.png)
+![Importer fridge tag : détail capteur](images-fr/import_fridge_tag_4_sensor_detail.png)
 
 et enfin, confirmez les modifications :
 
-![Importer fridge tag : confirmer](images/import_fridge_tag_5_confirm.png)
+![Importer fridge tag : confirmer](images-fr/import_fridge_tag_5_confirm.png)
 
 <div class="note">Il se peut que vous deviez attendre que le fichier texte soit généré après avoir connecté le Fridge-tag à votre ordinateur.</div>
 
@@ -74,7 +74,7 @@ et enfin, confirmez les modifications :
 
 Les dispositifs Berlinger suivants sont compatibles avec Open mSupply :
 
-| Dispositifs             | Données d'anomalies affichées | Graphique de température affiché |
+| Dispositifs             | Données d'excursion affichées | Graphique de température affiché |
 | :---------------------- | :---------------------------- | :------------------------------- |
 | **Q-tag CLm doc**       | Oui                           | Oui                              |
 | **Q-tag CLm doc D**     | Oui                           | Oui                              |
@@ -93,7 +93,7 @@ Les dispositifs Berlinger suivants sont compatibles avec Open mSupply :
 
 Choisissez `Chaîne du froid` > `Capteurs` dans le panneau de navigation.
 
-![aller aux capteurs](images/goto_sensors.png)
+![aller aux capteurs](images-fr/goto_sensors.png)
 
 Vous verrez s'afficher une liste de capteurs (si vous n'en voyez aucun, vous n'avez peut-être pas encore importé de données ou intégré l'application mSupply Cold Chain !).
 
@@ -101,38 +101,44 @@ Depuis cet écran, vous pouvez voir une liste de capteurs et vous pouvez modifie
 
 ### Liste des capteurs
 
-![Liste des capteurs](images/sensor_list.png)
+![Liste des capteurs](images-fr/sensor_list.png)
 
-1. La liste des capteurs est divisée en 9 colonnes :
+1. La liste des capteurs est divisée en 10 colonnes :
 
 | Colonne                | Description                                                                                      |
 | :--------------------- | :----------------------------------------------------------------------------------------------- |
 | **Nom**                | Nom du capteur                                                                                   |
+| **Statut**             | Indique si le capteur est `Actif` ou `Inactif`                                                   |
 | **ECF**                | Numéro d'inventaire de l'équipement de chaîne du froid auquel le capteur est associé             |
 | **Emplacement**        | `Emplacement` de stockage de stock actuel du capteur                                             |
 | **Numéro de série**    | Un identifiant unique pour le capteur                                                            |
 | **Niveau de batterie** | Lecture de batterie la plus récente, en pourcentage                                              |
 | **Dernier relevé**     | La température la plus récente rapportée par le capteur                                          |
-| **Date heure**         | Date et heure de la activité la plus récente pour ce capteur                                     |
-| **Type de capteur**    | Le fabricant du capteur, les options actuellement prises en charge sont `mSupply` et `Berlinger` |
-| **Type d'anomalie**    | Si le capteur a eu une anomalie, cela montre le type de la anomalie la plus récente              |
+| **Date heure**         | Date et heure de l'activité la plus récente pour ce capteur                                      |
+| **Type de capteur**    | Le type de capteur, par exemple `mSupply` ou `Berlinger`                                         |
+| **Type d'excursion**   | Si le capteur a connu une excursion, indique le type de l'excursion la plus récente              |
 
-1. La liste peut afficher un nombre fixe de capteurs par page. Dans le coin inférieur gauche, vous pouvez voir combien de capteurs sont actuellement affichés sur votre écran.
+Par défaut, seuls les capteurs actifs sont affichés. Désactivez l'interrupteur `Actif uniquement` dans la barre d'outils pour voir également les capteurs inactifs. Vous pouvez filtrer la liste par `Numéro de série` et `Emplacement`, et par `Type de capteur` depuis `Ajouter un filtre`.
 
-2. Si vous avez plus de capteurs que la limite actuelle, vous pouvez naviguer vers les autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche (coin inférieur droit).
+1. La liste peut afficher un nombre fixe de capteurs par page. Le nombre total de capteurs est affiché sous la forme `N lignes` en haut à droite de la liste.
 
-3. Vous pouvez également sélectionner un nombre différent de lignes à afficher par page en utilisant l'option en bas à droite de la page.
+2. Si vous avez plus de capteurs que la limite actuelle, vous pouvez naviguer vers les autres pages en appuyant sur le numéro de page ou en utilisant les flèches droite ou gauche en bas de la page.
+
+3. Vous pouvez également sélectionner un nombre différent de lignes à afficher par page depuis les paramètres du tableau (l'icône d'engrenage).
 
 ### Modification d'un capteur
 
-Cliquer sur une ligne de la liste vous montrera les détails de ce capteur
+Cliquer sur une ligne de la liste ouvre la fenêtre `Détails du capteur` de ce capteur
 
-![Détails du capteur](images/sensor_details.png)
+![Détails du capteur](images-fr/sensor_details.png)
 
 Sur cet écran, vous pouvez
 
 - Modifier le nom du capteur
 - Lier le capteur à un `Emplacement` de stockage de stock
+- Indiquer si le capteur est actif ou inactif avec l'interrupteur `Actif`
+
+Cliquez sur `OK` pour enregistrer vos modifications, puis confirmez-les.
 
 <div class="note">Les noms des capteurs de température mSupply doivent être modifiés dans l'application mSupply Cold Chain</div>
 

@@ -19,15 +19,15 @@ When you are receiving stock, you can scan the barcode on each product to add it
 
 You can scan using a USB scanner (desktop app), the camera on an Android tablet, or the integrated scanner on a Honeywell Android device. Open mSupply reads both 1D and 2D barcodes, and can parse a GS1 barcode to extract the GTIN-14 code, batch number and expiry date.
 
-<div class="tip">Scanner hardware needs to be set up before you can use it. See <a href="/docs/settings/devices/#barcode-scanners">Devices settings</a> for how to detect and connect a USB scanner, and the <a href="/docs/distribution/outbound-shipments/barcode-scanning/">Outbound Shipment barcode scanning</a> page for how to use the Android camera and what GS1 barcodes look like.</div>
+<div class="tip">Scanner hardware needs to be set up before you can use it. See <a href="/docs/settings/devices/#barcode-scanners">Devices settings</a> for how to pair a USB scanner, and the <a href="/docs/distribution/outbound-shipments/barcode-scanning/">Outbound Shipment barcode scanning</a> page for how to use the Android camera and what GS1 barcodes look like.</div>
 
 ## Scanning stock into an inbound shipment
 
-To begin, open the inbound shipment. As long as the shipment is not yet `Verified`, you can start the scanner using the `Scan` button in the top right of the screen.
+To begin, open the inbound shipment. As long as the shipment can still be edited, a connected hardware scanner (a USB scanner or a Honeywell device) is listening all the time, and `Scanner ready` is shown at the end of the header fields: just scan a product. There is nothing to start or stop.
 
-<div class="tip">You can also press the 'control (ctrl)' and 's' keys at the same time to start scanning.</div>
+On an Android tablet, use the `Scan` button in the top right of the screen to scan with the camera. Each press scans one barcode.
 
-On a phone or other small screen the `Scan` button is the main way to add items - line-by-line editing is not available.
+On a phone or other small screen the `Scan` button is the main way to add items: line-by-line editing is not available.
 
 ### Scanning a product
 

@@ -26,7 +26,7 @@ In addition to these specific permissions, you'll need to ensure that the user h
 
 | Tab                  | Area                        | Permission                                           | Description                                                                                                                                                                |
 | -------------------- | --------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Permissions          | Admin                       | Access server administration                         | Allows access to the `Synchronisation`, `Support`, `Devices` and also, if on the central server, `Configuration` pages in the `Settings` section                           |
+| Permissions          | Admin                       | Access server administration                         | Allows access to the `Synchronisation` and `Support` pages and also, if on the central server, the `Configuration` and `Health Supply Hub` pages in the `Settings` section|
 |                      | Items                       | Manage locations                                     | Allows a user to maintain locations                                                                                                                                        |
 |                      |                             | Edit items                                           | Able to edit items, required when saving a barcode                                                                                                                         |
 |                      |                             | Edit Item names, codes and units                     | Can maintain pack variants                                                                                                                                                 |
@@ -36,7 +36,7 @@ In addition to these specific permissions, you'll need to ensure that the user h
 |                      |                             | Enter Inventory Adjustments                          | Can maintain inventory adjustments                                                                                                                                         |
 |                      | Ordering                    | View purchase orders                                 | Can view [Purchase Orders](/docs/replenishment/purchase-orders/)                                                                                                           |
 |                      |                             | Edit purchase orders                                 | Can create, edit and delete Purchase Orders and their lines                                                                                                                |
-|                      |                             | Authorise purchase orders                            | Can move a Purchase Order from `Ready for Approval` to `Ready for Sending`, and edit `Adjusted packs` once it is at `Ready for Sending` or later                           |
+|                      |                             | Authorise purchase orders                            | Can move a Purchase Order from `Ready for approval` to `Approved`, when the store requires purchase orders to be authorised                                                |
 |                      |                             | Finalise purchase orders                             | Can confirm a Purchase Order as `Finalised`                                                                                                                                |
 |                      | Goods receiving             | View goods received                                  | Can view [External Inbound Shipments](/docs/replenishment/inbound-shipments/external-inbound-shipments/)                                                                   |
 |                      |                             | Add/edit goods received                              | Can create, edit and delete External Inbound Shipments                                                                                                                     |
@@ -101,20 +101,20 @@ Here is the list of menu items, and the permission or condition which is needed 
 
 | Open mSupply menu item                   | Legacy mSupply permission required                       | Other conditions                                                     |
 | ---------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------------- |
-| Home                                     | None                                                     | —                                                                    |
-| **Replenishment** → Purchase orders      | Permissions > Ordering > View purchase orders            | —                                                                    |
-| Replenishment → Internal orders          | Permissions (3) > Requisitions > View requisitions       | —                                                                    |
-| Replenishment → Inbound shipments        | Permissions (2) > Invoices > View supplier invoices      | —                                                                    |
-| Replenishment → Supplier returns         | Permissions (2) > Invoices > View supplier invoices      | —                                                                    |
+| Home                                     | None                                                     | –                                                                    |
+| **Replenishment** → Purchase orders      | Permissions > Ordering > View purchase orders            | –                                                                    |
+| Replenishment → Internal orders          | Permissions (3) > Requisitions > View requisitions       | –                                                                    |
+| Replenishment → Inbound shipments        | Permissions (2) > Invoices > View supplier invoices      | –                                                                    |
+| Replenishment → Supplier returns         | Permissions (2) > Invoices > View supplier invoices      | –                                                                    |
 | Replenishment → R&R forms                | Permissions (3) > Requisitions > View requisitions       | Program module enabled                                               |
 | Replenishment → Suppliers                | None of its own                                          | At least one other Replenishment item is visible                     |
-| **Inventory** → Stock                    | Permissions > Items > View stock                         | —                                                                    |
+| **Inventory** → Stock                    | Permissions > Items > View stock                         | –                                                                    |
 | Inventory → Locations                    | None of its own                                          | Stock, Stocktakes or Stock movement is visible                       |
-| Inventory → Stocktakes                   | Permissions > Items > View stock                         | —                                                                    |
-| Inventory → Stock movement               | Permissions > Items > View stock                         | —                                                                    |
-| **Distribution** → Customer requisitions | Permissions (3) > Requisitions > View requisitions       | —                                                                    |
-| Distribution → Outbound shipments        | Permissions (2) > Invoices > View customer invoices      | —                                                                    |
-| Distribution → Customer returns          | Permissions (2) > Invoices > View customer invoices      | —                                                                    |
+| Inventory → Stocktakes                   | Permissions > Items > View stock                         | –                                                                    |
+| Inventory → Stock movement               | Permissions > Items > View stock                         | –                                                                    |
+| **Distribution** → Customer requisitions | Permissions (3) > Requisitions > View requisitions       | –                                                                    |
+| Distribution → Outbound shipments        | Permissions (2) > Invoices > View customer invoices      | –                                                                    |
+| Distribution → Customer returns          | Permissions (2) > Invoices > View customer invoices      | –                                                                    |
 | Distribution → Customers                 | None of its own                                          | At least one other Distribution item is visible                      |
 | **Dispensary** → Patients                | Permissions (2) > Names > View patients                  | Dispensary store                                                     |
 | Dispensary → Prescriptions               | Open mSupply permissions > View/edit prescriptions       | Dispensary store                                                     |
@@ -125,9 +125,9 @@ Here is the list of menu items, and the permission or condition which is needed 
 | Cold chain → Monitoring                  | Permissions (3) > Vaccines > View sensor details         | Vaccine module enabled                                               |
 | Cold chain → Sensors                     | Permissions (3) > Vaccines > View sensor details         | Vaccine module enabled                                               |
 | **Programs** → Immunisations             | None                                                     | Central server; vaccine module enabled                               |
-| **Catalogue** → Assets                   | Permissions (3) > Assets > View assets                   | —                                                                    |
-| Catalogue → Items                        | None                                                     | —                                                                    |
-| Catalogue → Master lists                 | None                                                     | —                                                                    |
+| **Catalogue** → Assets                   | Permissions (3) > Assets > View assets                   | –                                                                    |
+| Catalogue → Items                        | None                                                     | –                                                                    |
+| Catalogue → Master lists                 | None                                                     | –                                                                    |
 | **Manage** → Stores                      | None                                                     | Central server                                                       |
 | Manage → Indicators & demographics       | None                                                     | Central server; vaccine module enabled                               |
 | Manage → Global preferences              | None                                                     | Central server                                                       |
@@ -139,10 +139,11 @@ Here is the list of menu items, and the permission or condition which is needed 
 | Manage → Sync message                    | Permissions > Admin > Access server administration       | Central server                                                       |
 | Manage → Plugins                         | Permissions > Admin > Access server administration       | Central server                                                       |
 | Manage → Help documents                  | Permissions > Admin > Access server administration       | Central server                                                       |
-| Reports                                  | Permissions (2) > Reports > View reports                 | —                                                                    |
-| Settings                                 | None                                                     | —                                                                    |
-| Help                                     | None                                                     | —                                                                    |
-| Plugin pages and sections                | Whatever the plugin declares; the user needs all of them | —                                                                    |
+| Manage → Import and export               | Permissions > Admin > Access server administration       | Standalone central server                                            |
+| Reports                                  | Permissions (2) > Reports > View reports                 | –                                                                    |
+| Settings                                 | None                                                     | –                                                                    |
+| Help                                     | None                                                     | –                                                                    |
+| Plugin pages and sections                | Whatever the plugin declares; the user needs all of them | –                                                                    |
 
 <div class="note">A section heading (in bold above) disappears once all of its items are hidden.</div>
 <div class="tip">In the current version of Open mSupply a user will require <b>View reports</b> permission to print forms. Be careful when removing the permission from users.</div>
