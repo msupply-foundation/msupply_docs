@@ -1,5 +1,5 @@
 +++
-title = "inbound shipments"
+title = "Inbound Shipments"
 description = "Receiving stock from suppliers."
 date = 2022-03-19
 updated = 2022-03-19
@@ -24,7 +24,7 @@ All received goods should be recorded in mSupply either by:
 
 ## Viewing inbound shipments
 
-### Go to the inbound shipments Menu
+### Go to the Inbound Shipments menu
 
 ![Go to inbound shipments](images/is_gotois.png)
 
