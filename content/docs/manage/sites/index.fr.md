@@ -85,6 +85,8 @@ Un site contient un ou plusieurs dépôts. En bas de la fenêtre `Modifier le si
 
 Lorsque votre serveur central a un serveur central mSupply hérité derrière lui, les affectations de dépôts sont en lecture seule dans Open mSupply : elles sont affichées ici à titre indicatif. Les dépôts sont assignés aux sites dans mSupply hérité. Sur un serveur central autonome, vous pouvez ajouter et retirer ici les dépôts du site.
 
+Vous ne pouvez pas déplacer vers un autre site votre dernier dépôt sur le serveur central, car vous ne pourriez plus vous connecter.
+
 ## Sites multi-appareils
 
 Normalement, chaque site Open mSupply est utilisé par un seul appareil. Un **site multi-appareils** permet à plusieurs appareils de se synchroniser avec le même site en même temps.
