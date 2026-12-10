@@ -85,6 +85,8 @@ A site holds one or more stores. At the bottom of the `Edit site` window you'll 
 
 When your central server has a legacy mSupply central server behind it, store assignments are read-only in Open mSupply – they're shown here for reference. Stores are assigned to sites in Legacy mSupply. On a standalone central server you can add and remove the site's stores here.
 
+You can't move your own last store on the central server to another site, because you couldn't log in again.
+
 ## Multi-device sites
 
 Normally each site in Open mSupply is used by a single device. A **multi-device site** lets several devices sync to the same site at the same time.
