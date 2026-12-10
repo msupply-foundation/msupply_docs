@@ -28,10 +28,10 @@ All received goods should be recorded in mSupply either by:
 
 ![Go to inbound shipments](images/is_gotois.png)
 
-To access the **inbound shipment** menu:
+To access the **Inbound Shipments** menu:
 
 1. Go to the `Replenishment` menu in the navigation panel
-2. Click on `inbound shipment`
+2. Click on `Inbound Shipments`
 
 ### Inbound shipments list
 
@@ -159,7 +159,7 @@ If you have selected the wrong supplier, you can change the supplier name in the
 
 Once your inbound shipment has been created, you can capture a supplier reference in the `Supplier Ref` field, if they have one (eg. PO#1234567 \_)
 
-### View or edit the inbound shipment Information Panel
+### View or edit the inbound shipment information panel
 
 The Information Panel allows you see or to edit information about the inbound shipment. It is divided in multiple sections:
 
@@ -236,14 +236,14 @@ In this section, you can see or edit a transport reference number (eg. a booking
 1. **Delete:** You can tap on the `Delete` button to delete the invoice
 2. **Copy to Clipboard**: You can tap on the `Copy to Clipboard` button to copy the invoice details to the clipboard.
 
-### inbound shipment Status Sequence
+### Inbound shipment status sequence
 
 The status sequence is located at the bottom left corner of the inbound shipment screen.
 
 Passed statuses are highlighted in blue, next statuses appear in grey.
 
 <figure>
-    <img src="images/is_statussequence1.png" alt="inbound shipment Status Sequence (New)" style="width:100%">
+    <img src="images/is_statussequence1.png" alt="Inbound shipment status sequence (New)" style="width:100%">
     <figcaption align="center">Status Sequence: current status is <code>Received</code>.</figcaption>
 </figure>
 
@@ -277,7 +277,7 @@ If, however, you've created an inbound shipment manually, then the following mes
 and you'll see that the status bar has only the status values which apply to this type of shipment.
 
 <figure align="center">
-    <img src="images/is_statussequence2.png" alt="inbound shipment Status Sequence (New & manual)" style="width:60%">
+    <img src="images/is_statussequence2.png" alt="Inbound shipment status sequence (New & manual)" style="width:60%">
     <figcaption align="center">Status Sequence: current status is </i><code>New</code>.</figcaption>
 </figure>
 
