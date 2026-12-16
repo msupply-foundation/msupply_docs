@@ -102,7 +102,7 @@ Information will need to be entered in the format provided by the csv template i
 | **Warranty start**      | The start date of the asset's warranty                                                     | 14/01/2024                 |                                |
 | **Warranty end**        | The end date of the asset's warranty                                                       | 14/01/2025                 |                                |
 | **Serial Number**       | The serial number of that particular asset                                                 | 123456789ABC               |                                |
-| **Status**              | The asset's [functional status](#status-history)                                           | Functional                 |                                |
+| **Status**              | The asset's [functional status](#status-history). A row with the status `Not Functioning` is not imported: see [Import Errors](#import-errors) | Functional                 |                                |
 | **Needs replacement**   | Whether the asset needs replacing                                                          | TRUE                       |                                |
 | **Notes**               | General notes about the asset                                                              | Kept in EPI office         |                                |
 | **Asset properties**    | Many columns may be also be available here for configured asset properties                 | energy_source: Electricity |                                |
@@ -144,6 +144,10 @@ The import step is where the new cold chain assets are actually created in the s
 ![Import cold chain equipment dialog showing failed import with error messages](images/cce_failed_to_import.png)
 
 This usually happens when you have an asset in your import file which has the same asset number as an existing asset. You'll see the error message in the `Error message` column. Again, you can export a CSV file with the error messages to investigate what went wrong.
+
+A row with the status `Not Functioning` is also not imported at this step. A `Not Functioning` status always needs a reason, and the import file has no column for one. The other rows in the file are still imported.
+
+To add that asset, import it with another status, such as `Functioning`. Then open the asset, click `Update status`, and change the status to `Not Functioning` with a reason.
 
 #### Export
 
