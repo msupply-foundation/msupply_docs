@@ -121,6 +121,8 @@ The following is **not** carried over, so that the copy behaves like a fresh shi
 
 <div class="warning">If an item on the original shipment is no longer in your catalogue, it cannot be copied. The shipment is still created, and a notification tells you how many items were skipped, for example <i>"1 item was not copied because it is no longer in the catalogue."</i></div>
 
+<div class="note">A <a href="#cancelled-shipments">cancellation</a> can't be copied: <code>Make a copy</code> isn't shown on it. The shipment it cancels can still be copied.</div>
+
 ## Creating an Outbound Shipment
 
 1. Go to `Distribution` > `Outbound Shipment`.
@@ -272,6 +274,14 @@ There are 7 statuses for the Outbound Shipment, these are listed below alongside
 <div class="note">
 Delivered, Received and Verified only apply when your customer is another store using Open mSupply. They are set automatically as your customer processes the matching Inbound Shipment; you can't choose them yourself.
 </div>
+
+#### Cancelled shipments
+
+A shipment that was cancelled in mSupply shows `Cancelled` in place of its status in the Outbound Shipments list, and its status sequence ends with a `Cancelled` step, dated when it was cancelled.
+
+mSupply cancels a shipment by adding a **cancellation**: a copy of the shipment with the same number, whose lines bring the stock back into your store. The cancellation is not shown in the list. To open it, use the item's [ledger](/docs/catalogue/items/#ledger).
+
+<div class="note">Lines from mSupply that bring stock back into your store can be viewed but not edited, selected or deleted, even on a shipment you can still edit.</div>
 
 <div class="note">
 Statuses will default to the previously available status if you have limited the available statuses in your store preferences. 

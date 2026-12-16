@@ -120,6 +120,8 @@ The following is **not** carried over, so that the copy behaves like a fresh shi
 
 <div class="warning">If an item on the original shipment is no longer in your catalogue, it cannot be copied. The shipment is still created, and a message tells you how many lines were skipped, for example <i>"2 lines were skipped because their items are no longer in the catalogue."</i></div>
 
+<div class="note">A <a href="#cancelled-shipments">cancellation</a> can't be copied: <code>Make a copy</code> isn't shown on it. The shipment it cancels can still be copied.</div>
+
 ## Creating a new manual inbound shipment
 
 1. Go to `Replenishment`> `Inbound shipment`
@@ -268,6 +270,14 @@ There are 6 statuses for the inbound shipments (although you might see a smaller
 <div class="note">
 Statuses will default to the previously available status if you have limited the available statuses in your store preferences. 
 </div>
+
+#### Cancelled shipments
+
+A shipment that was cancelled in mSupply shows `Cancelled` in place of its status in the inbound shipments list, and its status sequence ends with a `Cancelled` step, dated when it was cancelled.
+
+mSupply cancels a shipment by adding a **cancellation**: a copy of the shipment with the same number, whose lines take the received stock back out of your store. The cancellation is not shown in the list. To open it, use the item's [ledger](/docs/catalogue/items/#ledger).
+
+<div class="note">Lines from mSupply that take stock back out of your store can be viewed but not edited, selected or deleted, even on a shipment you can still edit.</div>
 
 You probably noticed that two of the status values only apply to automatically created shipments. These are created by the system when another store in the system creates an Outbound Shipment to deliver stock to your store. If this is the case you'll see a message near the top of the page:
 
