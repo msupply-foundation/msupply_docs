@@ -102,7 +102,7 @@ Information will need to be entered in the format provided by the csv template i
 | **Warranty start**      | The start date of the asset's warranty                                                     | 14/01/2024                 |                                |
 | **Warranty end**        | The end date of the asset's warranty                                                       | 14/01/2025                 |                                |
 | **Serial Number**       | The serial number of that particular asset                                                 | 123456789ABC               |                                |
-| **Status**              | The asset's [functional status](#status-history)                                           | Functional                 |                                |
+| **Status**              | The asset's [functional status](#status-history). A row with the status `Not Functioning` can't be imported: see [Upload Errors](#upload-errors) | Functional                 |                                |
 | **Needs replacement**   | Whether the asset needs replacing                                                          | TRUE                       |                                |
 | **Notes**               | General notes about the asset                                                              | Kept in EPI office         |                                |
 | **Asset properties**    | Many columns may be also be available here for configured asset properties                 | energy_source: Electricity |                                |
@@ -122,6 +122,8 @@ After uploading your CSV file, your data will be validated and displayed to you 
 ![Import cold chain equipment dialog showing import errors with error messages](images/cce_import_error.png)
 
 Common mistakes here are uploading a file type other than CSV, or if you included some duplicate asset numbers in your file. You'll see these errors in the `Error message` column.
+
+A row with the status `Not Functioning` is also an error at this step. A `Not Functioning` status always needs a reason, and the import file has no column for one. To add that asset, change its status in your file to another status, such as `Functioning`, and import the file. Then open the asset, click `Update status`, and change the status to `Not Functioning` with a reason.
 
 You can use the `Export` button at the bottom of the upload window to download a CSV file which includes the error messages, to investigate what went wrong.
 
