@@ -55,8 +55,6 @@ There are a number of available filters, to help you find the stock you are look
 
 ![Stock: filter](images/stock_filter.png)
 
-By default, the list has an `Expiry status: Not expired` filter, so expired stock is hidden. Remove the filter, or use `Clear all`, to see all of your stock.
-
 If you use [campaigns](/docs/manage/campaigns/), you can also filter the list by `Activity` to show only the stock allocated to a particular campaign, and sort the list by campaign using the `Activity` column header.
 
 ### Group by item
