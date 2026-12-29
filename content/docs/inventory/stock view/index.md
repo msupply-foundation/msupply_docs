@@ -46,6 +46,7 @@ A detailed list of your inventory appears:
 | **Pack sell price**  | Sell price per pack                                                                                                                                                                            |
 | **Total**            | Total value of SOH (`Pack qty x Pack cost price`)                                                                                                                                                    |
 | **Manufacturer**     | The manufacturer of this stock item. Automatically set when an item variant is selected, or can be manually entered                                                                            |
+| **Donor\***          | <p style="margin-bottom: 0">The donor of this stock line. Empty if the stock line has no donor.</p> <small>\*Enabled via the [Allow tracking of stock by donor](/docs/manage/global-preferences/) global preference</small> |
 | **Supplier**         | Shows the source of this stock item                                                                                                                                                            |
 | **Activity**         | The [campaign](/docs/manage/campaigns/) this stock is allocated to, if any                                                                                                                     |
 
@@ -58,6 +59,8 @@ There are a number of available filters, to help you find the stock you are look
 By default, the list has an `Expiry status: Not expired` filter, so expired stock is hidden. Remove the filter, or use `Clear all`, to see all of your stock.
 
 If you use [campaigns](/docs/manage/campaigns/), you can also filter the list by `Activity` to show only the stock allocated to a particular campaign, and sort the list by campaign using the `Activity` column header.
+
+If the [Allow tracking of stock by donor](/docs/manage/global-preferences/) global preference is enabled, you can also filter the list by `Donor` to show only the stock from a particular donor. Start typing the donor's name and choose it from the list.
 
 ### Group by item
 
@@ -77,7 +80,7 @@ The list of Stock can be exported to a comma separated file (csv) or an Excel fi
 
 The export function will download all stock lines, not just the current page.
 
-The exported data includes the campaign (`Activity`) column, so you can report on stock by campaign in your spreadsheet. Exports also include the **store name and code** (in the data itself, in the download filename, and in the Excel sheet name), so it is clear which store the data came from when you are working with exports from several stores.
+The exported data includes the campaign (`Activity`) column, so you can report on stock by campaign in your spreadsheet. If the Allow tracking of stock by donor global preference is enabled, it also includes the `Donor` column. Exports also include the **store name and code** (in the data itself, in the download filename, and in the Excel sheet name), so it is clear which store the data came from when you are working with exports from several stores.
 
 ### Non standard items
 
