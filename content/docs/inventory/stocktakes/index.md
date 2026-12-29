@@ -217,6 +217,10 @@ You can also filter the lines by `Location` or `Expiry date`.
 
 If you use [campaigns](/docs/manage/campaigns/), an `Activity` filter is available in the stocktake view so you can narrow down which stock belongs to which campaign.
 
+If the [Allow tracking of stock by donor](/docs/manage/global-preferences/) global preference is enabled, you can also filter the lines by `Donor` to show only the lines for stock from a particular donor. Start typing the donor's name and choose it from the list. Remove the filter to see every line again.
+
+While the `Donor` filter is on, opening a line shows only that donor's batches of the item, with a note above them saying so. A batch you add there starts with that donor.
+
 ## Bulk actions
 
 Sometimes you may want to make changes to many or all of the lines in your stocktake. Bulk actions are available for some of these changes.
